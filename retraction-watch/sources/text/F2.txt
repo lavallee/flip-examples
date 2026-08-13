@@ -1,0 +1,883 @@
+## Your privacy, your choice
+
+We use essential cookies to make sure the site can function. We also use optional cookies for advertising, personalisation of content, usage analysis, and social media, as well as to allow video information to be shared for both marketing, analytics and editorial purposes.
+
+By accepting optional cookies, you consent to the processing of your personal data - including transfers to third parties. Some third parties are outside of the European Economic Area, with varying standards of data protection.
+
+See our [privacy policy](https://www.nature.com/info/privacy) for more information on the use of your personal data.
+
+Manage preferences for further information and to change your choices.
+
+Accept all cookies Reject optional cookies
+
+Skip to main content
+
+Thank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles and JavaScript.
+
+Advertisement
+
+[ ![Nature](https://media.springernature.com/full/nature-cms/uploads/product/nature/header-86f1267ea01eccd46b530284be10585e.svg) ](/)
+
+  * [ View all journals ](https://www.nature.com/siteindex)
+  * [ Saved research ](/saved-research)
+  * [ Search ](javascript:;)
+
+## Search
+
+Search articles by subject, keyword or author
+
+Show results from All journals This journal
+
+Search
+
+[ Advanced search ](/search/advanced)
+
+### Quick links
+
+    * [Explore articles by subject](/subjects)
+    * [Find a job](/naturecareers)
+    * [Guide to authors](/authors/index.html)
+    * [Editorial policies](/authors/editorial_policies/)
+
+  * [Log in](https://idp.nature.com/auth/personal/springernature?redirect_uri=https://www.nature.com/articles/nature14539)
+
+
+
+  * [ Content Explore content ](javascript:;)
+
+## Explore content
+
+    * [ Research articles ](/nature/research-articles)
+    * [ News ](/news)
+    * [ Opinion ](/opinion)
+    * [ Research Analysis ](/research-analysis)
+    * [ Careers ](/careers)
+    * [ Books & Culture ](/books-culture)
+    * [ Podcasts ](/nature/podcasts)
+    * [ Videos ](/nature/videos)
+    * [ Current issue ](/nature/current-issue)
+    * [ Browse issues ](/nature/browse-issues)
+    * [ Collections ](/nature/collections)
+    * [ Subjects ](/nature/browse-subjects)
+    * [Follow us on Facebook ](https://www.facebook.com/Nature)
+    * [Follow us on Bluesky ](https://bsky.app/profile/nature.com)
+    * [Follow us on X ](https://twitter.com/nature)
+    * [ Subscribe ](https://www.nature.com/nature/subscribe)
+    * [Sign up for alerts ](https://journal-alerts.springernature.com/subscribe?journal_id=41586)
+    * [ RSS feed ](https://www.nature.com/nature.rss)
+
+  * [ About the journal ](javascript:;)
+
+## About the journal
+
+    * [ Journal Staff ](/nature/journal-staff)
+    * [ About the Editors ](/nature/editors)
+    * [ Research Cross-Journal Editorial Team ](/nature/research-cross-journal-editorial-team)
+    * [ Journal Information ](/nature/journal-information)
+    * [ Journal Metrics ](/nature/journal-impact)
+    * [ Our publishing models ](/nature/our-publishing-models)
+    * [ Editorial Values Statement ](/nature/editorial-values-statement)
+    * [ Editorial policies ](/nature/editorial-policies)
+    * [ Journalistic Principles ](/nature/journalistic-principles)
+    * [ History of Nature ](/nature/history-of-nature)
+    * [ Awards ](/nature/awards)
+    * [ Contact ](/nature/contact)
+    * [ Send a news tip ](/nature/send-a-news-tip)
+
+  * [ Publish with us ](javascript:;)
+
+## Publish with us
+
+    * [ For Authors ](/nature/for-authors)
+    * [ For Referees ](/nature/for-referees)
+    * [ Language editing services ](https://authorservices.springernature.com/go/sn/?utm_source=For+Authors&utm_medium=Website_Nature&utm_campaign=Platform+Experimentation+2022&utm_id=PE2022)
+    * [Open access funding](/nature/open-access-funding)
+    * [Submit manuscript ](https://mts-nature.nature.com/)
+
+  * [ Subscribe ](/nature/subscribe)
+
+
+  * [ Sign up for alerts ](https://journal-alerts.springernature.com/subscribe?journal_id=41586)
+  * [ RSS feed ](https://www.nature.com/nature.rss)
+
+
+
+  1. [nature](/)
+  2. [review articles](/nature/articles?type=review-article)
+  3. article
+
+
+
+  * Review Article
+  * Published: 27 May 2015
+
+
+
+# Deep learning
+
+  * Yann LeCun1,2, 
+  * Yoshua Bengio3 &
+  * Geoffrey Hinton4,5 
+
+
+
+[_Nature_](/) **volume  521**, pages 436–444 (2015) Cite this article
+
+[ Save article ](/articles/nature14539/save-research?_csrf=pcXzR5LNo9O8QO1LkJfxS5apu0RxEq58)
+
+[ View saved research ](/saved-research)
+
+  * 1.25m Accesses
+
+  * 83k Citations
+
+  * 1641 Altmetric
+
+  * [Metrics details](/articles/nature14539/metrics)
+
+
+
+
+## Abstract
+
+Deep learning allows computational models that are composed of multiple processing layers to learn representations of data with multiple levels of abstraction. These methods have dramatically improved the state-of-the-art in speech recognition, visual object recognition, object detection and many other domains such as drug discovery and genomics. Deep learning discovers intricate structure in large data sets by using the backpropagation algorithm to indicate how a machine should change its internal parameters that are used to compute the representation in each layer from the representation in the previous layer. Deep convolutional nets have brought about breakthroughs in processing images, video, speech and audio, whereas recurrent nets have shone light on sequential data such as text and speech.
+
+This is a preview of subscription content, [access via your institution](https://wayf.springernature.com?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fnature14539)
+
+## Access options
+
+[ Access through your institution ](https://wayf.springernature.com?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fnature14539)
+
+Subscribe to this journal
+
+Receive 52 print issues and online access 
+
+$199.00 per year
+
+only $3.83 per issue
+
+[Learn more](/nature/subscribe)
+
+Buy this article
+
+  * Purchase on SpringerLink
+  * Instant access to the full article PDF.
+
+
+
+USD 39.95
+
+Prices may be subject to local taxes which are calculated during checkout
+
+### Additional access options:
+
+  * [Log in](https://idp.nature.com/authorize/natureuser?client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fnature14539)
+  * [Learn about institutional subscriptions](https://www.springernature.com/gp/librarians/licensing/license-options)
+  * [Read our FAQs](https://support.nature.com/en/support/home)
+  * [Contact customer support](https://www.springernature.com/gp/contact)
+
+
+
+**Figure 1: Multilayer neural networks and backpropagation.**
+
+![](//media.springernature.com/m312/springer-static/image/art%3A10.1038%2Fnature14539/MediaObjects/41586_2015_BFnature14539_Fig1_HTML.jpg)
+
+**Figure 2: Inside a convolutional network.**
+
+![](//media.springernature.com/m312/springer-static/image/art%3A10.1038%2Fnature14539/MediaObjects/41586_2015_BFnature14539_Fig2_HTML.jpg)
+
+**Figure 3: From image to text.**
+
+![](//media.springernature.com/m312/springer-static/image/art%3A10.1038%2Fnature14539/MediaObjects/41586_2015_BFnature14539_Fig3_HTML.jpg)
+
+**Figure 4: Visualizing the learned word vectors.**
+
+![](//media.springernature.com/m312/springer-static/image/art%3A10.1038%2Fnature14539/MediaObjects/41586_2015_BFnature14539_Fig4_HTML.jpg)
+
+**Figure 5: A recurrent neural network and the unfolding in time of the computation involved in its forward computation.**
+
+![](//media.springernature.com/m312/springer-static/image/art%3A10.1038%2Fnature14539/MediaObjects/41586_2015_BFnature14539_Fig5_HTML.jpg)
+
+### Similar content being viewed by others
+
+![](https://media.springernature.com/w215h120/springer-static/image/art%3A10.1038%2Fs41598-024-60709-z/MediaObjects/41598_2024_60709_Fig1_HTML.png)
+
+###  [Novel applications of Convolutional Neural Networks in the age of Transformers ](https://www.nature.com/articles/s41598-024-60709-z?fromPaywallRec=true)
+
+Article Open access 01 May 2024
+
+![](https://media.springernature.com/w215h120/springer-static/image/art%3A10.1038%2Fs41598-025-86840-z/MediaObjects/41598_2025_86840_Fig1_HTML.png)
+
+###  [Screening of multi deep learning-based de novo molecular generation models and their application for specific target molecular generation ](https://www.nature.com/articles/s41598-025-86840-z?fromPaywallRec=true)
+
+Article Open access 05 February 2025
+
+![](https://media.springernature.com/w215h120/springer-static/image/art%3A10.1038%2Fs42256-025-01034-6/MediaObjects/42256_2025_1034_Fig1_HTML.png)
+
+###  [Back to recurrent processing at the crossroad of transformers and state-space models ](https://www.nature.com/articles/s42256-025-01034-6?fromPaywallRec=true)
+
+Article 15 May 2025
+
+## References
+
+  1. Krizhevsky, A., Sutskever, I. & Hinton, G. ImageNet classification with deep convolutional neural networks. In _Proc. Advances in Neural Information Processing Systems 25_ 1090–1098 (2012). **This report was a breakthrough that used convolutional nets to almost halve the error rate for object recognition, and precipitated the rapid adoption of deep learning by the computer vision community.**
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%20Advances%20in%20Neural%20Information%20Processing%20Systems%2025&pages=1090-1098&publication_year=2012&author=Krizhevsky%2CA&author=Sutskever%2CI&author=Hinton%2CG) 
+
+  2. Farabet, C., Couprie, C., Najman, L. & LeCun, Y. Learning hierarchical features for scene labeling. _IEEE Trans. Pattern Anal. Mach. Intell._ **35** , 1915–1929 (2013).
+
+[PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=23787344)  [ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Learning%20hierarchical%20features%20for%20scene%20labeling&journal=IEEE%20Trans.%20Pattern%20Anal.%20Mach.%20Intell.&volume=35&pages=1915-1929&publication_year=2013&author=Farabet%2CC&author=Couprie%2CC&author=Najman%2CL&author=LeCun%2CY) 
+
+  3. Tompson, J., Jain, A., LeCun, Y. & Bregler, C. Joint training of a convolutional network and a graphical model for human pose estimation. In _Proc. Advances in Neural Information Processing Systems 27_ 1799–1807 (2014).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%20Advances%20in%20Neural%20Information%20Processing%20Systems%2027&pages=1799-1807&publication_year=2014&author=Tompson%2CJ&author=Jain%2CA&author=LeCun%2CY&author=Bregler%2CC) 
+
+  4. Szegedy, C. et al. Going deeper with convolutions. Preprint at <http://arxiv.org/abs/1409.4842> (2014).
+
+  5. Mikolov, T., Deoras, A., Povey, D., Burget, L. & Cernocky, J. Strategies for training large scale neural network language models. In _Proc. Automatic Speech Recognition and Understanding_ 196–201 (2011).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%20Automatic%20Speech%20Recognition%20and%20Understanding&pages=196-201&publication_year=2011&author=Mikolov%2CT&author=Deoras%2CA&author=Povey%2CD&author=Burget%2CL&author=Cernocky%2CJ) 
+
+  6. Hinton, G. et al. Deep neural networks for acoustic modeling in speech recognition. _IEEE Signal Processing Magazine_ **29** , 82–97 (2012). **This joint paper from the major speech recognition laboratories, summarizing the breakthrough achieved with deep learning on the task of phonetic classification for automatic speech recognition, was the first major industrial application of deep learning.**
+
+[ADS](http://adsabs.harvard.edu/cgi-bin/nph-data_query?link_type=ABSTRACT&bibcode=2012ISPM...29...82H)  [ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Deep%20neural%20networks%20for%20acoustic%20modeling%20in%20speech%20recognition&journal=IEEE%20Signal%20Processing%20Magazine&volume=29&pages=82-97&publication_year=2012&author=Hinton%2CG) 
+
+  7. Sainath, T., Mohamed, A.-R., Kingsbury, B. & Ramabhadran, B. Deep convolutional neural networks for LVCSR. In _Proc. Acoustics, Speech and Signal Processing_ 8614–8618 (2013).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%20Acoustics%2C%20Speech%20and%20Signal%20Processing&pages=8614-8618&publication_year=2013&author=Sainath%2CT&author=Mohamed%2CA-R&author=Kingsbury%2CB&author=Ramabhadran%2CB) 
+
+  8. Ma, J., Sheridan, R. P., Liaw, A., Dahl, G. E. & Svetnik, V. Deep neural nets as a method for quantitative structure-activity relationships. _J. Chem. Inf. Model._ **55** , 263–274 (2015).
+
+[CAS](/articles/cas-redirect/1:CAS:528:DC%2BC2MXhvFGns70%3D)  [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=25635324)  [ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Deep%20neural%20nets%20as%20a%20method%20for%20quantitative%20structure-activity%20relationships&journal=J.%20Chem.%20Inf.%20Model.&volume=55&pages=263-274&publication_year=2015&author=Ma%2CJ&author=Sheridan%2CRP&author=Liaw%2CA&author=Dahl%2CGE&author=Svetnik%2CV) 
+
+  9. Ciodaro, T., Deva, D., de Seixas, J. & Damazio, D. Online particle detection with neural networks based on topological calorimetry information. _J. Phys. Conf. Series_ **368** , 012030 (2012).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Online%20particle%20detection%20with%20neural%20networks%20based%20on%20topological%20calorimetry%20information&journal=J.%20Phys.%20Conf.%20Series&volume=368&publication_year=2012&author=Ciodaro%2CT&author=Deva%2CD&author=de%20Seixas%2CJ&author=Damazio%2CD) 
+
+  10. Kaggle. Higgs boson machine learning challenge. _Kaggle_ <https://www.kaggle.com/c/higgs-boson> (2014).
+
+  11. Helmstaedter, M. et al. Connectomic reconstruction of the inner plexiform layer in the mouse retina. _Nature_ **500** , 168–174 (2013).
+
+[ADS](http://adsabs.harvard.edu/cgi-bin/nph-data_query?link_type=ABSTRACT&bibcode=2013Natur.500..168H)  [CAS](/articles/cas-redirect/1:CAS:528:DC%2BC3sXht1emtrnJ)  [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=23925239)  [ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Connectomic%20reconstruction%20of%20the%20inner%20plexiform%20layer%20in%20the%20mouse%20retina&journal=Nature&volume=500&pages=168-174&publication_year=2013&author=Helmstaedter%2CM) 
+
+  12. Leung, M. K., Xiong, H. Y., Lee, L. J. & Frey, B. J. Deep learning of the tissue-regulated splicing code. _Bioinformatics_ **30** , i121–i129 (2014).
+
+[CAS](/articles/cas-redirect/1:CAS:528:DC%2BC2cXpvFCqsLg%3D)  [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=24931975)  [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4058935)  [ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Deep%20learning%20of%20the%20tissue-regulated%20splicing%20code&journal=Bioinformatics&volume=30&pages=i121-i129&publication_year=2014&author=Leung%2CMK&author=Xiong%2CHY&author=Lee%2CLJ&author=Frey%2CBJ) 
+
+  13. Xiong, H. Y. et al. The human splicing code reveals new insights into the genetic determinants of disease. _Science_ **347** , 6218 (2015).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=The%20human%20splicing%20code%20reveals%20new%20insights%20into%20the%20genetic%20determinants%20of%20disease&journal=Science&volume=347&publication_year=2015&author=Xiong%2CHY) 
+
+  14. Collobert, R., et al. Natural language processing (almost) from scratch. _J. Mach. Learn. Res._ **12** , 2493–2537 (2011).
+
+[MATH](http://www.emis.de/MATH-item?1280.68161)  [ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Natural%20language%20processing%20%28almost%29%20from%20scratch&journal=J.%20Mach.%20Learn.%20Res.&volume=12&pages=2493-2537&publication_year=2011&author=Collobert%2CR) 
+
+  15. Bordes, A., Chopra, S. & Weston, J. Question answering with subgraph embeddings. In _Proc. Empirical Methods in Natural Language Processing_ <http://arxiv.org/abs/1406.3676v3> (2014).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%20Empirical%20Methods%20in%20Natural%20Language%20Processing&publication_year=2014&author=Bordes%2CA&author=Chopra%2CS&author=Weston%2CJ) 
+
+  16. Jean, S., Cho, K., Memisevic, R. & Bengio, Y. On using very large target vocabulary for neural machine translation. In _Proc. ACL-IJCNLP_ <http://arxiv.org/abs/1412.2007> (2015).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%20ACL-IJCNLP&publication_year=2015&author=Jean%2CS&author=Cho%2CK&author=Memisevic%2CR&author=Bengio%2CY) 
+
+  17. Sutskever, I. Vinyals, O. & Le. Q. V. Sequence to sequence learning with neural networks. In _Proc. Advances in Neural Information Processing Systems 27_ 3104–3112 (2014). **This paper showed state-of-the-art machine translation results with the architecture introduced in ref. 72, with a recurrent network trained to read a sentence in one language, produce a semantic representation of its meaning, and generate a translation in another language.**
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%20Advances%20in%20Neural%20Information%20Processing%20Systems%2027&pages=3104-3112&publication_year=2014&author=Sutskever%2CI&author=Vinyals%2CO&author=Le%2CQV) 
+
+  18. Bottou, L. & Bousquet, O. The tradeoffs of large scale learning. In _Proc. Advances in Neural Information Processing Systems 20_ 161–168 (2007).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%20Advances%20in%20Neural%20Information%20Processing%20Systems%2020&pages=161-168&publication_year=2007&author=Bottou%2CL&author=Bousquet%2CO) 
+
+  19. Duda, R. O. & Hart, P. E. _Pattern Classification and Scene Analysis_ (Wiley, 1973).
+
+[MATH](http://www.emis.de/MATH-item?0277.68056)  [ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Pattern%20Classification%20and%20Scene%20Analysis&publication_year=1973&author=Duda%2CRO&author=Hart%2CPE) 
+
+  20. Schölkopf, B. & Smola, A. _Learning with Kernels_ (MIT Press, 2002).
+
+[MATH](http://www.emis.de/MATH-item?1019.68094)  [ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Learning%20with%20Kernels&publication_year=2002&author=Sch%C3%B6lkopf%2CB&author=Smola%2CA) 
+
+  21. Bengio, Y., Delalleau, O. & Le Roux, N. The curse of highly variable functions for local kernel machines. In _Proc. Advances in Neural Information Processing Systems 18_ 107–114 (2005).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%20Advances%20in%20Neural%20Information%20Processing%20Systems%2018&pages=107-114&publication_year=2005&author=Bengio%2CY&author=Delalleau%2CO&author=Le%20Roux%2CN) 
+
+  22. Selfridge, O. G. Pandemonium: a paradigm for learning in mechanisation of thought processes. In _Proc. Symposium on Mechanisation of Thought Processes_ 513–526 (1958).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%20Symposium%20on%20Mechanisation%20of%20Thought%20Processes&pages=513-526&publication_year=1958&author=Selfridge%2COG) 
+
+  23. Rosenblatt, F. _The Perceptron — A Perceiving and Recognizing Automaton_. Tech. Rep. 85-460-1 (Cornell Aeronautical Laboratory, 1957).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=The%20Perceptron%20%E2%80%94%20A%20Perceiving%20and%20Recognizing%20Automaton&publication_year=1957&author=Rosenblatt%2CF) 
+
+  24. Werbos, P. _Beyond Regression: New Tools for Prediction and Analysis in the Behavioral Sciences_. PhD thesis, Harvard Univ. (1974).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Beyond%20Regression%3A%20New%20Tools%20for%20Prediction%20and%20Analysis%20in%20the%20Behavioral%20Sciences&publication_year=1974&author=Werbos%2CP) 
+
+  25. Parker, D. B. _Learning Logic_ Report TR–47 (MIT Press, 1985).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Learning%20Logic&publication_year=1985&author=Parker%2CDB) 
+
+  26. LeCun, Y. Une procédure d'apprentissage pour Réseau à seuil assymétrique in _Cognitiva 85: a la Frontière de l'Intelligence Artificielle, des Sciences de la Connaissance et des Neurosciences_ [in French] 599–604 (1985).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Cognitiva%2085%3A%20a%20la%20Fronti%C3%A8re%20de%20l%27Intelligence%20Artificielle%2C%20des%20Sciences%20de%20la%20Connaissance%20et%20des%20Neurosciences&pages=599-604&publication_year=1985&author=LeCun%2CY) 
+
+  27. Rumelhart, D. E., Hinton, G. E. & Williams, R. J. Learning representations by back-propagating errors. _Nature_ **323** , 533–536 (1986).
+
+[ADS](http://adsabs.harvard.edu/cgi-bin/nph-data_query?link_type=ABSTRACT&bibcode=1986Natur.323..533R)  [MATH](http://www.emis.de/MATH-item?1369.68284)  [ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Learning%20representations%20by%20back-propagating%20errors&journal=Nature&volume=323&pages=533-536&publication_year=1986&author=Rumelhart%2CDE&author=Hinton%2CGE&author=Williams%2CRJ) 
+
+  28. Glorot, X., Bordes, A. & Bengio. Y. Deep sparse rectifier neural networks. In _Proc. 14th International Conference on Artificial Intelligence and Statistics_ 315–323 (2011). **This paper showed that supervised training of very deep neural networks is much faster if the hidden layers are composed of ReLU.**
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%2014th%20International%20Conference%20on%20Artificial%20Intelligence%20and%20Statistics&pages=315-323&publication_year=2011&author=Glorot%2CX&author=Bordes%2CA&author=Bengio%2CY) 
+
+  29. Dauphin, Y. et al. Identifying and attacking the saddle point problem in high-dimensional non-convex optimization. In _Proc. Advances in Neural Information Processing Systems 27_ 2933–2941 (2014).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%20Advances%20in%20Neural%20Information%20Processing%20Systems%2027&pages=2933-2941&publication_year=2014&author=Dauphin%2CY) 
+
+  30. Choromanska, A., Henaff, M., Mathieu, M., Arous, G. B. & LeCun, Y. The loss surface of multilayer networks. In _Proc. Conference on AI and Statistics_ <http://arxiv.org/abs/1412.0233> (2014).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%20Conference%20on%20AI%20and%20Statistics&publication_year=2014&author=Choromanska%2CA&author=Henaff%2CM&author=Mathieu%2CM&author=Arous%2CGB&author=LeCun%2CY) 
+
+  31. Hinton, G. E. What kind of graphical model is the brain? In _Proc. 19th International Joint Conference on Artificial intelligence_ 1765–1775 (2005).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%2019th%20International%20Joint%20Conference%20on%20Artificial%20intelligence&pages=1765-1775&publication_year=2005&author=Hinton%2CGE) 
+
+  32. Hinton, G. E., Osindero, S. & Teh, Y.-W. A fast learning algorithm for deep belief nets. _Neural Comp._ **18** , 1527–1554 (2006). **This paper introduced a novel and effective way of training very deep neural networks by pre-training one hidden layer at a time using the unsupervised learning procedure for restricted Boltzmann machines.**
+
+[MathSciNet](http://www.ams.org/mathscinet-getitem?mr=2224485)  [MATH](http://www.emis.de/MATH-item?1106.68094)  [ Google Scholar](http://scholar.google.com/scholar_lookup?&title=A%20fast%20learning%20algorithm%20for%20deep%20belief%20nets&journal=Neural%20Comp.&volume=18&pages=1527-1554&publication_year=2006&author=Hinton%2CGE&author=Osindero%2CS&author=Teh%2CY-W) 
+
+  33. Bengio, Y., Lamblin, P., Popovici, D. & Larochelle, H. Greedy layer-wise training of deep networks. In _Proc_. _Advances in Neural Information Processing Systems 19_ 153–160 (2006). **This report demonstrated that the unsupervised pre-training method introduced in ref. 32 significantly improves performance on test data and generalizes the method to other unsupervised representation-learning techniques, such as auto-encoders.**
+
+  34. Ranzato, M., Poultney, C., Chopra, S. & LeCun, Y. Efficient learning of sparse representations with an energy-based model. In _Proc. Advances in Neural Information Processing Systems 19_ 1137–1144 (2006).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%20Advances%20in%20Neural%20Information%20Processing%20Systems%2019&pages=1137-1144&publication_year=2006&author=Ranzato%2CM&author=Poultney%2CC&author=Chopra%2CS&author=LeCun%2CY) 
+
+  35. Hinton, G. E. & Salakhutdinov, R. Reducing the dimensionality of data with neural networks. _Science_ **313** , 504–507 (2006).
+
+[ADS](http://adsabs.harvard.edu/cgi-bin/nph-data_query?link_type=ABSTRACT&bibcode=2006Sci...313..504H)  [MathSciNet](http://www.ams.org/mathscinet-getitem?mr=2242509)  [CAS](/articles/cas-redirect/1:CAS:528:DC%2BD28Xnt1KntrY%3D)  [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=16873662)  [MATH](http://www.emis.de/MATH-item?1226.68083)  [ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Reducing%20the%20dimensionality%20of%20data%20with%20neural%20networks&journal=Science&volume=313&pages=504-507&publication_year=2006&author=Hinton%2CGE&author=Salakhutdinov%2CR) 
+
+  36. Sermanet, P., Kavukcuoglu, K., Chintala, S. & LeCun, Y. Pedestrian detection with unsupervised multi-stage feature learning. In _Proc. International Conference on Computer Vision and Pattern Recognition_ <http://arxiv.org/abs/1212.0142> (2013).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%20International%20Conference%20on%20Computer%20Vision%20and%20Pattern%20Recognition&publication_year=2013&author=Sermanet%2CP&author=Kavukcuoglu%2CK&author=Chintala%2CS&author=LeCun%2CY) 
+
+  37. Raina, R., Madhavan, A. & Ng, A. Y. Large-scale deep unsupervised learning using graphics processors. In _Proc. 26th Annual International Conference on Machine Learning_ 873–880 (2009).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%2026th%20Annual%20International%20Conference%20on%20Machine%20Learning&pages=873-880&publication_year=2009&author=Raina%2CR&author=Madhavan%2CA&author=Ng%2CAY) 
+
+  38. Mohamed, A.-R., Dahl, G. E. & Hinton, G. Acoustic modeling using deep belief networks. _IEEE Trans. Audio Speech Lang. Process._ **20** , 14–22 (2012).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Acoustic%20modeling%20using%20deep%20belief%20networks&journal=IEEE%20Trans.%20Audio%20Speech%20Lang.%20Process.&volume=20&pages=14-22&publication_year=2012&author=Mohamed%2CA-R&author=Dahl%2CGE&author=Hinton%2CG) 
+
+  39. Dahl, G. E., Yu, D., Deng, L. & Acero, A. Context-dependent pre-trained deep neural networks for large vocabulary speech recognition. _IEEE Trans. Audio Speech Lang. Process._ **20** , 33–42 (2012).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Context-dependent%20pre-trained%20deep%20neural%20networks%20for%20large%20vocabulary%20speech%20recognition&journal=IEEE%20Trans.%20Audio%20Speech%20Lang.%20Process.&volume=20&pages=33-42&publication_year=2012&author=Dahl%2CGE&author=Yu%2CD&author=Deng%2CL&author=Acero%2CA) 
+
+  40. Bengio, Y., Courville, A. & Vincent, P. Representation learning: a review and new perspectives. _IEEE Trans. Pattern Anal. Machine Intell._ **35** , 1798–1828 (2013).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Representation%20learning%3A%20a%20review%20and%20new%20perspectives&journal=IEEE%20Trans.%20Pattern%20Anal.%20Machine%20Intell.&volume=35&pages=1798-1828&publication_year=2013&author=Bengio%2CY&author=Courville%2CA&author=Vincent%2CP) 
+
+  41. LeCun, Y. et al. Handwritten digit recognition with a back-propagation network. In _Proc. Advances in Neural Information Processing Systems_ 396–404 (1990). **This is the first paper on convolutional networks trained by backpropagation for the task of classifying low-resolution images of handwritten digits.**
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%20Advances%20in%20Neural%20Information%20Processing%20Systems&pages=396-404&publication_year=1990&author=LeCun%2CY) 
+
+  42. LeCun, Y., Bottou, L., Bengio, Y. & Haffner, P. Gradient-based learning applied to document recognition. _Proc. IEEE_ **86** , 2278–2324 (1998). **This overview paper on the principles of end-to-end training of modular systems such as deep neural networks using gradient-based optimization showed how neural networks (and in particular convolutional nets) can be combined with search or inference mechanisms to model complex outputs that are interdependent, such as sequences of characters associated with the content of a document.**
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Gradient-based%20learning%20applied%20to%20document%20recognition&journal=Proc.%20IEEE&volume=86&pages=2278-2324&publication_year=1998&author=LeCun%2CY&author=Bottou%2CL&author=Bengio%2CY&author=Haffner%2CP) 
+
+  43. Hubel, D. H. & Wiesel, T. N. Receptive fields, binocular interaction, and functional architecture in the cat's visual cortex. _J. Physiol._ **160** , 106–154 (1962).
+
+[CAS](/articles/cas-redirect/1:STN:280:DyaF38%2FltFSisA%3D%3D)  [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=14449617)  [PubMed Central](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC1359523)  [ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Receptive%20fields%2C%20binocular%20interaction%2C%20and%20functional%20architecture%20in%20the%20cat%27s%20visual%20cortex&journal=J.%20Physiol.&volume=160&pages=106-154&publication_year=1962&author=Hubel%2CDH&author=Wiesel%2CTN) 
+
+  44. Felleman, D. J. & Essen, D. C. V. Distributed hierarchical processing in the primate cerebral cortex. _Cereb. Cortex_ **1** , 1–47 (1991).
+
+[CAS](/articles/cas-redirect/1:STN:280:DyaK38zltlGmsg%3D%3D)  [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=1822724)  [ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Distributed%20hierarchical%20processing%20in%20the%20primate%20cerebral%20cortex&journal=Cereb.%20Cortex&volume=1&pages=1-47&publication_year=1991&author=Felleman%2CDJ&author=Essen%2CDCV) 
+
+  45. Cadieu, C. F. et al. Deep neural networks rival the representation of primate it cortex for core visual object recognition. _PLoS Comp. Biol._ **10** , e1003963 (2014).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Deep%20neural%20networks%20rival%20the%20representation%20of%20primate%20it%20cortex%20for%20core%20visual%20object%20recognition&journal=PLoS%20Comp.%20Biol.&volume=10&publication_year=2014&author=Cadieu%2CCF) 
+
+  46. Fukushima, K. & Miyake, S. Neocognitron: a new algorithm for pattern recognition tolerant of deformations and shifts in position. _Pattern Recognition_ **15** , 455–469 (1982).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Neocognitron%3A%20a%20new%20algorithm%20for%20pattern%20recognition%20tolerant%20of%20deformations%20and%20shifts%20in%20position&journal=Pattern%20Recognition&volume=15&pages=455-469&publication_year=1982&author=Fukushima%2CK&author=Miyake%2CS) 
+
+  47. Waibel, A., Hanazawa, T., Hinton, G. E., Shikano, K. & Lang, K. Phoneme recognition using time-delay neural networks. _IEEE Trans. Acoustics Speech Signal Process._ **37** , 328–339 (1989).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Phoneme%20recognition%20using%20time-delay%20neural%20networks&journal=IEEE%20Trans.%20Acoustics%20Speech%20Signal%20Process.&volume=37&pages=328-339&publication_year=1989&author=Waibel%2CA&author=Hanazawa%2CT&author=Hinton%2CGE&author=Shikano%2CK&author=Lang%2CK) 
+
+  48. Bottou, L., Fogelman-Soulié, F., Blanchet, P. & Lienard, J. Experiments with time delay networks and dynamic time warping for speaker independent isolated digit recognition. In _Proc. EuroSpeech 89_ 537–540 (1989).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%20EuroSpeech%2089&pages=537-540&publication_year=1989&author=Bottou%2CL&author=Fogelman-Souli%C3%A9%2CF&author=Blanchet%2CP&author=Lienard%2CJ) 
+
+  49. Simard, D., Steinkraus, P. Y. & Platt, J. C. Best practices for convolutional neural networks. In _Proc. Document Analysis and Recognition_ 958–963 (2003).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%20Document%20Analysis%20and%20Recognition&pages=958-963&publication_year=2003&author=Simard%2CD&author=Steinkraus%2CPY&author=Platt%2CJC) 
+
+  50. Vaillant, R., Monrocq, C. & LeCun, Y. Original approach for the localisation of objects in images. In _Proc. Vision, Image, and Signal Processing_ **141** , 245–250 (1994).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%20Vision%2C%20Image%2C%20and%20Signal%20Processing&pages=245-250&publication_year=1994&author=Vaillant%2CR&author=Monrocq%2CC&author=LeCun%2CY) 
+
+  51. Nowlan, S. & Platt, J. in _Neural Information Processing Systems_ 901–908 (1995).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Neural%20Information%20Processing%20Systems&pages=901-908&publication_year=1995&author=Nowlan%2CS&author=Platt%2CJ) 
+
+  52. Lawrence, S., Giles, C. L., Tsoi, A. C. & Back, A. D. Face recognition: a convolutional neural-network approach. _IEEE Trans. Neural Networks_ **8** , 98–113 (1997).
+
+[CAS](/articles/cas-redirect/1:STN:280:DC%2BD1c%2FpvVamug%3D%3D)  [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=18255614)  [ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Face%20recognition%3A%20a%20convolutional%20neural-network%20approach&journal=IEEE%20Trans.%20Neural%20Networks&volume=8&pages=98-113&publication_year=1997&author=Lawrence%2CS&author=Giles%2CCL&author=Tsoi%2CAC&author=Back%2CAD) 
+
+  53. Ciresan, D., Meier, U. Masci, J. & Schmidhuber, J. Multi-column deep neural network for traffic sign classification. _Neural Networks_ **32** , 333–338 (2012).
+
+[PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=22386783)  [ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Multi-column%20deep%20neural%20network%20for%20traffic%20sign%20classification&journal=Neural%20Networks&volume=32&pages=333-338&publication_year=2012&author=Ciresan%2CD&author=Meier%2CU&author=Masci%2CJ&author=Schmidhuber%2CJ) 
+
+  54. Ning, F. et al. Toward automatic phenotyping of developing embryos from videos. _IEEE Trans. Image Process._ **14** , 1360–1371 (2005).
+
+[ADS](http://adsabs.harvard.edu/cgi-bin/nph-data_query?link_type=ABSTRACT&bibcode=2005ITIP...14.1360N)  [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=16190471)  [ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Toward%20automatic%20phenotyping%20of%20developing%20embryos%20from%20videos&journal=IEEE%20Trans.%20Image%20Process.&volume=14&pages=1360-1371&publication_year=2005&author=Ning%2CF) 
+
+  55. Turaga, S. C. et al. Convolutional networks can learn to generate affinity graphs for image segmentation. _Neural Comput._ **22** , 511–538 (2010).
+
+[PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=19922289)  [MATH](http://www.emis.de/MATH-item?1183.92055)  [ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Convolutional%20networks%20can%20learn%20to%20generate%20affinity%20graphs%20for%20image%20segmentation&journal=Neural%20Comput.&volume=22&pages=511-538&publication_year=2010&author=Turaga%2CSC) 
+
+  56. Garcia, C. & Delakis, M. Convolutional face finder: a neural architecture for fast and robust face detection. _IEEE Trans. Pattern Anal. Machine Intell._ **26** , 1408–1423 (2004).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Convolutional%20face%20finder%3A%20a%20neural%20architecture%20for%20fast%20and%20robust%20face%20detection&journal=IEEE%20Trans.%20Pattern%20Anal.%20Machine%20Intell.&volume=26&pages=1408-1423&publication_year=2004&author=Garcia%2CC&author=Delakis%2CM) 
+
+  57. Osadchy, M., LeCun, Y. & Miller, M. Synergistic face detection and pose estimation with energy-based models. _J. Mach. Learn. Res._ **8** , 1197–1215 (2007).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Synergistic%20face%20detection%20and%20pose%20estimation%20with%20energy-based%20models&journal=J.%20Mach.%20Learn.%20Res.&volume=8&pages=1197-1215&publication_year=2007&author=Osadchy%2CM&author=LeCun%2CY&author=Miller%2CM) 
+
+  58. Tompson, J., Goroshin, R. R., Jain, A., LeCun, Y. Y. & Bregler, C. C. Efficient object localization using convolutional networks. In _Proc. Conference on Computer Vision and Pattern Recognition_ <http://arxiv.org/abs/1411.4280> (2014).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%20Conference%20on%20Computer%20Vision%20and%20Pattern%20Recognition&publication_year=2014&author=Tompson%2CJ&author=Goroshin%2CRR&author=Jain%2CA&author=LeCun%2CYY&author=Bregler%2CCC) 
+
+  59. Taigman, Y., Yang, M., Ranzato, M. & Wolf, L. Deepface: closing the gap to human-level performance in face verification. In _Proc. Conference on Computer Vision and Pattern Recognition_ 1701–1708 (2014).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%20Conference%20on%20Computer%20Vision%20and%20Pattern%20Recognition&pages=1701-1708&publication_year=2014&author=Taigman%2CY&author=Yang%2CM&author=Ranzato%2CM&author=Wolf%2CL) 
+
+  60. Hadsell, R. et al. Learning long-range vision for autonomous off-road driving. _J. Field Robot._ **26** , 120–144 (2009).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Learning%20long-range%20vision%20for%20autonomous%20off-road%20driving&journal=J.%20Field%20Robot.&volume=26&pages=120-144&publication_year=2009&author=Hadsell%2CR) 
+
+  61. Farabet, C., Couprie, C., Najman, L. & LeCun, Y. Scene parsing with multiscale feature learning, purity trees, and optimal covers. In _Proc. International Conference on Machine Learning_ <http://arxiv.org/abs/1202.2160> (2012).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%20International%20Conference%20on%20Machine%20Learning&publication_year=2012&author=Farabet%2CC&author=Couprie%2CC&author=Najman%2CL&author=LeCun%2CY) 
+
+  62. Srivastava, N., Hinton, G., Krizhevsky, A., Sutskever, I. & Salakhutdinov, R. Dropout: a simple way to prevent neural networks from overfitting. _J. Machine Learning Res._ **15** , 1929–1958 (2014).
+
+[MathSciNet](http://www.ams.org/mathscinet-getitem?mr=3231592)  [MATH](http://www.emis.de/MATH-item?1318.68153)  [ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Dropout%3A%20a%20simple%20way%20to%20prevent%20neural%20networks%20from%20overfitting&journal=J.%20Machine%20Learning%20Res.&volume=15&pages=1929-1958&publication_year=2014&author=Srivastava%2CN&author=Hinton%2CG&author=Krizhevsky%2CA&author=Sutskever%2CI&author=Salakhutdinov%2CR) 
+
+  63. Sermanet, P. et al. Overfeat: integrated recognition, localization and detection using convolutional networks. In _Proc. International Conference on Learning Representations_ <http://arxiv.org/abs/1312.6229> (2014).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%20International%20Conference%20on%20Learning%20Representations&publication_year=2014&author=Sermanet%2CP) 
+
+  64. Girshick, R., Donahue, J., Darrell, T. & Malik, J. Rich feature hierarchies for accurate object detection and semantic segmentation. In _Proc. Conference on Computer Vision and Pattern Recognition_ 580–587 (2014).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%20Conference%20on%20Computer%20Vision%20and%20Pattern%20Recognition&pages=580-587&publication_year=2014&author=Girshick%2CR&author=Donahue%2CJ&author=Darrell%2CT&author=Malik%2CJ) 
+
+  65. Simonyan, K. & Zisserman, A. Very deep convolutional networks for large-scale image recognition. In _Proc. International Conference on Learning Representations_ <http://arxiv.org/abs/1409.1556> (2014).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%20International%20Conference%20on%20Learning%20Representations&publication_year=2014&author=Simonyan%2CK&author=Zisserman%2CA) 
+
+  66. Boser, B., Sackinger, E., Bromley, J., LeCun, Y. & Jackel, L. An analog neural network processor with programmable topology. _J. Solid State Circuits_ **26** , 2017–2025 (1991).
+
+[ADS](http://adsabs.harvard.edu/cgi-bin/nph-data_query?link_type=ABSTRACT&bibcode=1991IJSSC..26.2017B)  [ Google Scholar](http://scholar.google.com/scholar_lookup?&title=An%20analog%20neural%20network%20processor%20with%20programmable%20topology&journal=J.%20Solid%20State%20Circuits&volume=26&pages=2017-2025&publication_year=1991&author=Boser%2CB&author=Sackinger%2CE&author=Bromley%2CJ&author=LeCun%2CY&author=Jackel%2CL) 
+
+  67. Farabet, C. et al. Large-scale FPGA-based convolutional networks. In _Scaling up Machine Learning: Parallel and Distributed Approaches_ (eds Bekkerman, R., Bilenko, M. & Langford, J.) 399–419 (Cambridge Univ. Press, 2011).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Scaling%20up%20Machine%20Learning%3A%20Parallel%20and%20Distributed%20Approaches&pages=399-419&publication_year=2011&author=Farabet%2CC) 
+
+  68. Bengio, Y. _Learning Deep Architectures for AI_ (Now, 2009).
+
+[MATH](http://www.emis.de/MATH-item?1192.68503)  [ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Learning%20Deep%20Architectures%20for%20AI&publication_year=2009&author=Bengio%2CY) 
+
+  69. Montufar, G. & Morton, J. When does a mixture of products contain a product of mixtures? _J. Discrete Math._ **29** , 321–347 (2014).
+
+[MathSciNet](http://www.ams.org/mathscinet-getitem?mr=3310972)  [MATH](http://www.emis.de/MATH-item?1328.68170)  [ Google Scholar](http://scholar.google.com/scholar_lookup?&title=When%20does%20a%20mixture%20of%20products%20contain%20a%20product%20of%20mixtures%3F&journal=J.%20Discrete%20Math.&volume=29&pages=321-347&publication_year=2014&author=Montufar%2CG&author=Morton%2CJ) 
+
+  70. Montufar, G. F., Pascanu, R., Cho, K. & Bengio, Y. On the number of linear regions of deep neural networks. In _Proc. Advances in Neural Information Processing Systems 27_ 2924–2932 (2014).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%20Advances%20in%20Neural%20Information%20Processing%20Systems%2027&pages=2924-2932&publication_year=2014&author=Montufar%2CGF&author=Pascanu%2CR&author=Cho%2CK&author=Bengio%2CY) 
+
+  71. Bengio, Y., Ducharme, R. & Vincent, P. A neural probabilistic language model. In _Proc. Advances in Neural Information Processing Systems 13_ 932–938 (2001). **This paper introduced neural language models, which learn to convert a word symbol into a word vector or word embedding composed of learned semantic features in order to predict the next word in a sequence.**
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%20Advances%20in%20Neural%20Information%20Processing%20Systems%2013&pages=932-938&publication_year=2001&author=Bengio%2CY&author=Ducharme%2CR&author=Vincent%2CP) 
+
+  72. Cho, K. et al. Learning phrase representations using RNN encoder-decoder for statistical machine translation. In _Proc. Conference on Empirical Methods in Natural Language Processing_ 1724–1734 (2014).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%20Conference%20on%20Empirical%20Methods%20in%20Natural%20Language%20Processing&pages=1724-1734&publication_year=2014&author=Cho%2CK) 
+
+  73. Schwenk, H. Continuous space language models. _Computer Speech Lang._ **21** , 492–518 (2007).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Continuous%20space%20language%20models&journal=Computer%20Speech%20Lang.&volume=21&pages=492-518&publication_year=2007&author=Schwenk%2CH) 
+
+  74. Socher, R., Lin, C. C-Y., Manning, C. & Ng, A. Y. Parsing natural scenes and natural language with recursive neural networks. In _Proc. International Conference on Machine Learning_ 129–136 (2011).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%20International%20Conference%20on%20Machine%20Learning&pages=129-136&publication_year=2011&author=Socher%2CR&author=Lin%2CCC-Y&author=Manning%2CC&author=Ng%2CAY) 
+
+  75. Mikolov, T., Sutskever, I., Chen, K., Corrado, G. & Dean, J. Distributed representations of words and phrases and their compositionality. In _Proc. Advances in Neural Information Processing Systems 26_ 3111–3119 (2013).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%20Advances%20in%20Neural%20Information%20Processing%20Systems%2026&pages=3111-3119&publication_year=2013&author=Mikolov%2CT&author=Sutskever%2CI&author=Chen%2CK&author=Corrado%2CG&author=Dean%2CJ) 
+
+  76. Bahdanau, D., Cho, K. & Bengio, Y. Neural machine translation by jointly learning to align and translate. In _Proc. International Conference on Learning Representations_ <http://arxiv.org/abs/1409.0473> (2015).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%20International%20Conference%20on%20Learning%20Representations&publication_year=2015&author=Bahdanau%2CD&author=Cho%2CK&author=Bengio%2CY) 
+
+  77. Hochreiter, S. Untersuchungen zu dynamischen neuronalen Netzen [in German] Diploma thesis, T.U. Münich (1991).
+
+  78. Bengio, Y., Simard, P. & Frasconi, P. Learning long-term dependencies with gradient descent is difficult. _IEEE Trans. Neural Networks_ **5** , 157–166 (1994).
+
+[CAS](/articles/cas-redirect/1:STN:280:DC%2BD1c7gvFansQ%3D%3D)  [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=18267787)  [ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Learning%20long-term%20dependencies%20with%20gradient%20descent%20is%20difficult&journal=IEEE%20Trans.%20Neural%20Networks&volume=5&pages=157-166&publication_year=1994&author=Bengio%2CY&author=Simard%2CP&author=Frasconi%2CP) 
+
+  79. Hochreiter, S. & Schmidhuber, J. Long short-term memory. _Neural Comput._ **9** , 1735–1780 (1997). **This paper introduced LSTM recurrent networks, which have become a crucial ingredient in recent advances with recurrent networks because they are good at learning long-range dependencies.**
+
+[CAS](/articles/cas-redirect/1:STN:280:DyaK1c%2FhvVahsQ%3D%3D)  [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=9377276)  [ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Long%20short-term%20memory&journal=Neural%20Comput.&volume=9&pages=1735-1780&publication_year=1997&author=Hochreiter%2CS&author=Schmidhuber%2CJ) 
+
+  80. ElHihi, S. & Bengio, Y. Hierarchical recurrent neural networks for long-term dependencies. In _Proc. Advances in Neural Information Processing Systems 8_ <http://papers.nips.cc/paper/1102-hierarchical-recurrent-neural-networks-for-long-term-dependencies> (1995).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%20Advances%20in%20Neural%20Information%20Processing%20Systems%208&publication_year=1995&author=ElHihi%2CS&author=Bengio%2CY) 
+
+  81. Sutskever, I. _Training Recurrent Neural Networks_. PhD thesis, Univ. Toronto (2012).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Training%20Recurrent%20Neural%20Networks&publication_year=2012&author=Sutskever%2CI) 
+
+  82. Pascanu, R., Mikolov, T. & Bengio, Y. On the difficulty of training recurrent neural networks. In _Proc. 30th International Conference on Machine Learning_ 1310–1318 (2013).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%2030th%20International%20Conference%20on%20Machine%20Learning&pages=1310-1318&publication_year=2013&author=Pascanu%2CR&author=Mikolov%2CT&author=Bengio%2CY) 
+
+  83. Sutskever, I., Martens, J. & Hinton, G. E. Generating text with recurrent neural networks. In _Proc. 28th International Conference on Machine Learning_ 1017–1024 (2011).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%2028th%20International%20Conference%20on%20Machine%20Learning&pages=1017-1024&publication_year=2011&author=Sutskever%2CI&author=Martens%2CJ&author=Hinton%2CGE) 
+
+  84. Lakoff, G. & Johnson, M. _Metaphors We Live By_ (Univ. Chicago Press, 2008).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Metaphors%20We%20Live%20By&publication_year=2008&author=Lakoff%2CG&author=Johnson%2CM) 
+
+  85. Rogers, T. T. & McClelland, J. L. _Semantic Cognition: A Parallel Distributed Processing Approach_ (MIT Press, 2004).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Semantic%20Cognition%3A%20A%20Parallel%20Distributed%20Processing%20Approach&publication_year=2004&author=Rogers%2CTT&author=McClelland%2CJL) 
+
+  86. Xu, K. et al. Show, attend and tell: Neural image caption generation with visual attention. In _Proc. International Conference on Learning Representations_ <http://arxiv.org/abs/1502.03044> (2015).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%20International%20Conference%20on%20Learning%20Representations&publication_year=2015&author=Xu%2CK) 
+
+  87. Graves, A., Mohamed, A.-R. & Hinton, G. Speech recognition with deep recurrent neural networks. In _Proc. International Conference on Acoustics, Speech and Signal Processing_ 6645–6649 (2013).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%20International%20Conference%20on%20Acoustics%2C%20Speech%20and%20Signal%20Processing&pages=6645-6649&publication_year=2013&author=Graves%2CA&author=Mohamed%2CA-R&author=Hinton%2CG) 
+
+  88. Graves, A., Wayne, G. & Danihelka, I. Neural Turing machines. <http://arxiv.org/abs/1410.5401> (2014).
+
+  89. Weston, J. Chopra, S. & Bordes, A. Memory networks. <http://arxiv.org/abs/1410.3916> (2014).
+
+  90. Weston, J., Bordes, A., Chopra, S. & Mikolov, T. Towards AI-complete question answering: a set of prerequisite toy tasks. <http://arxiv.org/abs/1502.05698> (2015).
+
+  91. Hinton, G. E., Dayan, P., Frey, B. J. & Neal, R. M. The wake-sleep algorithm for unsupervised neural networks. _Science_ **268** , 1558–1161 (1995).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=The%20wake-sleep%20algorithm%20for%20unsupervised%20neural%20networks&journal=Science&volume=268&pages=1558-1161&publication_year=1995&author=Hinton%2CGE&author=Dayan%2CP&author=Frey%2CBJ&author=Neal%2CRM) 
+
+  92. Salakhutdinov, R. & Hinton, G. Deep Boltzmann machines. In _Proc. International Conference on Artificial Intelligence and Statistics_ 448–455 (2009).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%20International%20Conference%20on%20Artificial%20Intelligence%20and%20Statistics&pages=448-455&publication_year=2009&author=Salakhutdinov%2CR&author=Hinton%2CG) 
+
+  93. Vincent, P., Larochelle, H., Bengio, Y. & Manzagol, P.-A. Extracting and composing robust features with denoising autoencoders. In _Proc. 25th International Conference on Machine Learning_ 1096–1103 (2008).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%2025th%20International%20Conference%20on%20Machine%20Learning&pages=1096-1103&publication_year=2008&author=Vincent%2CP&author=Larochelle%2CH&author=Bengio%2CY&author=Manzagol%2CP-A) 
+
+  94. Kavukcuoglu, K. et al. Learning convolutional feature hierarchies for visual recognition. In _Proc. Advances in Neural Information Processing Systems 23_ 1090–1098 (2010).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%20Advances%20in%20Neural%20Information%20Processing%20Systems%2023&pages=1090-1098&publication_year=2010&author=Kavukcuoglu%2CK) 
+
+  95. Gregor, K. & LeCun, Y. Learning fast approximations of sparse coding. In _Proc. International Conference on Machine Learning_ 399–406 (2010).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%20International%20Conference%20on%20Machine%20Learning&pages=399-406&publication_year=2010&author=Gregor%2CK&author=LeCun%2CY) 
+
+  96. Ranzato, M., Mnih, V., Susskind, J. M. & Hinton, G. E. Modeling natural images using gated MRFs. _IEEE Trans. Pattern Anal. Machine Intell._ **35** , 2206–2222 (2013).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Modeling%20natural%20images%20using%20gated%20MRFs&journal=IEEE%20Trans.%20Pattern%20Anal.%20Machine%20Intell.&volume=35&pages=2206-2222&publication_year=2013&author=Ranzato%2CM&author=Mnih%2CV&author=Susskind%2CJM&author=Hinton%2CGE) 
+
+  97. Bengio, Y., Thibodeau-Laufer, E., Alain, G. & Yosinski, J. Deep generative stochastic networks trainable by backprop. In _Proc. 31st International Conference on Machine Learning_ 226–234 (2014).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%2031st%20International%20Conference%20on%20Machine%20Learning&pages=226-234&publication_year=2014&author=Bengio%2CY&author=Thibodeau-Laufer%2CE&author=Alain%2CG&author=Yosinski%2CJ) 
+
+  98. Kingma, D., Rezende, D., Mohamed, S. & Welling, M. Semi-supervised learning with deep generative models. In _Proc. Advances in Neural Information Processing Systems 27_ 3581–3589 (2014).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%20Advances%20in%20Neural%20Information%20Processing%20Systems%2027&pages=3581-3589&publication_year=2014&author=Kingma%2CD&author=Rezende%2CD&author=Mohamed%2CS&author=Welling%2CM) 
+
+  99. Ba, J., Mnih, V. & Kavukcuoglu, K. Multiple object recognition with visual attention. In _Proc. International Conference on Learning Representations_ <http://arxiv.org/abs/1412.7755> (2014).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%20International%20Conference%20on%20Learning%20Representations&publication_year=2014&author=Ba%2CJ&author=Mnih%2CV&author=Kavukcuoglu%2CK) 
+
+  100. Mnih, V. et al. Human-level control through deep reinforcement learning. _Nature_ **518** , 529–533 (2015).
+
+[ADS](http://adsabs.harvard.edu/cgi-bin/nph-data_query?link_type=ABSTRACT&bibcode=2015Natur.518..529M)  [CAS](/articles/cas-redirect/1:CAS:528:DC%2BC2MXjsVagur0%3D)  [PubMed](http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=Retrieve&db=PubMed&dopt=Abstract&list_uids=25719670)  [ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Human-level%20control%20through%20deep%20reinforcement%20learning&journal=Nature&volume=518&pages=529-533&publication_year=2015&author=Mnih%2CV) 
+
+  101. Bottou, L. From machine learning to machine reasoning. _Mach. Learn._ **94** , 133–149 (2014).
+
+[MathSciNet](http://www.ams.org/mathscinet-getitem?mr=3149132)  [ Google Scholar](http://scholar.google.com/scholar_lookup?&title=From%20machine%20learning%20to%20machine%20reasoning&journal=Mach.%20Learn.&volume=94&pages=133-149&publication_year=2014&author=Bottou%2CL) 
+
+  102. Vinyals, O., Toshev, A., Bengio, S. & Erhan, D. Show and tell: a neural image caption generator. In _Proc. International Conference on Machine Learning_ <http://arxiv.org/abs/1502.03044> (2014).
+
+[ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Proc.%20International%20Conference%20on%20Machine%20Learning&publication_year=2014&author=Vinyals%2CO&author=Toshev%2CA&author=Bengio%2CS&author=Erhan%2CD) 
+
+  103. van der Maaten, L. & Hinton, G. E. Visualizing data using t-SNE. _J. Mach. Learn.Research_ **9** , 2579–2605 (2008).
+
+[MATH](http://www.emis.de/MATH-item?1225.68219)  [ Google Scholar](http://scholar.google.com/scholar_lookup?&title=Visualizing%20data%20using%20t-SNE&journal=J.%20Mach.%20Learn.Research&volume=9&pages=2579-2605&publication_year=2008&author=van%20der%20Maaten%2CL&author=Hinton%2CGE) 
+
+
+
+
+[Download references](https://citation-needed.springer.com/v2/references/10.1038/nature14539?format=refman&flavour=references)
+
+## Acknowledgements
+
+The authors would like to thank the Natural Sciences and Engineering Research Council of Canada, the Canadian Institute For Advanced Research (CIFAR), the National Science Foundation and Office of Naval Research for support. Y.L. and Y.B. are CIFAR fellows.
+
+## Author information
+
+### Authors and Affiliations
+
+  1. Facebook AI Research, 770 Broadway, New York, 10003, New York, USA
+
+Yann LeCun
+
+  2. New York University, 715 Broadway, New York, 10003, New York, USA
+
+Yann LeCun
+
+  3. Department of Computer Science and Operations Research Université de Montréal, Pavillon André-Aisenstadt, PO Box 6128 Centre-Ville STN, Montréal, H3C 3J7, Quebec, Canada
+
+Yoshua Bengio
+
+  4. Google, 1600 Amphitheatre Parkway, Mountain View, 94043, California, USA
+
+Geoffrey Hinton
+
+  5. Department of Computer Science, University of Toronto, 6 King's College Road, Toronto, M5S 3G4, Ontario, Canada
+
+Geoffrey Hinton
+
+
+
+
+Authors
+
+  1. Yann LeCun
+
+[View author publications](/search?author=Yann%20LeCun)
+
+Search author on:[PubMed](https://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=search&term=Yann%20LeCun) [Google Scholar](https://scholar.google.co.uk/scholar?as_q=&num=10&btnG=Search+Scholar&as_epq=&as_oq=&as_eq=&as_occt=any&as_sauthors=%22Yann%20LeCun%22&as_publication=&as_ylo=&as_yhi=&as_allsubj=all&hl=en)
+
+  2. Yoshua Bengio
+
+[View author publications](/search?author=Yoshua%20Bengio)
+
+Search author on:[PubMed](https://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=search&term=Yoshua%20Bengio) [Google Scholar](https://scholar.google.co.uk/scholar?as_q=&num=10&btnG=Search+Scholar&as_epq=&as_oq=&as_eq=&as_occt=any&as_sauthors=%22Yoshua%20Bengio%22&as_publication=&as_ylo=&as_yhi=&as_allsubj=all&hl=en)
+
+  3. Geoffrey Hinton
+
+[View author publications](/search?author=Geoffrey%20Hinton)
+
+Search author on:[PubMed](https://www.ncbi.nlm.nih.gov/entrez/query.fcgi?cmd=search&term=Geoffrey%20Hinton) [Google Scholar](https://scholar.google.co.uk/scholar?as_q=&num=10&btnG=Search+Scholar&as_epq=&as_oq=&as_eq=&as_occt=any&as_sauthors=%22Geoffrey%20Hinton%22&as_publication=&as_ylo=&as_yhi=&as_allsubj=all&hl=en)
+
+
+
+
+### Corresponding author
+
+Correspondence to [Yann LeCun](mailto:yann@cs.nyu.edu).
+
+## Ethics declarations
+
+### Competing interests
+
+The authors declare no competing financial interests.
+
+## Additional information
+
+Reprints and permissions information is available at [www.nature.com/reprints](http://www.nature.com/reprints).
+
+## Rights and permissions
+
+[Reprints and permissions](https://s100.copyright.com/AppDispatchServlet?title=Deep%20learning&author=Yann%20LeCun%20et%20al&contentID=10.1038%2Fnature14539&copyright=Springer%20Nature%20Limited&publication=0028-0836&publicationDate=2015-05-27&publisherName=SpringerNature&orderBeanReset=true)
+
+## About this article
+
+[![Check for updates. Verify currency and authenticity via CrossMark](data:image/svg+xml;base64,PHN2ZyBoZWlnaHQ9IjgxIiB3aWR0aD0iNTciIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGcgZmlsbD0ibm9uZSIgZmlsbC1ydWxlPSJldmVub2RkIj48cGF0aCBkPSJtMTcuMzUgMzUuNDUgMjEuMy0xNC4ydi0xNy4wM2gtMjEuMyIgZmlsbD0iIzk4OTg5OCIvPjxwYXRoIGQ9Im0zOC42NSAzNS40NS0yMS4zLTE0LjJ2LTE3LjAzaDIxLjMiIGZpbGw9IiM3NDc0NzQiLz48cGF0aCBkPSJtMjggLjVjLTEyLjk4IDAtMjMuNSAxMC41Mi0yMy41IDIzLjVzMTAuNTIgMjMuNSAyMy41IDIzLjUgMjMuNS0xMC41MiAyMy41LTIzLjVjMC02LjIzLTIuNDgtMTIuMjEtNi44OC0xNi42Mi00LjQxLTQuNC0xMC4zOS02Ljg4LTE2LjYyLTYuODh6bTAgNDEuMjVjLTkuOCAwLTE3Ljc1LTcuOTUtMTcuNzUtMTcuNzVzNy45NS0xNy43NSAxNy43NS0xNy43NSAxNy43NSA3Ljk1IDE3Ljc1IDE3Ljc1YzAgNC43MS0xLjg3IDkuMjItNS4yIDEyLjU1cy03Ljg0IDUuMi0xMi41NSA1LjJ6IiBmaWxsPSIjNTM1MzUzIi8+PHBhdGggZD0ibTQxIDM2Yy01LjgxIDYuMjMtMTUuMjMgNy40NS0yMi40MyAyLjktNy4yMS00LjU1LTEwLjE2LTEzLjU3LTcuMDMtMjEuNWwtNC45Mi0zLjExYy00Ljk1IDEwLjctMS4xOSAyMy40MiA4Ljc4IDI5LjcxIDkuOTcgNi4zIDIzLjA3IDQuMjIgMzAuNi00Ljg2eiIgZmlsbD0iIzljOWM5YyIvPjxwYXRoIGQ9Im0uMiA1OC40NWMwLS43NS4xMS0xLjQyLjMzLTIuMDFzLjUyLTEuMDkuOTEtMS41Yy4zOC0uNDEuODMtLjczIDEuMzQtLjk0LjUxLS4yMiAxLjA2LS4zMiAxLjY1LS4zMi41NiAwIDEuMDYuMTEgMS41MS4zNS40NC4yMy44MS41IDEuMS44MWwtLjkxIDEuMDFjLS4yNC0uMjQtLjQ5LS40Mi0uNzUtLjU2LS4yNy0uMTMtLjU4LS4yLS45My0uMi0uMzkgMC0uNzMuMDgtMS4wNS4yMy0uMzEuMTYtLjU4LjM3LS44MS42Ni0uMjMuMjgtLjQxLjYzLS41MyAxLjA0LS4xMy40MS0uMTkuODgtLjE5IDEuMzkgMCAxLjA0LjIzIDEuODYuNjggMi40Ni40NS41OSAxLjA2Ljg4IDEuODQuODguNDEgMCAuNzctLjA3IDEuMDctLjIzcy41OS0uMzkuODUtLjY4bC45MSAxYy0uMzguNDMtLjguNzYtMS4yOC45OS0uNDcuMjItMSAuMzQtMS41OC4zNC0uNTkgMC0xLjEzLS4xLTEuNjQtLjMxLS41LS4yLS45NC0uNTEtMS4zMS0uOTEtLjM4LS40LS42Ny0uOS0uODgtMS40OC0uMjItLjU5LS4zMy0xLjI2LS4zMy0yLjAyem04LjQtNS4zM2gxLjYxdjIuNTRsLS4wNSAxLjMzYy4yOS0uMjcuNjEtLjUxLjk2LS43MnMuNzYtLjMxIDEuMjQtLjMxYy43MyAwIDEuMjcuMjMgMS42MS43MS4zMy40Ny41IDEuMTQuNSAyLjAydjQuMzFoLTEuNjF2LTQuMWMwLS41Ny0uMDgtLjk3LS4yNS0xLjIxLS4xNy0uMjMtLjQ1LS4zNS0uODMtLjM1LS4zIDAtLjU2LjA4LS43OS4yMi0uMjMuMTUtLjQ5LjM2LS43OC42NHY0LjhoLTEuNjF6bTcuMzcgNi40NWMwLS41Ni4wOS0xLjA2LjI2LTEuNTEuMTgtLjQ1LjQyLS44My43MS0xLjE0LjI5LS4zLjYzLS41NCAxLjAxLS43MS4zOS0uMTcuNzgtLjI1IDEuMTgtLjI1LjQ3IDAgLjg4LjA4IDEuMjMuMjQuMzYuMTYuNjUuMzguODkuNjdzLjQyLjYzLjU0IDEuMDNjLjEyLjQxLjE4Ljg0LjE4IDEuMzIgMCAuMzItLjAyLjU3LS4wNy43NmgtNC4zNmMuMDcuNjIuMjkgMS4xLjY1IDEuNDQuMzYuMzMuODIuNSAxLjM4LjUuMjkgMCAuNTctLjA0LjgzLS4xM3MuNTEtLjIxLjc2LS4zN2wuNTUgMS4wMWMtLjMzLjIxLS42OS4zOS0xLjA5LjUzLS40MS4xNC0uODMuMjEtMS4yNi4yMS0uNDggMC0uOTItLjA4LTEuMzQtLjI1LS40MS0uMTYtLjc2LS40LTEuMDctLjctLjMxLS4zMS0uNTUtLjY5LS43Mi0xLjEzLS4xOC0uNDQtLjI2LS45NS0uMjYtMS41MnptNC42LS42MmMwLS41NS0uMTEtLjk4LS4zNC0xLjI4LS4yMy0uMzEtLjU4LS40Ny0xLjA2LS40Ny0uNDEgMC0uNzcuMTUtMS4wNy40NS0uMzEuMjktLjUuNzMtLjU4IDEuM3ptMi41LjYyYzAtLjU3LjA5LTEuMDguMjgtMS41My4xOC0uNDQuNDMtLjgyLjc1LTEuMTNzLjY5LS41NCAxLjEtLjcxYy40Mi0uMTYuODUtLjI0IDEuMzEtLjI0LjQ1IDAgLjg0LjA4IDEuMTcuMjNzLjYxLjM0Ljg1LjU3bC0uNzcgMS4wMmMtLjE5LS4xNi0uMzgtLjI4LS41Ni0uMzctLjE5LS4wOS0uMzktLjE0LS42MS0uMTQtLjU2IDAtMS4wMS4yMS0xLjM1LjYzLS4zNS40MS0uNTIuOTctLjUyIDEuNjcgMCAuNjkuMTcgMS4yNC41MSAxLjY2LjM0LjQxLjc4LjYyIDEuMzIuNjIuMjggMCAuNTQtLjA2Ljc4LS4xNy4yNC0uMTIuNDUtLjI2LjY0LS40MmwuNjcgMS4wM2MtLjMzLjI5LS42OS41MS0xLjA4LjY1LS4zOS4xNS0uNzguMjMtMS4xOC4yMy0uNDYgMC0uOS0uMDgtMS4zMS0uMjQtLjQtLjE2LS43NS0uMzktMS4wNS0uN3MtLjUzLS42OS0uNy0xLjEzYy0uMTctLjQ1LS4yNS0uOTYtLjI1LTEuNTN6bTYuOTEtNi40NWgxLjU4djYuMTdoLjA1bDIuNTQtMy4xNmgxLjc3bC0yLjM1IDIuOCAyLjU5IDQuMDdoLTEuNzVsLTEuNzctMi45OC0xLjA4IDEuMjN2MS43NWgtMS41OHptMTMuNjkgMS4yN2MtLjI1LS4xMS0uNS0uMTctLjc1LS4xNy0uNTggMC0uODcuMzktLjg3IDEuMTZ2Ljc1aDEuMzR2MS4yN2gtMS4zNHY1LjZoLTEuNjF2LTUuNmgtLjkydi0xLjJsLjkyLS4wN3YtLjcyYzAtLjM1LjA0LS42OC4xMy0uOTguMDgtLjMxLjIxLS41Ny40LS43OXMuNDItLjM5LjcxLS41MWMuMjgtLjEyLjYzLS4xOCAxLjA0LS4xOC4yNCAwIC40OC4wMi42OS4wNy4yMi4wNS40MS4xLjU3LjE3em0uNDggNS4xOGMwLS41Ny4wOS0xLjA4LjI3LTEuNTMuMTctLjQ0LjQxLS44Mi43Mi0xLjEzLjMtLjMxLjY1LS41NCAxLjA0LS43MS4zOS0uMTYuOC0uMjQgMS4yMy0uMjRzLjg0LjA4IDEuMjQuMjRjLjQuMTcuNzQuNCAxLjA0Ljcxcy41NC42OS43MiAxLjEzYy4xOS40NS4yOC45Ni4yOCAxLjUzcy0uMDkgMS4wOC0uMjggMS41M2MtLjE4LjQ0LS40Mi44Mi0uNzIgMS4xM3MtLjY0LjU0LTEuMDQuNy0uODEuMjQtMS4yNC4yNC0uODQtLjA4LTEuMjMtLjI0LS43NC0uMzktMS4wNC0uN2MtLjMxLS4zMS0uNTUtLjY5LS43Mi0xLjEzLS4xOC0uNDUtLjI3LS45Ni0uMjctMS41M3ptMS42NSAwYzAgLjY5LjE0IDEuMjQuNDMgMS42Ni4yOC40MS42OC42MiAxLjE4LjYyLjUxIDAgLjktLjIxIDEuMTktLjYyLjI5LS40Mi40NC0uOTcuNDQtMS42NiAwLS43LS4xNS0xLjI2LS40NC0xLjY3LS4yOS0uNDItLjY4LS42My0xLjE5LS42My0uNSAwLS45LjIxLTEuMTguNjMtLjI5LjQxLS40My45Ny0uNDMgMS42N3ptNi40OC0zLjQ0aDEuMzNsLjEyIDEuMjFoLjA1Yy4yNC0uNDQuNTQtLjc5Ljg4LTEuMDIuMzUtLjI0LjctLjM2IDEuMDctLjM2LjMyIDAgLjU5LjA1Ljc4LjE0bC0uMjggMS40LS4zMy0uMDljLS4xMS0uMDEtLjIzLS4wMi0uMzgtLjAyLS4yNyAwLS41Ni4xLS44Ni4zMXMtLjU1LjU4LS43NyAxLjF2NC4yaC0xLjYxem0tNDcuODcgMTVoMS42MXY0LjFjMCAuNTcuMDguOTcuMjUgMS4yLjE3LjI0LjQ0LjM1LjgxLjM1LjMgMCAuNTctLjA3LjgtLjIyLjIyLS4xNS40Ny0uMzkuNzMtLjczdi00LjdoMS42MXY2Ljg3aC0xLjMybC0uMTItMS4wMWgtLjA0Yy0uMy4zNi0uNjMuNjQtLjk4Ljg2LS4zNS4yMS0uNzYuMzItMS4yNC4zMi0uNzMgMC0xLjI3LS4yNC0xLjYxLS43MS0uMzMtLjQ3LS41LTEuMTQtLjUtMi4wMnptOS40NiA3LjQzdjIuMTZoLTEuNjF2LTkuNTloMS4zM2wuMTIuNzJoLjA1Yy4yOS0uMjQuNjEtLjQ1Ljk3LS42My4zNS0uMTcuNzItLjI2IDEuMS0uMjYuNDMgMCAuODEuMDggMS4xNS4yNC4zMy4xNy42MS40Ljg0LjcxLjI0LjMxLjQxLjY4LjUzIDEuMTEuMTMuNDIuMTkuOTEuMTkgMS40NCAwIC41OS0uMDkgMS4xMS0uMjUgMS41Ny0uMTYuNDctLjM4Ljg1LS42NSAxLjE2LS4yNy4zMi0uNTguNTYtLjk0LjczLS4zNS4xNi0uNzIuMjUtMS4xLjI1LS4zIDAtLjYtLjA3LS45LS4ycy0uNTktLjMxLS44Ny0uNTZ6bTAtMi4zYy4yNi4yMi41LjM3LjczLjQ1LjI0LjA5LjQ2LjEzLjY2LjEzLjQ2IDAgLjg0LS4yIDEuMTUtLjYuMzEtLjM5LjQ2LS45OC40Ni0xLjc3IDAtLjY5LS4xMi0xLjIyLS4zNS0xLjYxLS4yMy0uMzgtLjYxLS41Ny0xLjEzLS41Ny0uNDkgMC0uOTkuMjYtMS41Mi43N3ptNS44Ny0xLjY5YzAtLjU2LjA4LTEuMDYuMjUtMS41MS4xNi0uNDUuMzctLjgzLjY1LTEuMTQuMjctLjMuNTgtLjU0LjkzLS43MXMuNzEtLjI1IDEuMDgtLjI1Yy4zOSAwIC43My4wNyAxIC4yLjI3LjE0LjU0LjMyLjgxLjU1bC0uMDYtMS4xdi0yLjQ5aDEuNjF2OS44OGgtMS4zM2wtLjExLS43NGgtLjA2Yy0uMjUuMjUtLjU0LjQ2LS44OC42NC0uMzMuMTgtLjY5LjI3LTEuMDYuMjctLjg3IDAtMS41Ni0uMzItMi4wNy0uOTVzLS43Ni0xLjUxLS43Ni0yLjY1em0xLjY3LS4wMWMwIC43NC4xMyAxLjMxLjQgMS43LjI2LjM4LjY1LjU4IDEuMTUuNTguNTEgMCAuOTktLjI2IDEuNDQtLjc3di0zLjIxYy0uMjQtLjIxLS40OC0uMzYtLjctLjQ1LS4yMy0uMDgtLjQ2LS4xMi0uNy0uMTItLjQ1IDAtLjgyLjE5LTEuMTMuNTktLjMxLjM5LS40Ni45NS0uNDYgMS42OHptNi4zNSAxLjU5YzAtLjczLjMyLTEuMy45Ny0xLjcxLjY0LS40IDEuNjctLjY4IDMuMDgtLjg0IDAtLjE3LS4wMi0uMzQtLjA3LS41MS0uMDUtLjE2LS4xMi0uMy0uMjItLjQzcy0uMjItLjIyLS4zOC0uM2MtLjE1LS4wNi0uMzQtLjEtLjU4LS4xLS4zNCAwLS42OC4wNy0xIC4ycy0uNjMuMjktLjkzLjQ3bC0uNTktMS4wOGMuMzktLjI0LjgxLS40NSAxLjI4LS42My40Ny0uMTcuOTktLjI2IDEuNTQtLjI2Ljg2IDAgMS41MS4yNSAxLjkzLjc2cy42MyAxLjI1LjYzIDIuMjF2NC4wN2gtMS4zMmwtLjEyLS43NmgtLjA1Yy0uMy4yNy0uNjMuNDgtLjk4LjY2cy0uNzMuMjctMS4xNC4yN2MtLjYxIDAtMS4xLS4xOS0xLjQ4LS41Ni0uMzgtLjM2LS41Ny0uODUtLjU3LTEuNDZ6bTEuNTctLjEyYzAgLjMuMDkuNTMuMjcuNjcuMTkuMTQuNDIuMjEuNzEuMjEuMjggMCAuNTQtLjA3Ljc3LS4ycy40OC0uMzEuNzMtLjU2di0xLjU0Yy0uNDcuMDYtLjg2LjEzLTEuMTguMjMtLjMxLjA5LS41Ny4xOS0uNzYuMzFzLS4zMy4yNS0uNDEuNGMtLjA5LjE1LS4xMy4zMS0uMTMuNDh6bTYuMjktMy42M2gtLjk4di0xLjJsMS4wNi0uMDcuMi0xLjg4aDEuMzR2MS44OGgxLjc1djEuMjdoLTEuNzV2My4yOGMwIC44LjMyIDEuMi45NyAxLjIuMTIgMCAuMjQtLjAxLjM3LS4wNC4xMi0uMDMuMjQtLjA3LjM0LS4xMWwuMjggMS4xOWMtLjE5LjA2LS40LjEyLS42NC4xNy0uMjMuMDUtLjQ5LjA4LS43Ni4wOC0uNCAwLS43NC0uMDYtMS4wMi0uMTgtLjI3LS4xMy0uNDktLjMtLjY3LS41Mi0uMTctLjIxLS4zLS40OC0uMzctLjc4LS4wOC0uMy0uMTItLjY0LS4xMi0xLjAxem00LjM2IDIuMTdjMC0uNTYuMDktMS4wNi4yNy0xLjUxcy40MS0uODMuNzEtMS4xNGMuMjktLjMuNjMtLjU0IDEuMDEtLjcxLjM5LS4xNy43OC0uMjUgMS4xOC0uMjUuNDcgMCAuODguMDggMS4yMy4yNC4zNi4xNi42NS4zOC44OS42N3MuNDIuNjMuNTQgMS4wM2MuMTIuNDEuMTguODQuMTggMS4zMiAwIC4zMi0uMDIuNTctLjA3Ljc2aC00LjM3Yy4wOC42Mi4yOSAxLjEuNjUgMS40NC4zNi4zMy44Mi41IDEuMzguNS4zIDAgLjU4LS4wNC44NC0uMTMuMjUtLjA5LjUxLS4yMS43Ni0uMzdsLjU0IDEuMDFjLS4zMi4yMS0uNjkuMzktMS4wOS41M3MtLjgyLjIxLTEuMjYuMjFjLS40NyAwLS45Mi0uMDgtMS4zMy0uMjUtLjQxLS4xNi0uNzctLjQtMS4wOC0uNy0uMy0uMzEtLjU0LS42OS0uNzItMS4xMy0uMTctLjQ0LS4yNi0uOTUtLjI2LTEuNTJ6bTQuNjEtLjYyYzAtLjU1LS4xMS0uOTgtLjM0LTEuMjgtLjIzLS4zMS0uNTgtLjQ3LTEuMDYtLjQ3LS40MSAwLS43Ny4xNS0xLjA4LjQ1LS4zMS4yOS0uNS43My0uNTcgMS4zem0zLjAxIDIuMjNjLjMxLjI0LjYxLjQzLjkyLjU3LjMuMTMuNjMuMi45OC4yLjM4IDAgLjY1LS4wOC44My0uMjNzLjI3LS4zNS4yNy0uNmMwLS4xNC0uMDUtLjI2LS4xMy0uMzctLjA4LS4xLS4yLS4yLS4zNC0uMjgtLjE0LS4wOS0uMjktLjE2LS40Ny0uMjNsLS41My0uMjJjLS4yMy0uMDktLjQ2LS4xOC0uNjktLjMtLjIzLS4xMS0uNDQtLjI0LS42Mi0uNHMtLjMzLS4zNS0uNDUtLjU1Yy0uMTItLjIxLS4xOC0uNDYtLjE4LS43NSAwLS42MS4yMy0xLjEuNjgtMS40OS40NC0uMzggMS4wNi0uNTcgMS44My0uNTcuNDggMCAuOTEuMDggMS4yOS4yNXMuNzEuMzYuOTkuNTdsLS43NC45OGMtLjI0LS4xNy0uNDktLjMyLS43My0uNDItLjI1LS4xMS0uNTEtLjE2LS43OC0uMTYtLjM1IDAtLjYuMDctLjc2LjIxLS4xNy4xNS0uMjUuMzMtLjI1LjU0IDAgLjE0LjA0LjI2LjEyLjM2cy4xOC4xOC4zMS4yNmMuMTQuMDcuMjkuMTQuNDYuMjFsLjU0LjE5Yy4yMy4wOS40Ny4xOC43LjI5cy40NC4yNC42NC40Yy4xOS4xNi4zNC4zNS40Ni41OC4xMS4yMy4xNy41LjE3LjgyIDAgLjMtLjA2LjU4LS4xNy44My0uMTIuMjYtLjI5LjQ4LS41MS42OC0uMjMuMTktLjUxLjM0LS44NC40NS0uMzQuMTEtLjcyLjE3LTEuMTUuMTctLjQ4IDAtLjk1LS4wOS0xLjQxLS4yNy0uNDYtLjE5LS44Ni0uNDEtMS4yLS42OHoiIGZpbGw9IiM1MzUzNTMiLz48L2c+PC9zdmc+)](https://crossmark.crossref.org/dialog/?doi=10.1038/nature14539)
+
+### Cite this article
+
+LeCun, Y., Bengio, Y. & Hinton, G. Deep learning. _Nature_ **521** , 436–444 (2015). https://doi.org/10.1038/nature14539
+
+[Download citation](https://citation-needed.springer.com/v2/references/10.1038/nature14539?format=refman&flavour=citation)
+
+  * Received: 25 February 2015
+
+  * Accepted: 01 May 2015
+
+  * Published: 27 May 2015
+
+  * Issue date: 28 May 2015
+
+  * DOI: https://doi.org/10.1038/nature14539
+
+
+
+
+### Share this article
+
+Anyone you share the following link with will be able to read this content:
+
+Get shareable link
+
+Sorry, a shareable link is not currently available for this article.
+
+Copy shareable link to clipboard
+
+Provided by the Springer Nature SharedIt content-sharing initiative 
+
+### Subjects
+
+  * [Mathematics and computing](/subjects/mathematics-and-computing)
+  * [Computer science](/subjects/computer-science)
+
+
+
+## Comments
+
+Commenting on this article is now closed.
+
+  1. Kumar Nishant Ranjan Sinha 26 June 2020, 06:47
+
+A detailed introductory explanation of deep learning.
+
+
+
+
+[ Access through your institution ](https://wayf.springernature.com?redirect_uri=https%3A%2F%2Fwww.nature.com%2Farticles%2Fnature14539)
+
+Buy or subscribe
+
+## Associated content
+
+Collection
+
+###  [Nobel Prize in Physics 2024](https://www.nature.com/collections/ehbjaifcgc)
+
+Collection
+
+###  [ The multidisciplinary nature of machine intelligence](https://www.nature.com/collections/csgqqsrfxh)
+
+Special
+
+###  [The Go Files](https://www.nature.com/collections/hqwpvkfhrr)
+
+Advertisement
+
+[ ![Advertisement](//pubads.g.doubleclick.net/gampad/ad?iu=/285/nature.com/article&sz=300x250&c=-974973650&t=pos%3Dright%26type%3Darticle%26artid%3Dnature14539%26doi%3D10.1038/nature14539%26subjmeta%3D117,639,705%26kwrd%3DComputer+science,Mathematics+and+computing)](//pubads.g.doubleclick.net/gampad/jump?iu=/285/nature.com/article&sz=300x250&c=-974973650&t=pos%3Dright%26type%3Darticle%26artid%3Dnature14539%26doi%3D10.1038/nature14539%26subjmeta%3D117,639,705%26kwrd%3DComputer+science,Mathematics+and+computing)
+
+Nature  (_Nature_) 
+
+ISSN 1476-4687 (online) 
+
+ISSN 0028-0836 (print) 
+
+## nature.com footer links
+
+### About Nature Portfolio
+
+  * [About us](https://www.nature.com/npg_/company_info/index.html)
+  * [Press releases](https://www.nature.com/npg_/press_room/press_releases.html)
+  * [Press office](https://press.nature.com/)
+  * [Contact us](https://support.nature.com/support/home)
+
+
+
+### Discover content
+
+  * [Journals A-Z](https://www.nature.com/siteindex)
+  * [Articles by subject](https://www.nature.com/subjects)
+  * [protocols.io](https://www.protocols.io/)
+  * [Nature Index](https://www.natureindex.com/)
+
+
+
+### Publishing policies
+
+  * [Nature portfolio policies](https://www.nature.com/authors/editorial_policies)
+  * [Open access](https://www.nature.com/nature-research/open-access)
+
+
+
+### Author & Researcher services
+
+  * [Reprints & permissions](https://www.nature.com/reprints)
+  * [Research data](https://www.springernature.com/gp/authors/research-data)
+  * [Language editing](https://authorservices.springernature.com/language-editing/)
+  * [Scientific editing](https://authorservices.springernature.com/scientific-editing/)
+  * [Nature Masterclasses](https://masterclasses.nature.com/)
+  * [Research Solutions](https://solutions.springernature.com/)
+
+
+
+### Libraries & institutions
+
+  * [Librarian service & tools](https://www.springernature.com/gp/librarians/tools-services)
+  * [Librarian portal](https://www.springernature.com/gp/librarians/manage-your-account/librarianportal)
+  * [Open research](https://www.nature.com/openresearch/about-open-access/information-for-institutions)
+  * [Recommend to library](https://www.springernature.com/gp/librarians/recommend-to-your-library)
+
+
+
+### Advertising & partnerships
+
+  * [Advertising](https://partnerships.nature.com/product/digital-advertising/)
+  * [Partnerships & Services](https://partnerships.nature.com/)
+  * [Media kits](https://partnerships.nature.com/media-kits/)
+  * [Branded content](https://partnerships.nature.com/product/branded-content-native-advertising/)
+
+
+
+### Professional development
+
+  * [Nature Awards](https://www.nature.com/immersive/natureawards/index.html)
+  * [Nature Careers](https://www.nature.com/naturecareers/)
+  * [Nature Conferences](https://conferences.nature.com)
+
+
+
+### Regional websites
+
+  * [Nature Africa](https://www.nature.com/natafrica)
+  * [Nature China](http://www.naturechina.com)
+  * [Nature India](https://www.nature.com/nindia)
+  * [Nature Japan](https://www.natureasia.com/ja-jp)
+  * [Nature Middle East](https://www.nature.com/nmiddleeast)
+
+
+
+  * [Privacy Policy](https://www.nature.com/info/privacy)
+  * [Use of cookies](https://www.nature.com/info/cookies)
+  * Your privacy choices/Manage cookies 
+  * [Legal notice](https://www.nature.com/info/legal-notice)
+  * [Accessibility statement](https://www.nature.com/info/accessibility-statement)
+  * [Terms & Conditions](https://www.nature.com/info/terms-and-conditions)
+  * [Your US state privacy rights](https://www.springernature.com/ccpa)
+
+
+
+[ ![Springer Nature](/oscar-static/images/logos/sn-logo-white-c8f7a9c061.svg) ](https://www.springernature.com/)
+
+© 2026 Springer Nature Limited
+
+Close banner Close
+
+![Nature Briefing AI and Robotics](/static/images/logos/nature-briefing-ai-and-robotics-logo-2a1193ada7.svg)
+
+Sign up for the _Nature Briefing: AI and Robotics_ newsletter — what matters in AI and robotics research, free to your inbox weekly.
+
+Email address
+
+Sign up
+
+I agree my information will be processed in accordance with the _Nature_ and Springer Nature Limited [Privacy Policy](https://www.nature.com/info/privacy).
+
+Close banner Close
+
+Get the most important science stories of the day, free in your inbox. [Sign up for Nature Briefing: AI and Robotics ](/briefing/ai-and-robotics/?brieferEntryPoint=AIAndRoboticsBriefingBanner)
+  *[DOI]: Digital Object Identifier
+  *[ISSN]: International Standard Serial Number

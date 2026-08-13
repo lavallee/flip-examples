@@ -5,6 +5,9 @@
 version = "0.1"
 
 [notebooks]
+ev-charger-watch = "ev-charger-watch"
 nj-enrollment-forward = "nj-enrollment-forward"
 nj-schools = "nj-schools"
 rag-hallucination-lit = "rag-hallucination-lit"
+retraction-watch = "retraction-watch"
+ten-thousand-steps = "ten-thousand-steps"

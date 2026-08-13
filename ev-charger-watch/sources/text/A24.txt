@@ -1,0 +1,262 @@
+Skip to main content
+
+![U.S. flag](/vite/assets/us_flag_small--OTRE7nZ.png)
+
+An official website of the United States government 
+
+Here’s how you know 
+
+Here’s how you know
+
+![](/vite/assets/icon-dot-gov-G7P0ptbu.svg)
+
+**Official websites use .gov**   
+A **.gov** website belongs to an official government organization in the United States. 
+
+![](/vite/assets/icon-https-vV82jI7o.svg)
+
+**Secure .gov websites use HTTPS**   
+A **lock** (  Lock A locked padlock ) or **https://** means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. 
+
+_![Home](/vite/assets/icon-Bx_byzRa.svg) [ Joint Office of Energy   
+and Transportation ](/ "Joint Office of Energy and Transportation") _
+
+Menu
+
+![Close](/vite/assets/clear-BMjDXG9Z.svg)
+
+  * About
+    * [**About**](/about)
+
+    * [Accomplishments](/accomplishments)
+    * [EV Working Group](/ev-working-group)
+
+  * Who We Help
+    * [**Who We Help**](/who-we-help)
+
+    * [Industry](/industry)
+    * [Riders](/ride)
+    * [States](/states)
+    * [Communities](/communities)
+    * [Tribal Nations](/tribal-nations)
+    * [School Districts](/school-districts)
+    * [Transit Agencies](/transit-agencies)
+
+  * Programs & Services
+    * [**Programs & Services**](/programs-services)
+
+    * [Standards & Reliability](/standards-reliability)
+    * [Technical Assistance](/technical-assistance)
+    * [Utility Programs](/utility-programs)
+    * [Cybersecurity](/cybersecurity)
+    * [Data & Analytics](/data-analytics)
+    * [Workforce Development](/workforce-development)
+
+  * Funding
+    * [**Funding**](/funding-opportunities)
+
+    * [Funding Search](/funding-programs)
+    * [Funding Resources](/funding-resources)
+    * [Research & Projects](/funded-projects)
+
+  * News & Resources
+
+    * [News](/news)
+    * [Events](/events)
+    * [Webinars](/webinars)
+    * [Newsletters](/newsletters)
+    * [Publications](/publications)
+
+  * [ Contact ](/contact)
+
+
+
+![Home](/vite/assets/icon-Bx_byzRa.svg) [Joint Office of Energy and Transportation](/)
+
+More in this section 
+
+  * [Standards & Reliability](/standards-reliability)
+  * [Technical Assistance](/technical-assistance)
+  * [Utility Programs](/utility-programs)
+  * [Cybersecurity](/cybersecurity)
+  * [Data & Analytics](/data-analytics)
+    * [Stations](/stations)
+    * [Charging Corridors](/corridors)
+    * [Reporting (EV-ChART)](/evchart)
+  * [Workforce Development](/workforce-development)
+
+
+
+  * [Standards & Reliability](/standards-reliability)
+  * [Technical Assistance](/technical-assistance)
+  * [Utility Programs](/utility-programs)
+  * [Cybersecurity](/cybersecurity)
+  * [Data & Analytics](/data-analytics)
+    * [Stations](/stations)
+    * [Charging Corridors](/corridors)
+    * [Reporting (EV-ChART)](/evchart)
+  * [Workforce Development](/workforce-development)
+
+
+
+# Electric Vehicle Charging Data and Analytics
+
+The Joint Office supports the increased deployment of publicly available electric vehicle (EV) charging and refueling infrastructure, improved EV public charging experience, enhanced decision-making and transparency, and private sector support and job creation. We make it easy for all Americans to choose to ride and drive electric by sharing data, tools, and resources and leveraging analytics to support industry and mobility choices.
+
+![Three men looking at a dashboard of data visualizations](/vite/assets/data-analytics-Z1uufkmu.webp)
+
+## Featured Publications
+
+**[National Vehicle Itinerary Generator (NAVIGAT) Simulation Model](https://eta-publications.lbl.gov/sites/default/files/2024-12/navigat_lbnl_technical_report_v13_121824.pdf)** : Understanding the impacts of EVs on emissions, air quality, and community health to help policymakers make informed decisions about infrastructure and environmental strategies.
+
+**[2030 National Charging Network Report](https://www.nlr.gov/docs/fy23osti/85654.pdf)** : Estimating infrastructure demand to support 30–40 million EVs on the road by 2030.
+
+**[National Zero-Emission Freight Corridor Strategy](https://driveelectric.gov/files/zef-corridor-strategy.pdf)** : Prioritizing planning, and deployment for medium- and heavy-duty vehicle charging and refueling infrastructure along our nation’s freight corridors.
+
+## EV Charging Stations and Corridors
+
+Ensuring everyone who chooses to ride and drive electric can easily find available charging stations. These maps and data from the Alternative Fuels Data Center can help you locate charging stations by charging level, access type, station status, and whether they are on or off major corridors.
+
+**[Electric Vehicle Charging Stations](/stations)**
+
+**[Electric Vehicle Charging Corridors](/corridors)**
+
+**[Electric Vehicle Charging Infrastructure Growth](/stations-growth)**
+
+## EV Charging Reporting and Analytics
+
+These efforts expand data sharing between the public and private sectors to ensure accountability and verify reliability and pricing transparency of the growing national network of EV chargers funded through the [National Electric Vehicle Infrastructure (NEVI) Formula Program](https://www.fhwa.dot.gov/environment/nevi/), the [Charging and Fueling Infrastructure (CFI) Discretionary Grant Program](https://www.fhwa.dot.gov/environment/cfi/), and the [Electric Vehicle Charger Reliability and Accessibility Accelerator](https://www.fhwa.dot.gov/environment/nevi/evc_raa/). EV-ChART is the centralized hub for federal funding recipients to submit data required by 23 CFR 680.112.
+
+**[EV Charging Analytics and Reporting Tool (EV-ChART)](/evchart)**
+
+**[Standardized Protocol for Real-Time APIs](https://driveelectric.gov/files/api-standardized-protocol.pdf)**
+
+## Charging Infrastructure Planning, Siting, and Costs
+
+Working across agencies and with national laboratories to develop EV charging planning tools and making those tools available to everyone.
+
+**[EVI-X Modeling Suite](https://www.nlr.gov/transportation/evi-x.html)**
+
+**[Rural EV Charging Toolkit](https://www.transportation.gov/rural/ev/toolkit)**
+
+**[Public EV Charging Playbook](/ev-infrastructure-playbook)**
+
+## Grid Integration and Utility Engagement
+
+Bridging the gap between transportation and energy and enabling users to better plan for EV infrastructure implementation.
+
+**[U-Finder](https://afdc.energy.gov/utility-finder)**
+
+**[CalderaCast](https://calderacast.inl.gov)**
+
+**[EVGrid Assist](https://www.energy.gov/eere/evgrid-assist-enabling-vehicle-grid-integration-vgi)**
+
+## Economic Impact and Job Creation
+
+Tools to evaluate the economic impacts, such as job creation, associated with deploying EV charging stations.
+
+**[JOBS EVSE 2.0](https://www.anl.gov/esia/jobs-evse)**
+
+## Innovative Research
+
+Modeling tools, reports, and publications to continue building understanding of demands for and impacts of vehicle charging and refueling infrastructure.
+
+**[Benefits of Infrastructure in Largescale Deployment for Air Quality (BILD-AQ) Framework](/funded-projects)**
+
+## News and Events
+
+  * [News: Florida Deploys Emergency Mobile Electric Vehicle Charging Stations Along Hurricane Evacuation Routes](https://driveelectric.gov/news/florida-mobile-charging)
+
+  * [News: Monthly EV Minute](https://driveelectric.gov/news/october-ev-minute)
+
+  * [News: New Resource Provides API Implementation Tips to Improve the Public Charging Experience](https://driveelectric.gov/news/api-standardized-protocol-report)
+
+
+
+
+## Partnerships and Supporting Offices
+
+The Joint Office collaborates with other government agencies and offices, as well as research partners.
+
+  * [Argonne National Laboratory](https://www.anl.gov/)
+
+  * [Clean Cities and Communities](https://cleancities.energy.gov/)
+
+  * [Idaho National Laboratory](https://inl.gov/)
+
+  * [Lawrence Berkeley National Laboratory](https://www.lbl.gov/)
+
+  * [National Laboratory of the Rockies](https://www.nlr.gov/)
+
+  * [Pacific Northwest National Laboratory](https://www.pnnl.gov/)
+
+  * [Office of Critical Minerals and Energy Innovation](https://www.energy.gov/cmei/office-critical-minerals-and-energy-innovation)
+
+  * [Transportation Technologies Office](https://www.energy.gov/eere/vehicles/vehicle-technologies-office)
+
+  * [Federal Highway Administration](https://highways.dot.gov/)
+
+  * [Volpe National Transportation Systems Center](https://www.volpe.dot.gov/)
+
+
+
+
+For questions about EV-ChART, [submit an inquiry](/contact/?inquiry=evchart) to the Joint Office.
+
+To contact the Data and Analysis Team, [submit an inquiry](/contact/?inquiry=general) to the Joint Office.
+
+Return to top
+
+  * ## [About](/about)
+  * [Accomplishments](/accomplishments)
+  * [EV Working Group](/ev-working-group)
+  * Partners ____
+    * [DOE](https://www.energy.gov/)
+    * [DOT](https://www.transportation.gov/)
+    * [FHWA](https://highways.dot.gov/)
+    * [FuelEconomy.gov](https://fueleconomy.gov/)
+    * [AFDC](https://afdc.energy.gov/)
+    * [EPA](https://www.epa.gov/)
+    * [FTA](https://www.transit.dot.gov/)
+
+
+
+  * ## [Who We Help](/who-we-help)
+  * [Industry](/industry)
+  * [Riders](/ride)
+  * [States](/states)
+  * [Communities](/communities)
+  * [Tribal Nations](/tribal-nations)
+  * [School Districts](/school-districts)
+  * [Transit Agencies](/transit-agencies)
+
+
+
+  * ## [Programs & Services](/programs-services)
+  * [Standards & Reliability](/standards-reliability)
+  * [Technical Assistance](/technical-assistance)
+  * [Utility Programs](/utility-programs)
+  * [Cybersecurity](/cybersecurity)
+  * [Data & Analytics](/data-analytics)
+  * [Workforce Development](/workforce-development)
+
+
+
+  * ## Key Resources
+
+  * [Funding](/funding-opportunities)
+  * [Infrastructure Playbook](/ev-infrastructure-playbook)
+  * [Freight Corridor Strategy](/files/zef-corridor-strategy.pdf)
+  * [Community Charging Emerging Practices](/files/community-emobility-charging.pdf)
+
+
+
+![Logo for Joint office of Energy and Transportation](/vite/assets/horizontal_logo-Ddh1aAsL.png)
+
+[energy.gov](https://www.energy.gov)   |   [transportation.gov](https://www.transportation.gov)
+
+Need technical assistance?
+
+[ Send us a message ](/contact) [ Call 833-600-2751 ](tel:8336002751)
+
+[LinkedIn](https://www.linkedin.com/company/joint-office-of-energy-and-transportation) [YouTube](https://www.youtube.com/@jointoffice)

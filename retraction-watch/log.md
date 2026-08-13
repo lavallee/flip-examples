@@ -1,0 +1,19 @@
+# Update Log
+
+## 2026-08-13
+
+* **Update**: question-answer Q5: "Retracted, then republished elsewhere. FCT retracted the paper via notice 10.1016/j.fct.2013.11.047 (FCT vol 63, Jan 2014, p244); Crossref carries the retracti…" _(agent:claude)_
+* **Update**: question-answer Q4: "No. Crossref record (A4, live 2026-08-13) carries only a has-review relation — post-publication reviews, not an editorial event; no update-to/updated-by. The n…" _(agent:claude)_
+* **Update**: question-answer Q3: "No. Crossref (A3, live 2026-08-13): no update relations. ScienceDirect page (F6, snapshot 2024-12-07): no editorial-event language. PubMed record PMID 14907713…" _(agent:claude)_
+* **Update**: question-answer Q2: "No, on the surfaces we could reach. Crossref record (A2, live 2026-08-13) has no update relations; the Wiley page (F7, Wayback snapshot 2025-05-08 — live Wiley…" _(agent:claude)_
+* **Update**: question-answer Q1: "No. Crossref record (A1, live 2026-08-13) carries no update-to/updated-by relations; the nature.com version-of-record page (F1, rendered live 2026-08-13) carri…" _(agent:claude)_
+* **Update**: question-evidence Q3: "Probed PubMed's retraction machinery for Lowry 1951: fetched the full record for PMID 14907713 (captured as A19) and searched it for the CommentsCorrections li…" _(agent:claude)_
+* **Update**: question-evidence Q2: "Probed PubMed (eutils esearch, 2026-08-13) as a possible third surface for Shannon 1948: '"Bell System Technical Journal"[Journal]' returned count 0 for the en…" _(agent:claude)_
+* **Update**: captured all four hard publisher pages as raw Wayback id_ bytes fetched same-origin in Playwright and handed back through add-source: Seralini original (F4, RETRACTED banner present), retraction notice (F5), Lowry/JBC-on-ScienceDirect (F6), Shannon/Wiley (F7) _(agent:claude)_
+* **Update**: captured ESE republication page via browser-render (rung 4); IEEE Xplore returned HTTP 418 and Wiley Cloudflare would not clear for Shannon's landing page; JBC Cloudflare would not clear for Lowry; ScienceDirect 403s this IP even in a real browser. archive.org was 429/503-rate-limiting during first replay attempts — will retry. _(agent:claude)_
+* **Update**: walls: jbc.org refused live http-get (Lowry page, no source row minted); enveurope.springeropen.com served the same Springer Nature challenge shell (A13). Using browser-render for the remaining publisher pages: JBC, SpringerOpen ESE, ScienceDirect x2, IEEE Xplore (Shannon). _(agent:claude)_
+* **Update**: wall: archive-replay for nature.com pages returns the archive's copy of the same challenge shell (A11; newest snapshot 2026-07-14 is itself the shell) and exits 1 for 171737a0. Climbing to browser-render via Playwright; will hand rendered HTML back through add-source for custody. _(agent:claude)_
+* **Update**: wall: nature.com served a 3KB 'Client Challenge' anti-bot shell for both article pages (A8, A9) — http-get refused in effect. Climbing to archive-replay. _(agent:claude)_
+* **Update**: capture plan: Crossref API JSON for all 7 DOIs (5 papers + notice + republication), then publisher/PMC landing pages for each paper _(agent:claude)_
+* **Update**: discovery pass (curl, capture-free): all five candidate DOIs have Crossref records. Watson&Crick 10.1038/171737a0, Shannon 10.1002/j.1538-7305.1948.tb01338.x, Lowry 10.1016/S0021-9258(19)52451-6, LeCun/Bengio/Hinton 10.1038/nature14539 all show NO update-to/updated-by. Seralini 10.1016/j.fct.2012.08.005 shows updated-by -> retraction notice 10.1016/j.fct.2013.11.047 (sources: publisher AND retraction-watch record-id 3604); republication exists at 10.1186/s12302-014-0014-5. Quirk to note: original carries a self-referential publisher update-to dated 2012-11-01. _(agent:claude)_
+* **Update**: started: audit five citation classics for retractions/corrections via Crossref update relations + publisher pages; product is honest nulls with named coverage _(agent:claude)_

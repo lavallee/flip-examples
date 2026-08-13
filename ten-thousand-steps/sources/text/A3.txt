@@ -1,0 +1,1064 @@
+Skip to main content 
+
+![](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/us_flag.svg)
+
+An official website of the United States government 
+
+Here's how you know
+
+Here's how you know
+
+![](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/icon-dot-gov.svg)
+
+**Official websites use .gov**   
+A **.gov** website belongs to an official government organization in the United States. 
+
+![](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/icon-https.svg)
+
+**Secure .gov websites use HTTPS**   
+A **lock** (  Lock Locked padlock icon  ) or **https://** means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. 
+
+[ ![NCBI home page](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/ncbi-logos/nih-nlm-ncbi--white.svg) ](https://www.ncbi.nlm.nih.gov/)
+
+![](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/search.svg) Search 
+
+![](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/person.svg) Log in ![](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/expand_less.svg) ![](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/expand_more.svg)
+
+  * [ Dashboard ](https://www.ncbi.nlm.nih.gov/myncbi/)
+  * [ Publications ](https://www.ncbi.nlm.nih.gov/myncbi/collections/bibliography/)
+  * [ Account settings ](https://www.ncbi.nlm.nih.gov/account/settings/)
+  * Log out 
+
+
+
+Search…  Search NCBI 
+
+Primary site navigation 
+
+![Close](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/close.svg) Search  ![Search](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0Ij48cGF0aCBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTE1LjUgMTRoLS43OWwtLjI4LS4yN0E2LjQ3MSA2LjQ3MSAwIDAgMCAxNiA5LjUgNi41IDYuNSAwIDEgMCA5LjUgMTZjMS42MSAwIDMuMDktLjU5IDQuMjMtMS41N2wuMjcuMjh2Ljc5bDUgNC45OUwyMC40OSAxOWwtNC45OS01em0tNiAwQzcuMDEgMTQgNSAxMS45OSA1IDkuNVM3LjAxIDUgOS41IDUgMTQgNy4wMSAxNCA5LjUgMTEuOTkgMTQgOS41IDE0eiIvPjwvc3ZnPg==)
+
+Logged in as: ****
+
+  * [ Dashboard ](https://www.ncbi.nlm.nih.gov/myncbi/)
+  * [ Publications ](https://www.ncbi.nlm.nih.gov/myncbi/collections/bibliography/)
+  * [ Account settings ](https://www.ncbi.nlm.nih.gov/account/settings/)
+
+
+
+Log in 
+
+[](/ "Home")
+
+![PMC search open icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/search.svg) ![PMC search close ison](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/close.svg)
+
+Search PMC Full-Text Archive Search in PMC ![Search](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons-bg/search--white.svg)
+
+  * [ Journal List ](/journals/)
+  * [ User Guide ](/about/userguide/)
+
+
+
+  * ![Open resources icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/more_vert.svg)
+  * [ ![View on publisher site icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/launch.svg) ](https://doi.org/10.1016/S2468-2667\(21\)00302-9 "View on publisher site")
+  * [ ![Download PDF icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/file_download.svg) ](pdf/nihms-1787838.pdf "Download PDF")
+  * ![Collections icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/action-bookmark-full.svg) ![Collections icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/action-bookmark-empty.svg)
+  * ![Cite icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/format_quote.svg)
+  * ![Show article permalink icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/share.svg)
+
+## PERMALINK
+
+![Copy icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/content_copy.svg) Copy
+
+
+
+
+![Open article navigation icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/list.svg)
+
+As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health.  
+Learn more: [PMC Disclaimer](/about/disclaimer/) | [ PMC Copyright Notice ](/about/copyright/)
+
+![NIHPA Author Manuscripts logo](https://cdn.ncbi.nlm.nih.gov/pmc/banners/logo-nihpa.png)
+
+Lancet Public Health
+
+. Author manuscript; available in PMC: 2022 Jul 18.
+
+_Published in final edited form as:_ Lancet Public Health. 2022 Mar;7(3):e219–e228. doi: [10.1016/S2468-2667(21)00302-9](https://doi.org/10.1016/S2468-2667\(21\)00302-9)
+
+  * [Search in PMC](https://pmc.ncbi.nlm.nih.gov/search/?term="Lancet%20Public%20Health"\[jour\])
+  * [Search in PubMed](https://pubmed.ncbi.nlm.nih.gov/?term="Lancet%20Public%20Health"\[jour\])
+  * [View in NLM Catalog](https://www.ncbi.nlm.nih.gov/nlmcatalog?term="Lancet%20Public%20Health"\[Title%20Abbreviation\])
+  * [Add to search](?term="Lancet%20Public%20Health"\[jour\])
+
+
+
+# Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts
+
+[Amanda E Paluch](https://pubmed.ncbi.nlm.nih.gov/?term="Paluch%20AE"\[Author\])
+
+###  Amanda E Paluch, PhD
+
+1Department of Kinesiology and Institute for Applied Life Sciences, University of Massachusetts Amherst, Amherst, MA, USA
+
+Find articles by [Amanda E Paluch](https://pubmed.ncbi.nlm.nih.gov/?term="Paluch%20AE"\[Author\])
+
+1, [Shivangi Bajpai](https://pubmed.ncbi.nlm.nih.gov/?term="Bajpai%20S"\[Author\])
+
+###  Shivangi Bajpai, MS
+
+2Department of Kinesiology and Institute for Applied Life Sciences, University of Massachusetts Amherst, Amherst, MA, USA
+
+Find articles by [Shivangi Bajpai](https://pubmed.ncbi.nlm.nih.gov/?term="Bajpai%20S"\[Author\])
+
+2, [David R Bassett](https://pubmed.ncbi.nlm.nih.gov/?term="Bassett%20DR"\[Author\])
+
+###  Prof David R Bassett, PhD
+
+3Department Kinesiology, Recreation, and Sport Studies, University of Tennessee, Knoxville, TN, USA
+
+Find articles by [David R Bassett](https://pubmed.ncbi.nlm.nih.gov/?term="Bassett%20DR"\[Author\])
+
+3, [Mercedes R Carnethon](https://pubmed.ncbi.nlm.nih.gov/?term="Carnethon%20MR"\[Author\])
+
+###  Prof Mercedes R Carnethon, PhD
+
+4Department of Preventive Medicine, Northwestern University Feinberg School of Medicine, Chicago, IL, USA
+
+Find articles by [Mercedes R Carnethon](https://pubmed.ncbi.nlm.nih.gov/?term="Carnethon%20MR"\[Author\])
+
+4, [Ulf Ekelund](https://pubmed.ncbi.nlm.nih.gov/?term="Ekelund%20U"\[Author\])
+
+###  Prof Ulf Ekelund, PhD
+
+5Department of Sport Medicine, Norwegian School of Sport Sciences, Norwegian Institute of Public Health, Oslo, Norway
+
+6Department of Chronic Diseases and Ageing, Norwegian Institute of Public Health, Oslo, Norway
+
+Find articles by [Ulf Ekelund](https://pubmed.ncbi.nlm.nih.gov/?term="Ekelund%20U"\[Author\])
+
+5,6, [Kelly R Evenson](https://pubmed.ncbi.nlm.nih.gov/?term="Evenson%20KR"\[Author\])
+
+###  Prof Kelly R Evenson, PhD
+
+7Department of Epidemiology, Gillings School of Global Public Health, University of North Carolina Chapel Hill, Chapel Hill, NC, USA
+
+Find articles by [Kelly R Evenson](https://pubmed.ncbi.nlm.nih.gov/?term="Evenson%20KR"\[Author\])
+
+7, [Deborah A Galuska](https://pubmed.ncbi.nlm.nih.gov/?term="Galuska%20DA"\[Author\])
+
+###  Deborah A Galuska, PhD
+
+8Division of Nutrition, Physical Activity, and Obesity, National Center for Chronic Disease Prevention and Health Promotion, Centers for Disease Control and Prevention, Atlanta, GA, USA
+
+Find articles by [Deborah A Galuska](https://pubmed.ncbi.nlm.nih.gov/?term="Galuska%20DA"\[Author\])
+
+8, [Barbara J Jefferis](https://pubmed.ncbi.nlm.nih.gov/?term="Jefferis%20BJ"\[Author\])
+
+###  Barbara J Jefferis, PhD
+
+9Department of Primary Care and Population Health, UCL Medical School, London, UK
+
+Find articles by [Barbara J Jefferis](https://pubmed.ncbi.nlm.nih.gov/?term="Jefferis%20BJ"\[Author\])
+
+9, [William E Kraus](https://pubmed.ncbi.nlm.nih.gov/?term="Kraus%20WE"\[Author\])
+
+###  Prof William E Kraus, MD
+
+10Molecular Physiology Institute and Division of Cardiology, Department of Medicine, Duke University, Durham, NC, USA
+
+Find articles by [William E Kraus](https://pubmed.ncbi.nlm.nih.gov/?term="Kraus%20WE"\[Author\])
+
+10, [I-Min Lee](https://pubmed.ncbi.nlm.nih.gov/?term="Lee%20IM"\[Author\])
+
+###  Prof I-Min Lee, ScD
+
+11Brigham and Women’s Hospital, Harvard Medical School, Boston MA, USA
+
+12Department of Epidemiology, Harvard T H Chan School of Public Health, Boston, MA
+
+Find articles by [I-Min Lee](https://pubmed.ncbi.nlm.nih.gov/?term="Lee%20IM"\[Author\])
+
+11,12, [Charles E Matthews](https://pubmed.ncbi.nlm.nih.gov/?term="Matthews%20CE"\[Author\])
+
+###  Charles E Matthews, PhD
+
+13Division of Cancer Epidemiology and Genetics, National Cancer Institute, Rockville, MD, USA
+
+Find articles by [Charles E Matthews](https://pubmed.ncbi.nlm.nih.gov/?term="Matthews%20CE"\[Author\])
+
+13, [John D Omura](https://pubmed.ncbi.nlm.nih.gov/?term="Omura%20JD"\[Author\])
+
+###  John D Omura, MD
+
+14Division of Nutrition, Physical Activity, and Obesity, National Center for Chronic Disease Prevention and Health Promotion, Centers for Disease Control and Prevention, Atlanta, GA, USA
+
+Find articles by [John D Omura](https://pubmed.ncbi.nlm.nih.gov/?term="Omura%20JD"\[Author\])
+
+14, [Alpa V Patel](https://pubmed.ncbi.nlm.nih.gov/?term="Patel%20AV"\[Author\])
+
+###  Alpa V Patel, PhD
+
+15Department of Population Science, American Cancer Society, Atlanta, GA, USA
+
+Find articles by [Alpa V Patel](https://pubmed.ncbi.nlm.nih.gov/?term="Patel%20AV"\[Author\])
+
+15, [Carl F Pieper](https://pubmed.ncbi.nlm.nih.gov/?term="Pieper%20CF"\[Author\])
+
+###  Carl F Pieper, DrPH
+
+16Department of Biostatistics and Bioinformatics, Duke University Medical Center, Durham, NC
+
+Find articles by [Carl F Pieper](https://pubmed.ncbi.nlm.nih.gov/?term="Pieper%20CF"\[Author\])
+
+16, [Erika Rees-Punia](https://pubmed.ncbi.nlm.nih.gov/?term="Rees-Punia%20E"\[Author\])
+
+###  Erika Rees-Punia, PhD
+
+17Department of Population Science, American Cancer Society, Atlanta, GA, USA
+
+Find articles by [Erika Rees-Punia](https://pubmed.ncbi.nlm.nih.gov/?term="Rees-Punia%20E"\[Author\])
+
+17, [Dhayana Dallmeier](https://pubmed.ncbi.nlm.nih.gov/?term="Dallmeier%20D"\[Author\])
+
+###  Dhayana Dallmeier, PhD
+
+18Agaplesion Bethesda Clinic, Research Unit on Ageing, Ulm, Germany
+
+19Department of Epidemiology, Boston University School of Public Health, Boston, MA, USA
+
+Find articles by [Dhayana Dallmeier](https://pubmed.ncbi.nlm.nih.gov/?term="Dallmeier%20D"\[Author\])
+
+18,19, [Jochen Klenk](https://pubmed.ncbi.nlm.nih.gov/?term="Klenk%20J"\[Author\])
+
+###  Prof Jochen Klenk, PhD
+
+20Institute of Epidemiology and Medical Biometry, Ulm University, Ulm, Germany
+
+21Department of Clinical Gerontology, Robert Bosch Hospital, Stuttgart, Germany
+
+22IB University of Applied Health and Social Sciences, Stuttgart, Germany
+
+Find articles by [Jochen Klenk](https://pubmed.ncbi.nlm.nih.gov/?term="Klenk%20J"\[Author\])
+
+20,21,22, [Peter H Whincup](https://pubmed.ncbi.nlm.nih.gov/?term="Whincup%20PH"\[Author\])
+
+###  Prof Peter H Whincup, PhD
+
+23Population Health Research Institute, St George’s, University of London, London, UK
+
+Find articles by [Peter H Whincup](https://pubmed.ncbi.nlm.nih.gov/?term="Whincup%20PH"\[Author\])
+
+23, [Erin E Dooley](https://pubmed.ncbi.nlm.nih.gov/?term="Dooley%20EE"\[Author\])
+
+###  Erin E Dooley, PhD
+
+24Department of Epidemiology, University of Alabama at Birmingham, Birmingham, AL, USA
+
+Find articles by [Erin E Dooley](https://pubmed.ncbi.nlm.nih.gov/?term="Dooley%20EE"\[Author\])
+
+24, [Kelley Pettee Gabriel](https://pubmed.ncbi.nlm.nih.gov/?term="Gabriel%20KP"\[Author\])
+
+###  Prof Kelley Pettee Gabriel, PhD
+
+25Department of Epidemiology, University of Alabama at Birmingham, Birmingham, AL, USA
+
+Find articles by [Kelley Pettee Gabriel](https://pubmed.ncbi.nlm.nih.gov/?term="Gabriel%20KP"\[Author\])
+
+25, [Priya Palta](https://pubmed.ncbi.nlm.nih.gov/?term="Palta%20P"\[Author\])
+
+###  Priya Palta, PhD
+
+26Departments of Medicine and Epidemiology, Columbia University Irving Medical Center, New York, NY, USA
+
+Find articles by [Priya Palta](https://pubmed.ncbi.nlm.nih.gov/?term="Palta%20P"\[Author\])
+
+26, [Lisa A Pompeii](https://pubmed.ncbi.nlm.nih.gov/?term="Pompeii%20LA"\[Author\])
+
+###  Prof Lisa A Pompeii, PhD
+
+27Department of Pediatrics, Center for Epidemiology and Population Health, Baylor College of Medicine, Houston, TX, USA
+
+Find articles by [Lisa A Pompeii](https://pubmed.ncbi.nlm.nih.gov/?term="Pompeii%20LA"\[Author\])
+
+27, [Ariel Chernofsky](https://pubmed.ncbi.nlm.nih.gov/?term="Chernofsky%20A"\[Author\])
+
+###  Ariel Chernofsky, MS
+
+28Department of Biostatistics, Boston University School of Public Health, Boston, MA, USA
+
+Find articles by [Ariel Chernofsky](https://pubmed.ncbi.nlm.nih.gov/?term="Chernofsky%20A"\[Author\])
+
+28, [Martin G Larson](https://pubmed.ncbi.nlm.nih.gov/?term="Larson%20MG"\[Author\])
+
+###  Martin G Larson, PhD
+
+29Department of Biostatistics, Boston University School of Public Health, Boston, MA, USA
+
+Find articles by [Martin G Larson](https://pubmed.ncbi.nlm.nih.gov/?term="Larson%20MG"\[Author\])
+
+29, [Ramachandran S Vasan](https://pubmed.ncbi.nlm.nih.gov/?term="Vasan%20RS"\[Author\])
+
+###  Prof Ramachandran S Vasan, MD
+
+30Department of Epidemiology, Boston University School of Public Health, Boston, MA, USA
+
+31Department of Medicine, Boston University School of Medicine, Boston, MA, USA
+
+Find articles by [Ramachandran S Vasan](https://pubmed.ncbi.nlm.nih.gov/?term="Vasan%20RS"\[Author\])
+
+30,31, [Nicole Spartano](https://pubmed.ncbi.nlm.nih.gov/?term="Spartano%20N"\[Author\])
+
+###  Nicole Spartano, PhD
+
+32Department of Endocrinology, Diabetes, Nutrition and Weight Management, Boston University School of Medicine, Boston, MA, USA
+
+Find articles by [Nicole Spartano](https://pubmed.ncbi.nlm.nih.gov/?term="Spartano%20N"\[Author\])
+
+32, [Marcel Ballin](https://pubmed.ncbi.nlm.nih.gov/?term="Ballin%20M"\[Author\])
+
+###  Marcel Ballin, MSc
+
+33Department of Community Medicine and Rehabilitation, Unit of Geriatric Medicine, Umeå University, Umeå, Sweden
+
+34Department of Public Health and Clinical Medicine, Section of Sustainable Health, Umeå University, Umeå, Sweden
+
+Find articles by [Marcel Ballin](https://pubmed.ncbi.nlm.nih.gov/?term="Ballin%20M"\[Author\])
+
+33,34, [Peter Nordström](https://pubmed.ncbi.nlm.nih.gov/?term="Nordstr%C3%B6m%20P"\[Author\])
+
+###  Prof Peter Nordström, PhD
+
+35Department of Community Medicine and Rehabilitation, Unit of Geriatric Medicine, Umeå University, Umeå, Sweden
+
+Find articles by [Peter Nordström](https://pubmed.ncbi.nlm.nih.gov/?term="Nordstr%C3%B6m%20P"\[Author\])
+
+35, [Anna Nordström](https://pubmed.ncbi.nlm.nih.gov/?term="Nordstr%C3%B6m%20A"\[Author\])
+
+###  Anna Nordström, PhD
+
+36Department of Public Health and Clinical Medicine, Section of Sustainable Health, Umeå University, Umeå, Sweden
+
+37School of Sport Sciences, UiT The Arctic University of Norway, Tromsø, Norway
+
+Find articles by [Anna Nordström](https://pubmed.ncbi.nlm.nih.gov/?term="Nordstr%C3%B6m%20A"\[Author\])
+
+36,37, [Sigmund A Anderssen](https://pubmed.ncbi.nlm.nih.gov/?term="Anderssen%20SA"\[Author\])
+
+###  Prof Sigmund A Anderssen, PhD
+
+38Department of Sport Medicine, Norwegian School of Sport Sciences, Norwegian Institute of Public Health, Oslo, Norway
+
+Find articles by [Sigmund A Anderssen](https://pubmed.ncbi.nlm.nih.gov/?term="Anderssen%20SA"\[Author\])
+
+38, [Bjørge H Hansen](https://pubmed.ncbi.nlm.nih.gov/?term="Hansen%20BH"\[Author\])
+
+###  Prof Bjørge H Hansen, PhD
+
+39Department of Sport Medicine, Norwegian School of Sport Sciences, Norwegian Institute of Public Health, Oslo, Norway
+
+40Department of Sport Science and Physical Education, University of Agder, Norway
+
+Find articles by [Bjørge H Hansen](https://pubmed.ncbi.nlm.nih.gov/?term="Hansen%20BH"\[Author\])
+
+39,40, [Jennifer A Cochrane](https://pubmed.ncbi.nlm.nih.gov/?term="Cochrane%20JA"\[Author\])
+
+###  Jennifer A Cochrane, BA
+
+41Menzies Institute for Medical Research, University of Tasmania, Hobart, TAS, Australia
+
+Find articles by [Jennifer A Cochrane](https://pubmed.ncbi.nlm.nih.gov/?term="Cochrane%20JA"\[Author\])
+
+41, [Terence Dwyer](https://pubmed.ncbi.nlm.nih.gov/?term="Dwyer%20T"\[Author\])
+
+###  Prof Terence Dwyer, MD
+
+42Menzies Institute for Medical Research, University of Tasmania, Hobart, TAS, Australia
+
+43Nuffield Department of Women’s and Reproductive Health, University of Oxford, Oxford, UK
+
+44Murdoch Children’s Research Institute, Melbourne, VIC, Australia
+
+Find articles by [Terence Dwyer](https://pubmed.ncbi.nlm.nih.gov/?term="Dwyer%20T"\[Author\])
+
+42,43,44, [Jing Wang](https://pubmed.ncbi.nlm.nih.gov/?term="Wang%20J"\[Author\])
+
+###  Jing Wang, PhD
+
+45Murdoch Children’s Research Institute, Melbourne, VIC, Australia
+
+Find articles by [Jing Wang](https://pubmed.ncbi.nlm.nih.gov/?term="Wang%20J"\[Author\])
+
+45, [Luigi Ferrucci](https://pubmed.ncbi.nlm.nih.gov/?term="Ferrucci%20L"\[Author\])
+
+###  Luigi Ferrucci, PhD
+
+46Intramural Research Program, National Institute on Aging, Baltimore, MD, USA
+
+Find articles by [Luigi Ferrucci](https://pubmed.ncbi.nlm.nih.gov/?term="Ferrucci%20L"\[Author\])
+
+46, [Fangyu Liu](https://pubmed.ncbi.nlm.nih.gov/?term="Liu%20F"\[Author\])
+
+###  Fangyu Liu, MHS
+
+47Department of Epidemiology, Johns Hopkins School of Medicine, Baltimore, MD, USA
+
+Find articles by [Fangyu Liu](https://pubmed.ncbi.nlm.nih.gov/?term="Liu%20F"\[Author\])
+
+47, [Jennifer Schrack](https://pubmed.ncbi.nlm.nih.gov/?term="Schrack%20J"\[Author\])
+
+###  Jennifer Schrack, PhD
+
+48Department of Epidemiology, Johns Hopkins School of Medicine, Baltimore, MD, USA
+
+49Center on Aging and Health, Johns Hopkins School of Medicine, Baltimore, MD, USA
+
+Find articles by [Jennifer Schrack](https://pubmed.ncbi.nlm.nih.gov/?term="Schrack%20J"\[Author\])
+
+48,49, [Jacek Urbanek](https://pubmed.ncbi.nlm.nih.gov/?term="Urbanek%20J"\[Author\])
+
+###  Jacek Urbanek, PhD
+
+50Center on Aging and Health, Johns Hopkins School of Medicine, Baltimore, MD, USA
+
+51Division of Geriatric Medicine and Gerontology, Department of Medicine, Johns Hopkins School of Medicine, Baltimore, MD, USA
+
+Find articles by [Jacek Urbanek](https://pubmed.ncbi.nlm.nih.gov/?term="Urbanek%20J"\[Author\])
+
+50,51, [Pedro F Saint-Maurice](https://pubmed.ncbi.nlm.nih.gov/?term="Saint-Maurice%20PF"\[Author\])
+
+###  Pedro F Saint-Maurice, PhD
+
+52Division of Cancer Epidemiology and Genetics, National Cancer Institute, Rockville, MD, USA
+
+Find articles by [Pedro F Saint-Maurice](https://pubmed.ncbi.nlm.nih.gov/?term="Saint-Maurice%20PF"\[Author\])
+
+52, [Naofumi Yamamoto](https://pubmed.ncbi.nlm.nih.gov/?term="Yamamoto%20N"\[Author\])
+
+###  Naofumi Yamamoto, PhD
+
+53Faculty of Collaborative Regional Innovation, Ehime University, Matsuyama, Ehime, Japan
+
+Find articles by [Naofumi Yamamoto](https://pubmed.ncbi.nlm.nih.gov/?term="Yamamoto%20N"\[Author\])
+
+53, [Yutaka Yoshitake](https://pubmed.ncbi.nlm.nih.gov/?term="Yoshitake%20Y"\[Author\])
+
+###  Yutaka Yoshitake, PhD
+
+54Institute for Pacific Rim Studies, Meio University, Nago, Okinawa, Japan
+
+Find articles by [Yutaka Yoshitake](https://pubmed.ncbi.nlm.nih.gov/?term="Yoshitake%20Y"\[Author\])
+
+54, [Robert L Newton Jr](https://pubmed.ncbi.nlm.nih.gov/?term="Newton%20RL"\[Author\])
+
+###  Robert L Newton Jr, PhD
+
+55Pennington Biomedical Research Center, Baton Rouge, LA, USA
+
+Find articles by [Robert L Newton Jr](https://pubmed.ncbi.nlm.nih.gov/?term="Newton%20RL"\[Author\])
+
+55, [Shengping Yang](https://pubmed.ncbi.nlm.nih.gov/?term="Yang%20S"\[Author\])
+
+###  Shengping Yang, PhD
+
+56Pennington Biomedical Research Center, Baton Rouge, LA, USA
+
+Find articles by [Shengping Yang](https://pubmed.ncbi.nlm.nih.gov/?term="Yang%20S"\[Author\])
+
+56, [Eric J Shiroma](https://pubmed.ncbi.nlm.nih.gov/?term="Shiroma%20EJ"\[Author\])
+
+###  Eric J Shiroma, ScD
+
+57Laboratory of Epidemiology and Population Sciences, National Institute on Aging, Baltimore, MD, USA
+
+Find articles by [Eric J Shiroma](https://pubmed.ncbi.nlm.nih.gov/?term="Shiroma%20EJ"\[Author\])
+
+57, [Janet E Fulton](https://pubmed.ncbi.nlm.nih.gov/?term="Fulton%20JE"\[Author\])
+
+###  Janet E Fulton, PhD
+
+58Division of Nutrition, Physical Activity, and Obesity, National Center for Chronic Disease Prevention and Health Promotion, Centers for Disease Control and Prevention, Atlanta, GA, USA
+
+Find articles by [Janet E Fulton](https://pubmed.ncbi.nlm.nih.gov/?term="Fulton%20JE"\[Author\])
+
+58, The Steps for Health Collaborative
+
+  * Author information
+  * Copyright and License information
+
+
+
+1Department of Kinesiology and Institute for Applied Life Sciences, University of Massachusetts Amherst, Amherst, MA, USA
+
+2Department of Kinesiology and Institute for Applied Life Sciences, University of Massachusetts Amherst, Amherst, MA, USA
+
+3Department Kinesiology, Recreation, and Sport Studies, University of Tennessee, Knoxville, TN, USA
+
+4Department of Preventive Medicine, Northwestern University Feinberg School of Medicine, Chicago, IL, USA
+
+5Department of Sport Medicine, Norwegian School of Sport Sciences, Norwegian Institute of Public Health, Oslo, Norway
+
+6Department of Chronic Diseases and Ageing, Norwegian Institute of Public Health, Oslo, Norway
+
+7Department of Epidemiology, Gillings School of Global Public Health, University of North Carolina Chapel Hill, Chapel Hill, NC, USA
+
+8Division of Nutrition, Physical Activity, and Obesity, National Center for Chronic Disease Prevention and Health Promotion, Centers for Disease Control and Prevention, Atlanta, GA, USA
+
+9Department of Primary Care and Population Health, UCL Medical School, London, UK
+
+10Molecular Physiology Institute and Division of Cardiology, Department of Medicine, Duke University, Durham, NC, USA
+
+11Brigham and Women’s Hospital, Harvard Medical School, Boston MA, USA
+
+12Department of Epidemiology, Harvard T H Chan School of Public Health, Boston, MA
+
+13Division of Cancer Epidemiology and Genetics, National Cancer Institute, Rockville, MD, USA
+
+14Division of Nutrition, Physical Activity, and Obesity, National Center for Chronic Disease Prevention and Health Promotion, Centers for Disease Control and Prevention, Atlanta, GA, USA
+
+15Department of Population Science, American Cancer Society, Atlanta, GA, USA
+
+16Department of Biostatistics and Bioinformatics, Duke University Medical Center, Durham, NC
+
+17Department of Population Science, American Cancer Society, Atlanta, GA, USA
+
+18Agaplesion Bethesda Clinic, Research Unit on Ageing, Ulm, Germany
+
+19Department of Epidemiology, Boston University School of Public Health, Boston, MA, USA
+
+20Institute of Epidemiology and Medical Biometry, Ulm University, Ulm, Germany
+
+21Department of Clinical Gerontology, Robert Bosch Hospital, Stuttgart, Germany
+
+22IB University of Applied Health and Social Sciences, Stuttgart, Germany
+
+23Population Health Research Institute, St George’s, University of London, London, UK
+
+24Department of Epidemiology, University of Alabama at Birmingham, Birmingham, AL, USA
+
+25Department of Epidemiology, University of Alabama at Birmingham, Birmingham, AL, USA
+
+26Departments of Medicine and Epidemiology, Columbia University Irving Medical Center, New York, NY, USA
+
+27Department of Pediatrics, Center for Epidemiology and Population Health, Baylor College of Medicine, Houston, TX, USA
+
+28Department of Biostatistics, Boston University School of Public Health, Boston, MA, USA
+
+29Department of Biostatistics, Boston University School of Public Health, Boston, MA, USA
+
+30Department of Epidemiology, Boston University School of Public Health, Boston, MA, USA
+
+31Department of Medicine, Boston University School of Medicine, Boston, MA, USA
+
+32Department of Endocrinology, Diabetes, Nutrition and Weight Management, Boston University School of Medicine, Boston, MA, USA
+
+33Department of Community Medicine and Rehabilitation, Unit of Geriatric Medicine, Umeå University, Umeå, Sweden
+
+34Department of Public Health and Clinical Medicine, Section of Sustainable Health, Umeå University, Umeå, Sweden
+
+35Department of Community Medicine and Rehabilitation, Unit of Geriatric Medicine, Umeå University, Umeå, Sweden
+
+36Department of Public Health and Clinical Medicine, Section of Sustainable Health, Umeå University, Umeå, Sweden
+
+37School of Sport Sciences, UiT The Arctic University of Norway, Tromsø, Norway
+
+38Department of Sport Medicine, Norwegian School of Sport Sciences, Norwegian Institute of Public Health, Oslo, Norway
+
+39Department of Sport Medicine, Norwegian School of Sport Sciences, Norwegian Institute of Public Health, Oslo, Norway
+
+40Department of Sport Science and Physical Education, University of Agder, Norway
+
+41Menzies Institute for Medical Research, University of Tasmania, Hobart, TAS, Australia
+
+42Menzies Institute for Medical Research, University of Tasmania, Hobart, TAS, Australia
+
+43Nuffield Department of Women’s and Reproductive Health, University of Oxford, Oxford, UK
+
+44Murdoch Children’s Research Institute, Melbourne, VIC, Australia
+
+45Murdoch Children’s Research Institute, Melbourne, VIC, Australia
+
+46Intramural Research Program, National Institute on Aging, Baltimore, MD, USA
+
+47Department of Epidemiology, Johns Hopkins School of Medicine, Baltimore, MD, USA
+
+48Department of Epidemiology, Johns Hopkins School of Medicine, Baltimore, MD, USA
+
+49Center on Aging and Health, Johns Hopkins School of Medicine, Baltimore, MD, USA
+
+50Center on Aging and Health, Johns Hopkins School of Medicine, Baltimore, MD, USA
+
+51Division of Geriatric Medicine and Gerontology, Department of Medicine, Johns Hopkins School of Medicine, Baltimore, MD, USA
+
+52Division of Cancer Epidemiology and Genetics, National Cancer Institute, Rockville, MD, USA
+
+53Faculty of Collaborative Regional Innovation, Ehime University, Matsuyama, Ehime, Japan
+
+54Institute for Pacific Rim Studies, Meio University, Nago, Okinawa, Japan
+
+55Pennington Biomedical Research Center, Baton Rouge, LA, USA
+
+56Pennington Biomedical Research Center, Baton Rouge, LA, USA
+
+57Laboratory of Epidemiology and Population Sciences, National Institute on Aging, Baltimore, MD, USA
+
+58Division of Nutrition, Physical Activity, and Obesity, National Center for Chronic Disease Prevention and Health Promotion, Centers for Disease Control and Prevention, Atlanta, GA, USA
+
+Contributors
+
+AEP, DRB, MRC, UE, KRE, DAG, BJJ, WEK, I-ML, CEM, JDO, AVP, CFP, ER-P, and JEF conceived and designed the study and interpreted the data. AEP, CFP, and SB did the statistical analyses and accessed and verified the underlying study data. AEP and JEF drafted the manuscript. All authors acquired the data. All authors critically revised the manuscript for intellectual content. All authors had full access to the data in the study and had final responsibility for the decision to submit for publication.
+
+✉
+
+Correspondence to: Dr Amanda E Paluch, Department of Kinesiology, University of Massachusetts, Amherst, Amherst, MA 01003, USA, apaluch@umass.edu
+
+This is an Open Access article under the CC BY-NC-ND 4.0 license.
+
+[PMC Copyright notice](/about/copyright/)
+
+PMCID: PMC9289978 NIHMSID: NIHMS1787838 PMID: [35247352](https://pubmed.ncbi.nlm.nih.gov/35247352/)
+
+The publisher's version of this article is available at [Lancet Public Health](https://doi.org/10.1016/S2468-2667\(21\)00302-9)
+
+## Abstract
+
+### Background
+
+Although 10 000 steps per day is widely promoted to have health benefits, there is little evidence to support this recommendation. We aimed to determine the association between number of steps per day and stepping rate with all-cause mortality.
+
+### Methods
+
+In this meta-analysis, we identified studies investigating the effect of daily step count on all-cause mortality in adults (aged ≥18 years), via a previously published systematic review and expert knowledge of the field. We asked participating study investigators to process their participant-level data following a standardised protocol. The primary outcome was all-cause mortality collected from death certificates and country registries. We analysed the dose–response association of steps per day and stepping rate with all-cause mortality. We did Cox proportional hazards regression analyses using study-specific quartiles of steps per day and calculated hazard ratios (HRs) with inverse-variance weighted random effects models.
+
+### Findings
+
+We identified 15 studies, of which seven were published and eight were unpublished, with study start dates between 1999 and 2018. The total sample included 47 471 adults, among whom there were 3013 deaths (10.1 per 1000 participant-years) over a median follow-up of 7.1 years ([IQR 4.3–9.9]; total sum of follow-up across studies was 297 837 person-years). Quartile median steps per day were 3553 for quartile 1, 5801 for quartile 2, 7842 for quartile 3, and 10 901 for quartile 4. Compared with the lowest quartile, the adjusted HR for all-cause mortality was 0.60 (95% CI 0.51–0.71) for quartile 2, 0.55 (0.49–0.62) for quartile 3, and 0.47 (0.39–0.57) for quartile 4. Restricted cubic splines showed progressively decreasing risk of mortality among adults aged 60 years and older with increasing number of steps per day until 6000–8000 steps per day and among adults younger than 60 years until 8000–10 000 steps per day. Adjusting for number of steps per day, comparing quartile 1 with quartile 4, the association between higher stepping rates and mortality was attenuated but remained significant for a peak of 30 min (HR 0.67 [95% CI 0.56–0.83]) and a peak of 60 min (0.67 [0.50–0.90]), but not significant for time (min per day) spent walking at 40 steps per min or faster (1.12 [0.96–1.32]) and 100 steps per min or faster (0.86 [0.58–1.28]).
+
+### Interpretation
+
+Taking more steps per day was associated with a progressively lower risk of all-cause mortality, up to a level that varied by age. The findings from this meta-analysis can be used to inform step guidelines for public health promotion of physical activity.
+
+## Introduction
+
+Physical activity can reduce morbidity and mortality due to multiple chronic conditions, including cardiovascular disease, type 2 diabetes, and several cancers, and is associated with better quality of life.1,2 The number of steps acquired per day is a simple measure of physical activity. Monitoring daily steps is more feasible than ever for the general public as fitness trackers and mobile devices have become increasingly popular.3,4 Although the goal of 10 000 steps per day is widely promoted as being optimal for general health, it is not based on evidence, but instead originates from a marketing campaign in Japan.5 Expert committees from the WHO 2020 Physical Activity Guidelines and US 2018 Physical Activity Guidelines identified a gap in research on the dose–response association between volume and intensity of physical activity and health outcomes, including physical activity measured by step volume and rate.1,2
+
+The optimal number of steps needed to reduce the risk of mortality might be affected by characteristics such as age or sex. Walking volume and pace decrease with age and might differ by sex; hence, the distribution of steps differs in younger and older adults and by sex.6,7 Findings from large prospective studies have shown mortality risk levels off for older women (aged ≥62 years) at 7500 steps per day5 and among a nationally representative sample of US and Norwegian adults (aged ≥40 years) at approximately 8000–12 000 steps per day.6 Several observational studies have shown stepping rate, a marker of intensity, is inversely associated with mortality; however, when adjusted for volume of steps per day, step rate was no longer associated with mortality.5,6,8 A meta-analysis observed a linear association between step volume and mortality from seven studies, observing large heterogeneity among studies and did not report associations by age, sex, or stepping rate.9
+
+Here, we aimed to complete a meta-analysis on steps per day and mortality, addressing the limitations of previous studies. We aimed to include a larger sample of studies than previous meta-analyses and to collect data across age groups and by sex to generate robust evidence to inform a daily step count guideline. Our primary objective was to assess the dose–response association between steps per day and all-cause mortality and determine whether this association varied by age and sex. A secondary objective was to assess the association between stepping rate and all-cause mortality. We hypothesised that a dose–response association exists between steps per day and mortality and that the association would differ between younger and older adults.
+
+## Methods
+
+### Search strategy and selection criteria
+
+This meta-analysis was completed in association with The Steps for Health Collaborative, which is an international consortium that was formed to determine the association between device-measured volume and rate of steps and prospective health outcomes among adults.
+
+Two strategies were used to identify studies for this meta-analysis. First, we identified studies through a systematic review of daily step count and associations with all-cause mortality, cardiovascular disease, and dysglycaemia, the findings of which have been published previously.10 Briefly, we searched MEDLINE, Embase, CINAHL, and Cochrane Library databases for publications in English from database inception to Aug 1, 2019. Search terms were related to daily step count measured by pedometer or accelerometer and to mortality, cardiovascular disease, and dysglycaemia. Eligibility criteria included longitudinal design, adult participants (aged ≥18 years), and non-patient populations, and that the study reported an association between daily step counts and mortality. The previous systematic review was registered with PROSPERO (CRD42020142656).10 Five studies were identified through this systematic review, a number that was deemed too few for a meta-analysis. Therefore, we used a second strategy to identify additional studies for the current meta-analysis.
+
+Additional studies were identified through Collaborative members’ awareness of ongoing and unpublished studies measuring steps and mortality. These studies were also required to meet the inclusion criteria stipulated in the previous systematic review. The investigators of studies found to be eligible were approached by AEP to ask whether they would participate in this meta-analysis.
+
+We used the Newcastle Ottawa quality assessment scale to assess the methodological quality of each study.11 Risk of bias assessments were done independently by two reviewers (AEP and SB), and disagreements were resolved by consensus between the two reviewers.
+
+### Individual study-level data processing
+
+We asked the investigators of participating studies to process their participant-level data according to a standardised protocol developed by The Steps for Health Collaborative to limit heterogeneity in our analyses across studies (appendix pp 34–60). In each study, participants wore a step counting device for 1 week, considered baseline in this study, and then were followed up for death from any cause. Investigators were asked to quantify step volume as steps per day, averaged over all days for which step data were collected. Studies that quantified stepping rate used one or more of four measures reported in previous studies on steps and mortality.5,6,8 We asked the investigators of each study to calculate peak 30 min and 60 min stepping rates as the highest number of steps accumulated over 30 min and 60 min periods (not necessarily consecutively) throughout each day and as a mean over all days. We also asked study investigators to calculate stepping rate as the time (in min) spent walking at 40 steps per min or faster (defined as intentional walking) and 100 steps per min or faster (defined as a moderate rate walking pace).12 Our primary outcome was all-cause mortality collected from death certificates and country registries.
+
+### Individual study-level analyses
+
+The Steps for Health Collaborative established a standardised analytical plan for study investigators to complete. Investigators of participating studies were asked to categorise step volume into quartiles across the study population and examine associations with all-cause mortality (referenced against the lowest quartile) using Cox proportional hazards regression (satisfying proportional hazards assumptions) producing hazard ratios (HRs) and 95% CIs. Investigators of participating studies completed models for each study’s overall sample, by age group and by sex where applicable. Age was grouped into younger (<60 years) and older (≥60 years) groups on the basis of WHO’s definition of older people from the 2020 Decade of Healthy Ageing Baseline Report.13 Investigators of participating studies constructed two models: model 1 adjusted for age and sex and model 2, the final model, adjusted for sociodemographic factors, lifestyle behaviours, and health indicators that are known to affect the association between steps per day and all-cause mortality. Model 2 also adjusted for age, sex, race and ethnicity, education or income, body-mass index, and study-specific covariates for chronic disease (eg, diabetes, blood pressure, history of cardiovascular disease or cancer, and medications), self-rated health or functional status, accelerometer wear time, and lifestyle factors (eg, smoking and alcohol; appendix p 5). Investigators of participating studies were asked to complete sensitivity analysis excluding deaths within the first 2 years of follow-up.
+
+For studies with stepping rate measures, we used the same analytical approach for model 1 and model 2. Model 3 adjusted for all covariates from model 2 plus steps per day using the residual method in which stepping rate was regressed on steps per day and the resulting stepping rate residuals and steps per day were independent variables in the model.5,14
+
+### Data analysis
+
+We summed the total number of participants, deaths, and person-years of follow-up across all studies. For the total sample, we calculated median (IQR) steps per day by quartile from the medians of each individual study. We calculated risk differences and 95% CIs as comparison quartile minus reference quartile (ie, the quartile with the lowest number of steps per day). We assessed differences in median steps per day using the Wilcoxon rank-sum test. We meta-analysed effect estimates using inverse-variance weighted random-effects models, calculating pooled HRs and 95% CIs. The final adjusted model (model 2) was the primary model. Because of the known associations of age and sex with physical activity,1 we did a priori stratified analyses by age and sex for the associations between mortality and steps per day. We calculated _I_ 2 heterogeneity values, which were considered to be low (<25%), moderate (25–75%), or high (>75%).15 We assessed presence of study bias using funnel plots comparing study HRs against SEs and Egger’s test for funnel plot symmetry.16
+
+We used log-transformed HRs from model 2 to generate restricted cubic spline models using knots at the 25th, 50th, and 75th percentiles of total steps per day.17 We used the Wald test to test for non-linearity by examining the null hypothesis that the regression coefficient of the spline transformation was equal to zero.18 We examined model fit using de-correlated residuals versus exposure plots and the coefficient of determination.18 We assessed age (aged <60 years _vs_ ≥60 years) and sex subgroup differences in curves using multiplicative interaction terms. We excluded one study19 from all spline analyses because step data were processed with a low frequency extension filter, which significantly inflates steps per day.20
+
+We also did a series of sensitivity analyses. We investigated the potential for reverse causation by excluding participants at the study level who died within the first 2 years of follow-up. We stratified studies by average length of follow-up and compared those with less than 6 years of follow-up and 6 years or longer of follow-up.21 We compared studies stratified by publication status (published _vs_ unpublished). We did an analysis using the leave-one-out approach, excluding one study at a time, to ensure that the results were not simply due to one large study or a study with an extreme result. Furthermore, we used a leave one-device-out approach, in which we excluded all studies that used a specific step-monitoring device, to determine if the dose–response estimates of steps were affected by any single device. We also reanalysed our data using a fixed-effects inverse-variance method.
+
+p values of less than 0.05 were considered to be statistically significant. We did meta-analyses using R (version 4.0) and SAS (version 9.4).
+
+### Role of the funding source
+
+The staff of the funder had no role in data collection or data analysis, but did have a role in the study design, data interpretation, and writing of the report.
+
+## Results
+
+We identified 15 studies that were eligible for inclusion in our meta-analysis (figure 1), including four studies in Europe, one in Japan, one in Australia, eight in the USA, and one that included data from 40 countries (table; appendix pp 3–4). Seven studies were published5,6,8,17,23,24,26 and eight were unpublished at the time of data compilation,19,27–33 with study start dates ranging between 1999 and 2018.
+
+### Figure 1:
+
+[![Figure 1:](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0a93/9289978/2c5b7c48f791/nihms-1787838-f0001.jpg)](https://www.ncbi.nlm.nih.gov/core/lw/2.0/html/tileshop_pmc/tileshop_pmc_inline.html?title=Click%20on%20image%20to%20zoom&p=PMC3&id=9289978_nihms-1787838-f0001.jpg)
+
+[Open in a new tab](figure/F1/)
+
+Study selection
+
+### Table:
+
+Selected characteristics of included studies
+
+| Publication | Country | Study entry | Step-monitoring device (wear location) | Stepping rate measures available | Participants | Mean age, years (SD) | Female participants | Mean follow-up, years | Deaths during follow-up  
+---|---|---|---|---|---|---|---|---|---|---  
+  
+* * *  
+  
+**Published** |  |  |  |  |  |  |  |  |  |   
+British Regional Heart Study (BRHS) | Jefferis et al (12019)23 | UK | 2010–12 | ActiGraph GT3X (waist) | None | 1397 | 78.4 (4.6) | 0 | 4.7 | 240  
+Coronary Artery Risk Development in Young Adults (CARDIA) | Paluch at al (2021)8 | USA | 2005–06 | ActiGraph 7164 (waist) | Peak 30 min, peak 60 min, time at ≥40 steps per min, time at ≥100 steps per min | 2110 | 45.2 (3.6) | 1203 (57%) | 10.2 | 72  
+National Health and Nutrition Examination Survey (NHANES) | Saint Maurice et al (2020)6 | USA | 2005–06 | ActiGraph 7164 (waist) | Peak 30 min, peak 60 min, time at ≥40 steps per min, time at ≥100 steps per min | 2382 | 60.1 (13.3)* | 1189 (50%) | 10.0 | 507  
+Niigata Elderly Study (NES) | Yamamoto et al (2018)24 | Japan | 1999 | EC-100S, YAMASA (waist) | None | 416 | 71 (0) | 189 (45%) | 9.8 | 76  
+Norwegian National Physical Activity Surveillance 1 (NNPAS1) | Hansen et al (2020)25 | Norway | 2008–09 | ActiGraph GT1M (waist) | None | 3043 | 49.9 (14.9) | 1627 (53%) | 8.9 | 122  
+Tasped Pooled Cohort Study (Tasped) | Dwyer et al (2015)26 | Australia | 2000 | Yamax SW-200 and Omrom-HJ-003 and Omron HJ-102 (waist) | None | 2576 | 58.7 (13.2) | 1350 (52%) | 11.1 | 219  
+Women’s Health Study (WHS) | Lee et al (2019)5 | USA | 2011 | ActiGraph GT3X (waist) | Peak 30 min, peak 60 min, time at ≥40 steps per min | 16 741 | 72.0 (5.7) | 16 741 (100%) | 4.3 | 504  
+**Unpublished** |  |  |  |  |  |  |  |  |  |   
+Activity and Function in the Elderly in Ulm (ActiFE) | NA | Germany | 2009–10 | activPAL (thigh) | Peak 30 min, peak 60 min, time at ≥40 steps per min, time at ≥100 steps per min | 1240 | 75.4 (6.5) | 712 (57%) | 8.2 | 367  
+Atherosclerosis Risk in Communities Study (ARIC) | NA | USA | 2016–17 | ActiGraph GT3X (waist) | Peak 30 min, time at ≥40 steps per min | 452 | 78.4 (4.7) | 266 (59%) | 2.9 | 25  
+Baltimore Longitudinal Study of Aging (BLSA) | NA | USA | 2016 | ActiGraph GT3X-LFE (wrist) | Peak 30 min, peak 60 min, time at ≥40 steps per min, time at ≥100 steps per min | 382 | 76.1 (8.9) | 201 (53%) | 2.7 | 22  
+Cancer Prevention Study-3 (CPS-3) | NA | USA | 2015 | ActiGraph GT3X (waist) | None | 720 | 52.7 (10.0) | 428 (59%) | 3.5 | 6  
+Framingham Heart Study (FHS) | NA | USA | 2008–14 | Actical (model number 198–0200-00; waist) | Peak 30 min, peak 60 min, time at ≥40 steps per min, time at ≥100 steps per min | 4548 | 55.3 (13.9) | 2444 (54%) | 7.1 | 157  
+Healthy Ageing Initiative | NA | Sweden | 2012–18 | ActiGraph GT3X (waist) | None | 3793 | 70.4 (0.1) | 1934 (51%) | 4.3 | 138  
+Jackson Heart Study (JHS) | NA | USA | 2000 | Yamax SW-200 (waist) | None | 401 | 60.2 (9.8) | 244 (61%) | 13.5 | 87  
+Nateglinide and Valsartan in Impaired Glucose Tolerance Outcomes Research (NAVIGATOR) | NA | 40 countries | 2002–04 | Accusplit AE120 (waist) | None | 7270 | 63.7 (6.9) | 3698 (51%) | 6.3 | 471  
+  
+[Open in a new tab](table/T1/)
+
+Data are n or n (%), unless otherwise stated. Mean data are presented with SD in parentheses. LFE=low-frequency extension. NA=not applicable.
+
+*
+
+Unweighted mean age; weighted mean age was 56.9 years (SE 0.6).
+
+The total sample included 47 471 participants (individual-level mean age 65.0 years [SD 12.4], 32 226 [68%] were female, and >70% were of White race [appendix pp 6–8]), with a median study follow-up time of 7.1 years (range 2.7–13.5 [IQR 4.3–9.9]; total sum of follow-up across studies was 297 837 person-years). The overall median of the median steps per day was 6495 [IQR 4273–8768]. Adults younger than 60 years had significantly higher median steps per day (7803 [IQR 5377–10 352]) than did adults aged 60 years and older (5649 [IQR 3686–8092]; p=0.033). A total of 3013 deaths were reported (10.1 per 1000 participant-years). The Newcastle Ottawa quality scores were high, ranging from 7 to 9 out of a possible 9 points (appendix p 10).
+
+Compared with the lowest quartile of steps per day, higher quartiles of steps per day were associated with a reduced risk of mortality in the overall sample (figure 2; appendix p 13). Funnel plots had minor asymmetry for the second and third quartile comparisons among lower weighted studies with visual inspection (appendix p 14). Egger’s test for symmetry suggested no evidence of study selection bias (appendix p 14). There was a non-linear, dose–response association between steps per day and all-cause mortality in the spline model (pnon-linearity<0.0001). The lowest HR was observed at approximately 7000–9000 steps per day in the overall sample (appendix p 15).
+
+### Figure 2: Association between steps per day and all-cause mortality, in all participants, and by age and sex.
+
+[![Figure 2:](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0a93/9289978/2386a67b0c2a/nihms-1787838-f0002.jpg)](https://www.ncbi.nlm.nih.gov/core/lw/2.0/html/tileshop_pmc/tileshop_pmc_inline.html?title=Click%20on%20image%20to%20zoom&p=PMC3&id=9289978_nihms-1787838-f0002.jpg)
+
+[Open in a new tab](figure/F2/)
+
+Model 1 adjusted for age and sex (if applicable). Model 2 was further adjusted for device wear time, race and ethnicity (if applicable), education or income, body-mass index, plus study-specific variables for lifestyle, chronic conditions or risk factors, and general health status. The x-axis of the plot is on the log scale.
+
+HRs for risk of mortality by age group (<60 years and ≥60 years) are shown in figure 2 and the appendix (pp 16–17). There was a significant interaction (p=0.012) by age group in the spline model (figure 3). The number of daily steps at which the HR for mortality plateaus among adults aged 60 years and older was approximately 6000–8000 steps per day and among adults younger than 60 years was approximately 8000–10 000 steps per day (figure 3).
+
+### Figure 3: Dose-response association between steps per day and all-cause mortality, by age group.
+
+[![Figure 3:](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0a93/9289978/3bf18e273a50/nihms-1787838-f0003.jpg)](https://www.ncbi.nlm.nih.gov/core/lw/2.0/html/tileshop_pmc/tileshop_pmc_inline.html?title=Click%20on%20image%20to%20zoom&p=PMC3&id=9289978_nihms-1787838-f0003.jpg)
+
+[Open in a new tab](figure/F3/)
+
+Thick lines indicate hazard ratio estimates, with shaded areas showing 95% CIs. Reference set at the median of the medians in the lowest quartile group (age ≥60 years = 3000 steps per day and <60 years = 5000 steps per day). Model is adjusted for age, accelerometer wear time, race and ethnicity (if applicable), sex (if applicable), education or income, body-mass index, and study-specific variables for lifestyle, chronic conditions or risk factors, and general health status. pinteraction=0.012 by age group. 14 studies included in spline analysis, excluded Baltimore Longitudinal Study of Aging.19 The y-axis is on a log scale.
+
+The HRs for mortality were similar for females and males (figure 2; appendix pp 20–21). The interaction by sex in the spline model was not significant (p=0.11). For males and females, the lowest HR for mortality was seen at approximately 7000–9000 steps per day (appendix p 23).
+
+Seven studies reported stepping rate measures (table). Median peak 30-min stepping rate was 64.1 steps per min (IQR 52.9–80.5) and 60-min stepping rate was 57.5 steps per min (46.2–70.9). Median time spent walking at a rate of 40 steps per min or faster was 51.4 min (23.3–87.4) and at 100 steps per min or faster was 5.2 min (1.3–15.2). Higher stepping rates were associated with lower risk of mortality without adjustment for total steps (model 2; figure 4). The association between peak 30-min and peak 60-min rate measures and mortality remained significant after adjusting for steps per day (appendix pp 24–25). After adjusting for step volume, time spent walking at 40 steps per min or faster and at 100 steps per min or faster were not associated with mortality, except for the first versus second quartiles at a rate of 100 steps per min or faster (figure 4; appendix pp 26–27).
+
+### Figure 4: Association between stepping rate with all-cause mortality, with and without adjustment for total step volume.
+
+[![Figure 4:](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0a93/9289978/7054b4e217a7/nihms-1787838-f0004.jpg)](https://www.ncbi.nlm.nih.gov/core/lw/2.0/html/tileshop_pmc/tileshop_pmc_inline.html?title=Click%20on%20image%20to%20zoom&p=PMC3&id=9289978_nihms-1787838-f0004.jpg)
+
+[Open in a new tab](figure/F4/)
+
+Hazard ratios and 95% CIs are adjusted for age, device wear time, race and ethnicity (if applicable), sex (if applicable), education or income, body-mass index, and study-specific variables for lifestyle, chronic conditions or risk factors, and general health status. The model with additional adjustment for step volume uses the residual method for the rate variable. The x-axis is on a log scale.
+
+Sensitivity analyses excluding deaths within the first 2 years of follow-up showed the association between steps per day quartiles and mortality was attenuated but remained significant (appendix pp 28–29). The association between step counts and mortality was stronger in the six studies with fewer than 6 years of follow-up (HR 0.32 [95% CI 0.25–0.41]) than among the nine studies with 6 years of follow-up or more (0.57 [0.49–0.66]) when comparing the lowest and highest quartile (appendix p 30). There was a significantly lower HR for published (0.54 [0.42–0.68]) than unpublished studies (0.73 [0.63–0.85]) when comparing the first and second quartile (appendix p 31). We found no appreciable differences in the association between steps per day and mortality when excluding any one study or step-counting device (appendix p 33). When reanalysing the data using a fixed-effects inverse-variance method, we found no change in the results (appendix p 12). In main analyses, heterogeneity (_I_ 2) was low to moderate, ranging from 0 to 57% across quartiles (figure 2).
+
+## Discussion
+
+In this meta-analysis of 15 studies, seven published and eight unpublished, we found that taking more steps per day was associated with progressively lower mortality risk, with the risk plateauing for older adults (aged ≥60 years) at approximately 6000–8000 steps per day and for younger adults (aged <60 years) at approximately 8000–10 000 steps per day. We found inconsistent evidence that step intensity had an association with mortality beyond total volume of steps.
+
+Our findings add to the body of research on steps and health by describing a curvilinear association and range in steps per day associated with all-cause mortality. The curvilinear association and 50–60% lower risk in the higher steps per day quartiles than in the lowest steps per day quartile is similar to the association and risks observed for time spent doing moderate-to-vigorous intensity physical activity and mortality,17 and study-level publications on steps and mortality.5,6,8,25 The steep early slope of the dose–response curve suggests increasing steps might be beneficial in terms of reducing risk of mortality, particularly among individuals who have lower step volumes. We observed a plateau in risk reduction, which varied by age group. We did not find that high step volumes were associated with increased risk of mortality.34 Furthermore, in sensitivity analyses, we found stronger associations among studies with shorter follow-up than in those with longer follow-up,21 suggesting that more recent physical activity might be more important for associations with mortality.
+
+Contrary to the curvilinear dose response observed in our analysis, a recent steps and mortality meta-analysis of seven studies found a linear association for 2700–17 500 steps per day; however, this study was limited by sparse data being available at the upper end of the steps distribution, with only three effect estimates provided above 12 500 steps per day.9 Because of the small number of studies included, this meta-analysis was unable to provide robust subgroup analyses and, therefore, was unable to examine associations by age or sex. Here, we included 15 studies and applied a standardised, meta-analytical method for data synthesis across studies, strengthening the reliability of our findings.
+
+We found that thresholds of steps per day were different for younger and older adults because the steps per day versus mortality spline curves varied by age group. The curvilinear shape of the step count to mortality association was similar for older and younger adults, but the step volume associated with a given HR differed by age. In a study of older women (aged ≥62 years) by Lee and colleagues,5 the mortality risk plateaued at 7500 steps per day.5 We observed a similar plateauing at 6000–8000 steps per day for older individuals, and included both sexes and a slightly wider age group to enable us to identify ranges of steps per day for younger and older age groups, and by sex. As age increases, mobility limitations, decreases in aerobic capacity, and biomechanical inefficiencies might restrict the possible number of steps per day older adults can accumulate.35,36 The association between daily steps and all-cause mortality might start at lower step volumes for older adults because of lower absolute step volume for the same relative step intensity and physiological stimulus than for younger adults. Therefore, older adults might require a lower number of steps to gain similar improvements in health benefits.37
+
+We found an association between stepping rate (cadence) and all-cause mortality with some, but not all, rate measures.5,6 Increasing daily peak stepping rate in any (not necessarily consecutive) 30 min or 60 min period, independent of steps per day, was associated with reduced mortality.12 Conversely, adjusting for step volume, time spent walking at 40 steps per min or faster and 100 steps per min or faster were not associated with mortality. Peak stepping rate might better reflect fitness levels than thresholds of time spent walking at 40 or 100 steps per min or faster, and fitness is a strong predictor of mortality,38 which might partially explain why peak stepping rate might be more strongly related to mortality than the 40 and 100 steps per min thresholds. The time threshold measures we used here were developed in laboratory settings12,39 and might not represent real-world patterns of walking. Peak stepping rate variables were more normally distributed than thresholds measures, allowing for easier detection of differences.12 For example, most participants spent little time walking at 100 steps per min or faster (median 5.2 min per day [IQR 1.3–15.2]). Time spent walking at a speed slower than 100 steps per min might be considered for future observational studies of the association between walking with health outcomes. Disentangling the health associations of stepping rates from step volume in daily life is difficult because individuals who walk at a faster pace usually accumulate more steps per day than those who walk at a slower pace. Trials prescribing different stepping rate groups while maintaining the same total step volume might be needed to fully examine the association between stepping rate and intermediate health outcomes (eg, hypertension or diabetes).1 Taken together, our findings were inconclusive when determining if step intensity has additional mortality benefits beyond that associated with total steps.
+
+The implications of our findings extend to health care and public health. Steps per day is a simple and easy to interpret measure that can enhance clinician–patient and public health communication for monitoring and promoting physical activity. Wearable devices that monitor steps, such as smartphones and fitness trackers, have substantially increased in popularity over the past decade and this popularity is expected to continue to increase.3,4 Many consumers rely on the number of steps provided from these devices to monitor their physical activity.
+
+Our study has several limitations. The data are derived from observational studies; therefore, causal inferences cannot be made. We focused on all-cause mortality; however, the associations between steps and other health outcomes are important considerations when developing guidelines or providing clinical advice. Although we attempted to control for sociodemographic, lifestyle, and health status factors in our analyses, residual confounding and reverse causality might still be present. Steps were measured at a single timepoint. 1 week of device-measured steps has relative stability over several years,40 but does not account for changes in steps per day over time. In this meta-analysis we used study-level data, and although we standardised our analyses across studies, heterogeneity in participants between studies (eg, demographics, health status) and design (eg, step-counting device, covariates) might not be fully accounted for compared with in individual-level pooled meta-analyses. We selected prespecified knots in splines, which risks model misspecification. All included studies were in high-income countries and participants were volunteers primarily among White populations, restricting generalisability of the findings. Future research should emphasise monitoring and promoting steps in populations at higher risk of mortality (eg, some race and ethnicity groups, low socioeconomic status, and individuals with or without high risk for chronic diseases). Since the development of this meta-analysis collaboration, to our knowledge, two studies on steps and mortality41,42 have been published. The findings of these two studies, which included primarily older adults, are consistent with our results, with a greater number of daily steps being significantly associated with a decreased risk of all-cause mortality.
+
+Device type, wear location, and walking speed and duration can affect the accuracy of step estimates. Step counts obtained from research and consumer devices are highly correlated but can vary by 20% or more;20 therefore, estimates of steps per day reported here might not precisely match all devices. Stepping rate was measured as the number of steps accumulated per min rather than the number of steps while in motion and, therefore, might not adequately capture short walking periods, which are common in daily life.43 Additionally, some devices might not detect all steps at very slow walking speeds.44 Therefore, devices might underestimate steps particularly among frail older adults. Most of the participating studies used devices worn at the hip, whereas many consumer devices are worn on the wrist and can provide different estimates.20
+
+This meta-analysis has several strengths. The participant population was geographically diverse, and so the associations were generated with greater precision and relevance to a diverse population of individuals worldwide than would be possible in individual, country-level studies. Use of measures recorded by devices such as step counters and accelerometers might more accurately reflect the strength of the association between movement and mortality than self-reported activity.45 Each study used a consistent methodological approach to minimise heterogeneity. Unpublished studies were invited to participate, which would have reduced publication bias. Positive findings tend to be published earlier and more often than negative findings;46 therefore, if we had only relied on published evidence the estimated pooled effect size might have been overestimated. We found associations between daily steps and all-cause mortality in both published and unpublished studies, providing robust evidence for this association.
+
+There are currently no evidence-based public health guidelines recommending the number of steps per day for health benefits. Our findings suggest mortality benefits, particularly for older adults, can be seen at levels less than the popular reference of 10 000 steps per day. Adults taking more steps per day have a progressively lower risk of all-cause mortality, up to a level that varies by age. Our findings can be used to inform step guidelines for clinical and population promotion of physical activity.
+
+## Supplementary Material
+
+MMC1
+
+[NIHMS1787838-supplement-MMC1.pdf](/articles/instance/9289978/bin/NIHMS1787838-supplement-MMC1.pdf) (1.8MB, pdf) 
+
+## Research in context.
+
+### Evidence before this study
+
+No evidence-based public health guidelines exist that recommend a specific number of steps per day for health benefits. We previously published a systematic review of the literature of daily steps and associations with all-cause mortality, cardiovascular disease, and dysglycaemia. Findings from prospective studies show mortality risk plateaus for older women (aged ≥62 years) at 7500 steps per day and among nationally representative samples of US and Norwegian adults at approximately 8000–12 000 steps per day. Observational studies have shown that stepping rate, a marker of intensity, is inversely associated with mortality; however, when adjusted for volume of steps per day, stepping rate is no longer significantly associated with mortality. A meta-analysis that used the effect estimates directly reported by seven publications found a linear association between step volume and mortality, observing large heterogeneity among studies and did not report associations by age, sex, or stepping rate. The Steps for Health Collaborative is an international consortium formed to determine the prospective association between device-measured step volume and rate with health outcomes, including mortality.
+
+### Added value of this study
+
+This meta-analysis of 15 prospective cohort studies from Asia, Australia, Europe, and North America (including 47 471 adults and 3013 deaths) provides evidence-based thresholds for the optimum number of steps per day associated with reduced risk of all-cause mortality. Each cohort study completed a standardised statistical analysis created by The Steps for Health Collaborative and these results were then meta-analysed. Compared with adults in the lowest steps per day quartile, adults in the highest steps per day quartile had a 40% to 53% lower risk of mortality. Taking more steps per day was associated with a progressively lower risk of all-cause mortality, up to a level that was similar by sex but varied by age. There was progressively lower risk of mortality among adults aged 60 years and older until about 6000–8000 steps per day and among adults younger than 60 years until about 8000–10 000 steps per day. We found inconsistent evidence that step intensity was associated with risk of mortality beyond total volume of steps.
+
+### Implications of all the available evidence
+
+Number of daily steps is a simple and feasible measure for monitoring and promoting physical activity globally as fitness trackers and mobile devices increase in popularity. Our findings suggest mortality benefits, particularly for older adults, can occur at levels less than the popular reference value of 10 000 steps per day. The findings from this meta-analysis can be used to inform step guidelines for public health promotion of physical activity.
+
+## Acknowledgments
+
+This project was supported by an Intergovernmental Personnel Act Agreement through the CDC. We thank all research staff for data collection and participants of all studies for their important contributions. We thank the Tasped investigator team; Brady Rippon for analytic support for the Atherosclerosis Risk in Communities Study; and H Miyazaki, from the Niigata Elderly Study. We also thank Eric T Hyde and Katherine Hall for invaluable contributions to the Steps for Health Collaborative. The findings and conclusions in this Article are those of the authors and do not necessarily represent the official position of the CDC or the NIH.
+
+## Footnotes
+
+Data sharing
+
+Relevant meta-level data, protocol, and analytical code on which this analysis is based are available on request to the corresponding author (AEP). All requests will need to provide a methodologically sound justification and will require approval from the Steps for Health Collaborative. Requests can be made immediately after publication of this Article, with no end date. Individual participant level data or study-level data from any specific study included in the meta-analysis are not available through this request.
+
+## Contributor Information
+
+Amanda E Paluch, Department of Kinesiology and Institute for Applied Life Sciences, University of Massachusetts Amherst, Amherst, MA, USA.
+
+Shivangi Bajpai, Department of Kinesiology and Institute for Applied Life Sciences, University of Massachusetts Amherst, Amherst, MA, USA.
+
+Prof David R Bassett, Department Kinesiology, Recreation, and Sport Studies, University of Tennessee, Knoxville, TN, USA.
+
+Prof Mercedes R Carnethon, Department of Preventive Medicine, Northwestern University Feinberg School of Medicine, Chicago, IL, USA.
+
+Prof Ulf Ekelund, Department of Sport Medicine, Norwegian School of Sport Sciences, Norwegian Institute of Public Health, Oslo, Norway; Department of Chronic Diseases and Ageing, Norwegian Institute of Public Health, Oslo, Norway.
+
+Prof Kelly R Evenson, Department of Epidemiology, Gillings School of Global Public Health, University of North Carolina Chapel Hill, Chapel Hill, NC, USA.
+
+Deborah A Galuska, Division of Nutrition, Physical Activity, and Obesity, National Center for Chronic Disease Prevention and Health Promotion, Centers for Disease Control and Prevention, Atlanta, GA, USA.
+
+Barbara J Jefferis, Department of Primary Care and Population Health, UCL Medical School, London, UK.
+
+Prof William E Kraus, Molecular Physiology Institute and Division of Cardiology, Department of Medicine, Duke University, Durham, NC, USA.
+
+Prof I-Min Lee, Brigham and Women’s Hospital, Harvard Medical School, Boston MA, USA; Department of Epidemiology, Harvard T H Chan School of Public Health, Boston, MA.
+
+Charles E Matthews, Division of Cancer Epidemiology and Genetics, National Cancer Institute, Rockville, MD, USA.
+
+John D Omura, Division of Nutrition, Physical Activity, and Obesity, National Center for Chronic Disease Prevention and Health Promotion, Centers for Disease Control and Prevention, Atlanta, GA, USA.
+
+Alpa V Patel, Department of Population Science, American Cancer Society, Atlanta, GA, USA.
+
+Carl F Pieper, Department of Biostatistics and Bioinformatics, Duke University Medical Center, Durham, NC.
+
+Erika Rees-Punia, Department of Population Science, American Cancer Society, Atlanta, GA, USA.
+
+Dhayana Dallmeier, Agaplesion Bethesda Clinic, Research Unit on Ageing, Ulm, Germany; Department of Epidemiology, Boston University School of Public Health, Boston, MA, USA.
+
+Prof Jochen Klenk, Institute of Epidemiology and Medical Biometry, Ulm University, Ulm, Germany; Department of Clinical Gerontology, Robert Bosch Hospital, Stuttgart, Germany; IB University of Applied Health and Social Sciences, Stuttgart, Germany.
+
+Prof Peter H Whincup, Population Health Research Institute, St George’s, University of London, London, UK.
+
+Erin E Dooley, Department of Epidemiology, University of Alabama at Birmingham, Birmingham, AL, USA.
+
+Prof Kelley Pettee Gabriel, Department of Epidemiology, University of Alabama at Birmingham, Birmingham, AL, USA.
+
+Priya Palta, Departments of Medicine and Epidemiology, Columbia University Irving Medical Center, New York, NY, USA.
+
+Prof Lisa A Pompeii, Department of Pediatrics, Center for Epidemiology and Population Health, Baylor College of Medicine, Houston, TX, USA.
+
+Ariel Chernofsky, Department of Biostatistics, Boston University School of Public Health, Boston, MA, USA.
+
+Martin G Larson, Department of Biostatistics, Boston University School of Public Health, Boston, MA, USA.
+
+Prof Ramachandran S Vasan, Department of Epidemiology, Boston University School of Public Health, Boston, MA, USA; Department of Medicine, Boston University School of Medicine, Boston, MA, USA.
+
+Nicole Spartano, Department of Endocrinology, Diabetes, Nutrition and Weight Management, Boston University School of Medicine, Boston, MA, USA.
+
+Marcel Ballin, Department of Community Medicine and Rehabilitation, Unit of Geriatric Medicine, Umeå University, Umeå, Sweden; Department of Public Health and Clinical Medicine, Section of Sustainable Health, Umeå University, Umeå, Sweden.
+
+Prof Peter Nordström, Department of Community Medicine and Rehabilitation, Unit of Geriatric Medicine, Umeå University, Umeå, Sweden.
+
+Anna Nordström, Department of Public Health and Clinical Medicine, Section of Sustainable Health, Umeå University, Umeå, Sweden; School of Sport Sciences, UiT The Arctic University of Norway, Tromsø, Norway.
+
+Prof Sigmund A Anderssen, Department of Sport Medicine, Norwegian School of Sport Sciences, Norwegian Institute of Public Health, Oslo, Norway.
+
+Prof Bjørge H Hansen, Department of Sport Medicine, Norwegian School of Sport Sciences, Norwegian Institute of Public Health, Oslo, Norway; Department of Sport Science and Physical Education, University of Agder, Norway.
+
+Jennifer A Cochrane, Menzies Institute for Medical Research, University of Tasmania, Hobart, TAS, Australia.
+
+Prof Terence Dwyer, Menzies Institute for Medical Research, University of Tasmania, Hobart, TAS, Australia; Nuffield Department of Women’s and Reproductive Health, University of Oxford, Oxford, UK; Murdoch Children’s Research Institute, Melbourne, VIC, Australia.
+
+Jing Wang, Murdoch Children’s Research Institute, Melbourne, VIC, Australia.
+
+Luigi Ferrucci, Intramural Research Program, National Institute on Aging, Baltimore, MD, USA.
+
+Fangyu Liu, Department of Epidemiology, Johns Hopkins School of Medicine, Baltimore, MD, USA.
+
+Jennifer Schrack, Department of Epidemiology, Johns Hopkins School of Medicine, Baltimore, MD, USA; Center on Aging and Health, Johns Hopkins School of Medicine, Baltimore, MD, USA.
+
+Jacek Urbanek, Center on Aging and Health, Johns Hopkins School of Medicine, Baltimore, MD, USA; Division of Geriatric Medicine and Gerontology, Department of Medicine, Johns Hopkins School of Medicine, Baltimore, MD, USA.
+
+Pedro F Saint-Maurice, Division of Cancer Epidemiology and Genetics, National Cancer Institute, Rockville, MD, USA.
+
+Naofumi Yamamoto, Faculty of Collaborative Regional Innovation, Ehime University, Matsuyama, Ehime, Japan.
+
+Yutaka Yoshitake, Institute for Pacific Rim Studies, Meio University, Nago, Okinawa, Japan.
+
+Robert L Newton, Jr, Pennington Biomedical Research Center, Baton Rouge, LA, USA.
+
+Shengping Yang, Pennington Biomedical Research Center, Baton Rouge, LA, USA.
+
+Eric J Shiroma, Laboratory of Epidemiology and Population Sciences, National Institute on Aging, Baltimore, MD, USA.
+
+Janet E Fulton, Division of Nutrition, Physical Activity, and Obesity, National Center for Chronic Disease Prevention and Health Promotion, Centers for Disease Control and Prevention, Atlanta, GA, USA.
+
+## Funding
+
+US Centers for Disease Control and Prevention.
+
+## Declaration of interests
+
+AEP and CFP received funding for this project from US Centers for Disease Control and Prevention (CDC) Intergovernmental Personnel Act Agreement. BJJ receives grant funding through the British Heart Foundation. MRC and RSV have received grant funding through National Heart Lung and Blood Institute, National Institutes of Health (NIH). I-ML, KPG, and PP receive grant funding through NIH. KRE receives grant funding through NIH, Robert Wood Johnson Foundation, US Department of Transportation, and North Carolina Department of Transportation; receives consulting fees from NIH; and is on the Board of Trustees with the American College of Sports Medicine. DD has received grant funding through German Research Foundation, travel expenses for 10th International Meeting on Ageing, honoraria for being an instructor at Boston University School of Public Health, been an unpaid speaker for German Society of Epidemiology, and been an unpaid member of the Alumni Leadership Council of Boston University School of Public Health. JS receives grant funding through National Institutes on Aging, NIH. All other authors declare no competing interests.
+
+## References
+
+  * 1.2018 Physical Activity Guidelines Advisory Committee. 2018. Physical Activity Guidelines Advisory Committee Scientific Report. Washington, DC: US Department of Health and Human Services, 2018. [[Google Scholar](https://scholar.google.com/scholar_lookup?title=Physical%20Activity%20Guidelines%20Advisory%20Committee%20Scientific%20Report&publication_year=2018&)]
+  * 2.Bull FC, Al-Ansari SS, Biddle S, et al. World Health Organization 2020\. guidelines on physical activity and sedentary behaviour. Br J Sports Med 2020; 54: 1451–62. [[DOI](https://doi.org/10.1136/bjsports-2020-102955)] [[PMC free article](/articles/PMC7719906/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/33239350/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Br%20J%20Sports%20Med%202020&title=guidelines%20on%20physical%20activity%20and%20sedentary%20behaviour&author=FC%20Bull&author=SS%20Al-Ansari&author=S%20Biddle&volume=54&publication_year=2020&pages=1451-62&pmid=33239350&doi=10.1136/bjsports-2020-102955&)]
+  * 3.Fortune Business Insights. The global fitness tracker market is projected to grow from $36.34 billion in 2020 to $114.36 billion in 2028 at a CAGR of 15.4% in forecast period 2021–2028. May, 2021. <https://www.fortunebusinessinsights.com/fitness-tracker-market-103358> (accessed July 8, 2021).
+  * 4.Pew Research Center Mobile fact sheet. April 7, 2021. <https://www.pewresearch.org/internet/fact-sheet/mobile/>(accessed July 8, 2021).
+  * 5.Lee IM, Shiroma EJ, Kamada M, Bassett DR, Matthews CE, Buring JE. Association of step volume and intensity with all-cause mortality in older women. JAMA Intern Med 2019; 179: 1105–12. [[DOI](https://doi.org/10.1001/jamainternmed.2019.0899)] [[PMC free article](/articles/PMC6547157/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/31141585/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=JAMA%20Intern%20Med&title=Association%20of%20step%20volume%20and%20intensity%20with%20all-cause%20mortality%20in%20older%20women&author=IM%20Lee&author=EJ%20Shiroma&author=M%20Kamada&author=DR%20Bassett&author=CE%20Matthews&volume=179&publication_year=2019&pages=1105-12&pmid=31141585&doi=10.1001/jamainternmed.2019.0899&)]
+  * 6.Saint-Maurice PF, Troiano RP, Bassett DR Jr, et al. Association of daily step count and step intensity with mortality among US adults. JAMA 2020; 323: 1151–60. [[DOI](https://doi.org/10.1001/jama.2020.1382)] [[PMC free article](/articles/PMC7093766/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/32207799/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=JAMA&title=Association%20of%20daily%20step%20count%20and%20step%20intensity%20with%20mortality%20among%20US%20adults&author=PF%20Saint-Maurice&author=RP%20Troiano&author=DR%20Bassett&volume=323&publication_year=2020&pages=1151-60&pmid=32207799&doi=10.1001/jama.2020.1382&)]
+  * 7.Sisson SB, Camhi SM, Tudor-Locke C, Johnson WD, Katzmarzyk PT. Characteristics of step-defined physical activity categories in U.S. adults. Am J Health Promot 2012; 26: 152–59. [[DOI](https://doi.org/10.4278/ajhp.100326-QUAN-95)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/22208412/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Am%20J%20Health%20Promot&title=Characteristics%20of%20step-defined%20physical%20activity%20categories%20in%20U.S.%20adults&author=SB%20Sisson&author=SM%20Camhi&author=C%20Tudor-Locke&author=WD%20Johnson&author=PT%20Katzmarzyk&volume=26&publication_year=2012&pages=152-59&pmid=22208412&doi=10.4278/ajhp.100326-QUAN-95&)]
+  * 8.Paluch AE, Gabriel KP, Fulton JE, et al. Steps per day and all-cause mortality in middle-aged adults in the Coronary Artery Risk Development in Young Adults study. JAMA Network Open 2021; 4: e2124516. [[DOI](https://doi.org/10.1001/jamanetworkopen.2021.24516)] [[PMC free article](/articles/PMC8417757/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/34477847/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=JAMA%20Network%20Open&title=Steps%20per%20day%20and%20all-cause%20mortality%20in%20middle-aged%20adults%20in%20the%20Coronary%20Artery%20Risk%20Development%20in%20Young%20Adults%20study&author=AE%20Paluch&author=KP%20Gabriel&author=JE%20Fulton&volume=4&publication_year=2021&pmid=34477847&doi=10.1001/jamanetworkopen.2021.24516&)]
+  * 9.Jayedi A, Gohari A, Shab-Bidar S. Daily step count and all-cause mortality: a dose-response meta-analysis of prospective cohort studies. Sports Med 2021; published online Aug 21. 10.1007/s40279-021-01536-4. [[DOI](https://doi.org/10.1007/s40279-021-01536-4)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/34417979/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Sports%20Med&title=Daily%20step%20count%20and%20all-cause%20mortality:%20a%20dose-response%20meta-analysis%20of%20prospective%20cohort%20studies&author=A%20Jayedi&author=A%20Gohari&author=S%20Shab-Bidar&publication_year=2021&pmid=34417979&doi=10.1007/s40279-021-01536-4&)]
+  * 10.Hall KS, Hyde ET, Bassett DR, et al. Systematic review of the prospective association of daily step counts with risk of mortality, cardiovascular disease, and dysglycemia. Int J Behav Nutr Phys Act 2020; 17: 78. [[DOI](https://doi.org/10.1186/s12966-020-00978-9)] [[PMC free article](/articles/PMC7305604/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/32563261/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Int%20J%20Behav%20Nutr%20Phys%20Act&title=Systematic%20review%20of%20the%20prospective%20association%20of%20daily%20step%20counts%20with%20risk%20of%20mortality,%20cardiovascular%20disease,%20and%20dysglycemia&author=KS%20Hall&author=ET%20Hyde&author=DR%20Bassett&volume=17&publication_year=2020&pages=78&pmid=32563261&doi=10.1186/s12966-020-00978-9&)]
+  * 11.Wells GA, Shea B, O’Connell D, et al. The Newcastle-Ottawa Scale (NOS) for assessing the quality if nonrandomised studies in meta-analyses. 2012. <http://www.ohri.ca/programs/clinical_epidemiology/oxford.asp> (accessed June 11, 2021). [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=The%20Newcastle-Ottawa%20Scale%20\(NOS\)%20for%20assessing%20the%20quality%20if%20nonrandomised%20studies%20in%20meta-analyses&author=GA%20Wells&author=B%20Shea&author=D%20O%E2%80%99Connell&publication_year=2012&)]
+  * 12.Tudor-Locke C, Han H, Aguiar EJ, et al. How fast is fast enough? Walking cadence (steps/min) as a practical estimate of intensity in adults: a narrative review. Br J Sports Med 2018; 52: 776–88. [[DOI](https://doi.org/10.1136/bjsports-2017-097628)] [[PMC free article](/articles/PMC6029645/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/29858465/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Br%20J%20Sports%20Med&title=How%20fast%20is%20fast%20enough?%20Walking%20cadence%20\(steps/min\)%20as%20a%20practical%20estimate%20of%20intensity%20in%20adults:%20a%20narrative%20review&author=C%20Tudor-Locke&author=H%20Han&author=EJ%20Aguiar&volume=52&publication_year=2018&pages=776-88&pmid=29858465&doi=10.1136/bjsports-2017-097628&)]
+  * 13.Michel J-P, Leonardi M, Martin M, Prina M. WHO’s report for the decade of healthy ageing 2021–30 sets the stage for globally comparable data on healthy ageing. Lancet Healthy Longev 2021; 2: e121–22. [[DOI](https://doi.org/10.1016/S2666-7568\(21\)00002-7)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/36098109/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Lancet%20Healthy%20Longev&title=WHO%E2%80%99s%20report%20for%20the%20decade%20of%20healthy%20ageing%202021%E2%80%9330%20sets%20the%20stage%20for%20globally%20comparable%20data%20on%20healthy%20ageing&author=J-P%20Michel&author=M%20Leonardi&author=M%20Martin&author=M%20Prina&volume=2&publication_year=2021&pages=e121-22&pmid=36098109&doi=10.1016/S2666-7568\(21\)00002-7&)]
+  * 14.Willett WC, Howe GR, Kushi LH. Adjustment for total energy intake in epidemiologic studies. Am J Clin Nutr 1997; 65 (suppl): 1220S–28S. [[DOI](https://doi.org/10.1093/ajcn/65.4.1220S)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/9094926/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Am%20J%20Clin%20Nutr&title=Adjustment%20for%20total%20energy%20intake%20in%20epidemiologic%20studies&author=WC%20Willett&author=GR%20Howe&author=LH%20Kushi&volume=65&issue=suppl&publication_year=1997&pages=1220S-28S&pmid=9094926&doi=10.1093/ajcn/65.4.1220S&)]
+  * 15.Higgins JP, Thompson SG, Deeks JJ, Altman DG. Measuring inconsistency in meta-analyses. BMJ 2003; 327: 557–60. [[DOI](https://doi.org/10.1136/bmj.327.7414.557)] [[PMC free article](/articles/PMC192859/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/12958120/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=BMJ&title=Measuring%20inconsistency%20in%20meta-analyses&author=JP%20Higgins&author=SG%20Thompson&author=JJ%20Deeks&author=DG%20Altman&volume=327&publication_year=2003&pages=557-60&pmid=12958120&doi=10.1136/bmj.327.7414.557&)]
+  * 16.Egger M, Davey Smith G, Schneider M, Minder C. Bias in meta-analysis detected by a simple, graphical test. BMJ 1997; 315: 629–34. [[DOI](https://doi.org/10.1136/bmj.315.7109.629)] [[PMC free article](/articles/PMC2127453/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/9310563/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=BMJ&title=Bias%20in%20meta-analysis%20detected%20by%20a%20simple,%20graphical%20test&author=M%20Egger&author=G%20Davey%20Smith&author=M%20Schneider&author=C%20Minder&volume=315&publication_year=1997&pages=629-34&pmid=9310563&doi=10.1136/bmj.315.7109.629&)]
+  * 17.Ekelund U, Tarp J, Steene-Johannessen J, et al. Dose-response associations between accelerometry measured physical activity and sedentary time and all cause mortality: systematic review and harmonised meta-analysis. BMJ 2019; 366: l4570. [[DOI](https://doi.org/10.1136/bmj.l4570)] [[PMC free article](/articles/PMC6699591/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/31434697/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=BMJ&title=Dose-response%20associations%20between%20accelerometry%20measured%20physical%20activity%20and%20sedentary%20time%20and%20all%20cause%20mortality:%20systematic%20review%20and%20harmonised%20meta-analysis&author=U%20Ekelund&author=J%20Tarp&author=J%20Steene-Johannessen&volume=366&publication_year=2019&pmid=31434697&doi=10.1136/bmj.l4570&)]
+  * 18.Crippa A, Discacciati A, Bottai M, Spiegelman D, Orsini N. One-stage dose-response meta-analysis for aggregated data. Stat Methods Med Res 2019; 28: 1579–96. [[DOI](https://doi.org/10.1177/0962280218773122)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/29742975/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Stat%20Methods%20Med%20Res&title=One-stage%20dose-response%20meta-analysis%20for%20aggregated%20data&author=A%20Crippa&author=A%20Discacciati&author=M%20Bottai&author=D%20Spiegelman&author=N%20Orsini&volume=28&publication_year=2019&pages=1579-96&pmid=29742975&doi=10.1177/0962280218773122&)]
+  * 19.Kuo PL, Schrack JA, Shardell MD, et al. A roadmap to build a phenotypic metric of ageing: insights from the Baltimore Longitudinal Study of Aging. J Intern Med 2020; 287: 373–94. [[DOI](https://doi.org/10.1111/joim.13024)] [[PMC free article](/articles/PMC7670826/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/32107805/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=J%20Intern%20Med&title=A%20roadmap%20to%20build%20a%20phenotypic%20metric%20of%20ageing:%20insights%20from%20the%20Baltimore%20Longitudinal%20Study%20of%20Aging&author=PL%20Kuo&author=JA%20Schrack&author=MD%20Shardell&volume=287&publication_year=2020&pages=373-94&pmid=32107805&doi=10.1111/joim.13024&)]
+  * 20.Toth LP, Park S, Springer CM, Feyerabend MD, Steeves JA, Bassett DR. Video-recorded validation of wearable step counters under free-living conditions. Med Sci Sports Exerc 2018; 50: 1315–22. [[DOI](https://doi.org/10.1249/MSS.0000000000001569)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/29381649/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Med%20Sci%20Sports%20Exerc&title=Video-recorded%20validation%20of%20wearable%20step%20counters%20under%20free-living%20conditions&author=LP%20Toth&author=S%20Park&author=CM%20Springer&author=MD%20Feyerabend&author=JA%20Steeves&volume=50&publication_year=2018&pages=1315-22&pmid=29381649&doi=10.1249/MSS.0000000000001569&)]
+  * 21.Tarp J, Hansen BH, Fagerland MW, Steene-Johannessen J, Anderssen SA, Ekelund U. Accelerometer-measured physical activity and sedentary time in a cohort of US adults followed for up to 13 years: the influence of removing early follow-up on associations with mortality. Int J Behav Nutr Phys Act 2020; 17: 39. [[DOI](https://doi.org/10.1186/s12966-020-00945-4)] [[PMC free article](/articles/PMC7071621/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/32169059/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Int%20J%20Behav%20Nutr%20Phys%20Act&title=Accelerometer-measured%20physical%20activity%20and%20sedentary%20time%20in%20a%20cohort%20of%20US%20adults%20followed%20for%20up%20to%2013%20years:%20the%20influence%20of%20removing%20early%20follow-up%20on%20associations%20with%20mortality&author=J%20Tarp&author=BH%20Hansen&author=MW%20Fagerland&author=J%20Steene-Johannessen&author=SA%20Anderssen&volume=17&publication_year=2020&pages=39&pmid=32169059&doi=10.1186/s12966-020-00945-4&)]
+  * 22.Fox KR, Ku PW, Hillsdon M, et al. Objectively assessed physical activity and lower limb function and prospective associations with mortality and newly diagnosed disease in UK older adults: an OPAL four-year follow-up study. Age Ageing 2015; 44: 261–68. [[DOI](https://doi.org/10.1093/ageing/afu168)] [[PMC free article](/articles/PMC4339727/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/25377744/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Age%20Ageing&title=Objectively%20assessed%20physical%20activity%20and%20lower%20limb%20function%20and%20prospective%20associations%20with%20mortality%20and%20newly%20diagnosed%20disease%20in%20UK%20older%20adults:%20an%20OPAL%20four-year%20follow-up%20study&author=KR%20Fox&author=PW%20Ku&author=M%20Hillsdon&volume=44&publication_year=2015&pages=261-68&pmid=25377744&doi=10.1093/ageing/afu168&)]
+  * 23.Jefferis BJ, Parsons TJ, Sartini C, et al. Objectively measured physical activity, sedentary behaviour and all-cause mortality in older men: does volume of activity matter more than pattern of accumulation? Br J Sports Med 2019; 53: 1013–20. [[DOI](https://doi.org/10.1136/bjsports-2017-098733)] [[PMC free article](/articles/PMC6691867/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/29440040/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Br%20J%20Sports%20Med&title=Objectively%20measured%20physical%20activity,%20sedentary%20behaviour%20and%20all-cause%20mortality%20in%20older%20men:%20does%20volume%20of%20activity%20matter%20more%20than%20pattern%20of%20accumulation?&author=BJ%20Jefferis&author=TJ%20Parsons&author=C%20Sartini&volume=53&publication_year=2019&pages=1013-20&pmid=29440040&doi=10.1136/bjsports-2017-098733&)]
+  * 24.Yamamoto N, Miyazaki H, Shimada M, et al. Daily step count and all-cause mortality in a sample of Japanese elderly people: a cohort study. BMC Public Health 2018; 18: 540. [[DOI](https://doi.org/10.1186/s12889-018-5434-5)] [[PMC free article](/articles/PMC5913891/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/29685125/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=BMC%20Public%20Health&title=Daily%20step%20count%20and%20all-cause%20mortality%20in%20a%20sample%20of%20Japanese%20elderly%20people:%20a%20cohort%20study&author=N%20Yamamoto&author=H%20Miyazaki&author=M%20Shimada&volume=18&publication_year=2018&pages=540&pmid=29685125&doi=10.1186/s12889-018-5434-5&)]
+  * 25.Hansen BH, Dalene KE, Ekelund U, et al. Step by step: association of device-measured daily steps with all-cause mortality-a prospective cohort study. Scand J Med Sci Sports 2020; 30: 1705–11. [[DOI](https://doi.org/10.1111/sms.13726)] [[PMC free article](/articles/PMC7496562/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/32427398/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Scand%20J%20Med%20Sci%20Sports&title=Step%20by%20step:%20association%20of%20device-measured%20daily%20steps%20with%20all-cause%20mortality-a%20prospective%20cohort%20study&author=BH%20Hansen&author=KE%20Dalene&author=U%20Ekelund&volume=30&publication_year=2020&pages=1705-11&pmid=32427398&doi=10.1111/sms.13726&)]
+  * 26.Dwyer T, Pezic A, Sun C, et al. Objectively measured daily steps and subsequent long term all-cause mortality: the Tasped prospective cohort study. PLoS One 2015; 10: e0141274. [[DOI](https://doi.org/10.1371/journal.pone.0141274)] [[PMC free article](/articles/PMC4633039/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/26536618/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=PLoS%20One&title=Objectively%20measured%20daily%20steps%20and%20subsequent%20long%20term%20all-cause%20mortality:%20the%20Tasped%20prospective%20cohort%20study&author=T%20Dwyer&author=A%20Pezic&author=C%20Sun&volume=10&publication_year=2015&pmid=26536618&doi=10.1371/journal.pone.0141274&)]
+  * 27.Pettee Gabriel K, Griswold ME, Wang W, et al. Physical activity trajectories and subsequent fall risk: ARIC Study. Prev Med 2019; 121: 40–46. [[DOI](https://doi.org/10.1016/j.ypmed.2019.02.007)] [[PMC free article](/articles/PMC6448408/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/30742870/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Prev%20Med&title=Physical%20activity%20trajectories%20and%20subsequent%20fall%20risk:%20ARIC%20Study&author=K%20Pettee%20Gabriel&author=ME%20Griswold&author=W%20Wang&volume=121&publication_year=2019&pages=40-46&pmid=30742870&doi=10.1016/j.ypmed.2019.02.007&)]
+  * 28.Ballin M, Nordström P, Niklasson J, et al. Daily step count and incident diabetes in community-dwelling 70-year-olds: a prospective cohort study. BMC Public Health 2020; 20: 1830. [[DOI](https://doi.org/10.1186/s12889-020-09929-2)] [[PMC free article](/articles/PMC7706282/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/33256704/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=BMC%20Public%20Health&title=Daily%20step%20count%20and%20incident%20diabetes%20in%20community-dwelling%2070-year-olds:%20a%20prospective%20cohort%20study&author=M%20Ballin&author=P%20Nordstr%C3%B6m&author=J%20Niklasson&volume=20&publication_year=2020&pages=1830&pmid=33256704&doi=10.1186/s12889-020-09929-2&)]
+  * 29.Kraus WE, Yates T, Tuomilehto J, et al. Relationship between baseline physical activity assessed by pedometer count and new-onset diabetes in the NAVIGATOR trial. BMJ Open Diabetes Res Care 2018; 6: e000523. [[DOI](https://doi.org/10.1136/bmjdrc-2018-000523)] [[PMC free article](/articles/PMC6067333/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/30073088/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=BMJ%20Open%20Diabetes%20Res%20Care&title=Relationship%20between%20baseline%20physical%20activity%20assessed%20by%20pedometer%20count%20and%20new-onset%20diabetes%20in%20the%20NAVIGATOR%20trial&author=WE%20Kraus&author=T%20Yates&author=J%20Tuomilehto&volume=6&publication_year=2018&pmid=30073088&doi=10.1136/bmjdrc-2018-000523&)]
+  * 30.Newton RL Jr, Han H, Johnson WD, et al. Steps/day and metabolic syndrome in African American adults: the Jackson Heart Study. Prev Med 2013; 57: 855–59. [[DOI](https://doi.org/10.1016/j.ypmed.2013.09.018)] [[PMC free article](/articles/PMC4001862/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/24096141/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Prev%20Med&title=Steps/day%20and%20metabolic%20syndrome%20in%20African%20American%20adults:%20the%20Jackson%20Heart%20Study&author=RL%20Newton&author=H%20Han&author=WD%20Johnson&volume=57&publication_year=2013&pages=855-59&pmid=24096141&doi=10.1016/j.ypmed.2013.09.018&)]
+  * 31.Spartano NL, Davis-Plourde KL, Himali JJ, et al. Association of accelerometer-measured light-intensity physical activity with brain volume: the Framingham Heart Study. JAMA Netw Open 2019; 2: e192745. [[DOI](https://doi.org/10.1001/jamanetworkopen.2019.2745)] [[PMC free article](/articles/PMC6481600/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/31002329/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=JAMA%20Netw%20Open&title=Association%20of%20accelerometer-measured%20light-intensity%20physical%20activity%20with%20brain%20volume:%20the%20Framingham%20Heart%20Study&author=NL%20Spartano&author=KL%20Davis-Plourde&author=JJ%20Himali&volume=2&publication_year=2019&pmid=31002329&doi=10.1001/jamanetworkopen.2019.2745&)]
+  * 32.Klenk J, Dallmeier D, Denkinger MD, Rapp K, Koenig W, Rothenbacher D. Objectively measured walking duration and sedentary behaviour and four-year mortality in older people. PLoS One 2016; 11: e0153779. [[DOI](https://doi.org/10.1371/journal.pone.0153779)] [[PMC free article](/articles/PMC4833405/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/27082963/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=PLoS%20One&title=Objectively%20measured%20walking%20duration%20and%20sedentary%20behaviour%20and%20four-year%20mortality%20in%20older%20people&author=J%20Klenk&author=D%20Dallmeier&author=MD%20Denkinger&author=K%20Rapp&author=W%20Koenig&volume=11&publication_year=2016&pmid=27082963&doi=10.1371/journal.pone.0153779&)]
+  * 33.Patel AV, Jacobs EJ, Dudas DM, et al. The American Cancer Society’s Cancer Prevention Study 3 (CPS-3): recruitment, study design, and baseline characteristics. Cancer 2017; 123: 2014–24. [[DOI](https://doi.org/10.1002/cncr.30561)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/28171707/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Cancer&title=The%20American%20Cancer%20Society%E2%80%99s%20Cancer%20Prevention%20Study%203%20\(CPS-3\):%20recruitment,%20study%20design,%20and%20baseline%20characteristics&author=AV%20Patel&author=EJ%20Jacobs&author=DM%20Dudas&volume=123&publication_year=2017&pages=2014-24&pmid=28171707&doi=10.1002/cncr.30561&)]
+  * 34.DeFina LF, Radford NB, Barlow CE, et al. Association of all-cause and cardiovascular mortality with high levels of physical activity and concurrent coronary artery calcification. JAMA Cardiol 2019; 4: 174–81. [[DOI](https://doi.org/10.1001/jamacardio.2018.4628)] [[PMC free article](/articles/PMC6439619/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/30698608/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=JAMA%20Cardiol&title=Association%20of%20all-cause%20and%20cardiovascular%20mortality%20with%20high%20levels%20of%20physical%20activity%20and%20concurrent%20coronary%20artery%20calcification&author=LF%20DeFina&author=NB%20Radford&author=CE%20Barlow&volume=4&publication_year=2019&pages=174-81&pmid=30698608&doi=10.1001/jamacardio.2018.4628&)]
+  * 35.Buddhadev HH, Smiley AL, Martin PE. Effects of age, speed, and step length on lower extremity net joint moments and powers during walking. Hum Mov Sci 2020; 71: 102611. [[DOI](https://doi.org/10.1016/j.humov.2020.102611)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/32452428/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Hum%20Mov%20Sci&title=Effects%20of%20age,%20speed,%20and%20step%20length%20on%20lower%20extremity%20net%20joint%20moments%20and%20powers%20during%20walking&author=HH%20Buddhadev&author=AL%20Smiley&author=PE%20Martin&volume=71&publication_year=2020&pmid=32452428&doi=10.1016/j.humov.2020.102611&)]
+  * 36.van der Vorst A, Zijlstra GA, Witte N, et al. Limitations in activities of daily living in community-dwelling people aged 75 and over: a systematic literature review of risk and protective factors. PLoS One 2016; 11: e0165127. [[DOI](https://doi.org/10.1371/journal.pone.0165127)] [[PMC free article](/articles/PMC5070862/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/27760234/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=PLoS%20One&title=Limitations%20in%20activities%20of%20daily%20living%20in%20community-dwelling%20people%20aged%2075%20and%20over:%20a%20systematic%20literature%20review%20of%20risk%20and%20protective%20factors&author=A%20van%20der%20Vorst&author=GA%20Zijlstra&author=N%20Witte&volume=11&publication_year=2016&pmid=27760234&doi=10.1371/journal.pone.0165127&)]
+  * 37.Chodzko-Zajko WJ, Proctor DN, Fiatarone Singh MA, et al. American College of Sports Medicine position stand. Exercise and physical activity for older adults. Med Sci Sports Exerc 2009; 41: 1510–30. [[DOI](https://doi.org/10.1249/MSS.0b013e3181a0c95c)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/19516148/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Med%20Sci%20Sports%20Exerc&title=American%20College%20of%20Sports%20Medicine%20position%20stand.%20Exercise%20and%20physical%20activity%20for%20older%20adults&author=WJ%20Chodzko-Zajko&author=DN%20Proctor&author=Singh%20MA%20Fiatarone&volume=41&publication_year=2009&pages=1510-30&pmid=19516148&doi=10.1249/MSS.0b013e3181a0c95c&)]
+  * 38.Blair SN, Kohl HW 3rd, Paffenbarger RS Jr, Clark DG, Cooper KH, Gibbons LW. Physical fitness and all-cause mortality. A prospective study of healthy men and women. JAMA 1989; 262: 2395–401. [[DOI](https://doi.org/10.1001/jama.262.17.2395)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/2795824/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=JAMA&title=Physical%20fitness%20and%20all-cause%20mortality.%20A%20prospective%20study%20of%20healthy%20men%20and%20women&author=SN%20Blair&author=HW%20Kohl&author=RS%20Paffenbarger&author=DG%20Clark&author=KH%20Cooper&volume=262&publication_year=1989&pages=2395-401&pmid=2795824&doi=10.1001/jama.262.17.2395&)]
+  * 39.Tudor-Locke C, Ducharme SW, Aguiar EJ, et al. Walking cadence (steps/min) and intensity in 41 to 60-year-old adults: the CADENCE-adults study. Int J Behav Nutr Phys Act 2020; 17: 137. [[DOI](https://doi.org/10.1186/s12966-020-01045-z)] [[PMC free article](/articles/PMC7654058/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/33168018/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Int%20J%20Behav%20Nutr%20Phys%20Act&title=Walking%20cadence%20\(steps/min\)%20and%20intensity%20in%2041%20to%2060-year-old%20adults:%20the%20CADENCE-adults%20study&author=C%20Tudor-Locke&author=SW%20Ducharme&author=EJ%20Aguiar&volume=17&publication_year=2020&pages=137&pmid=33168018&doi=10.1186/s12966-020-01045-z&)]
+  * 40.Keadle SK, Shiroma EJ, Kamada M, Matthews CE, Harris TB, Lee IM. Reproducibility of accelerometer-assessed physical activity and sedentary time. Am J Prev Med 2017; 52: 541–48. [[DOI](https://doi.org/10.1016/j.amepre.2016.11.010)] [[PMC free article](/articles/PMC5362292/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/28062274/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Am%20J%20Prev%20Med&title=Reproducibility%20of%20accelerometer-assessed%20physical%20activity%20and%20sedentary%20time&author=SK%20Keadle&author=EJ%20Shiroma&author=M%20Kamada&author=CE%20Matthews&author=TB%20Harris&volume=52&publication_year=2017&pages=541-48&pmid=28062274&doi=10.1016/j.amepre.2016.11.010&)]
+  * 41.Mañas A, Del Pozo Cruz B, Ekelund U, et al. Association of accelerometer-derived step volume and intensity with hospitalizations and mortality in older adults: a prospective cohort study. J Sport Health Sci 2021; published online May 23. 10.1016/j.jshs.2021.05.004. [[DOI](https://doi.org/10.1016/j.jshs.2021.05.004)] [[PMC free article](/articles/PMC9532608/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/34029758/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=J%20Sport%20Health%20Sci&title=Association%20of%20accelerometer-derived%20step%20volume%20and%20intensity%20with%20hospitalizations%20and%20mortality%20in%20older%20adults:%20a%20prospective%20cohort%20study&author=A%20Ma%C3%B1as&author=B%20Del%20Pozo%20Cruz&author=U%20Ekelund&publication_year=2021&pmid=34029758&doi=10.1016/j.jshs.2021.05.004&)]
+  * 42.Oftedal S, Holliday EG, Attia J, et al. Daily steps and diet, but not sleep, are related to mortality in older Australians. J Sci Med Sport 2020; 23: 276–82. [[DOI](https://doi.org/10.1016/j.jsams.2019.09.018)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/31615727/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=J%20Sci%20Med%20Sport&title=Daily%20steps%20and%20diet,%20but%20not%20sleep,%20are%20related%20to%20mortality%20in%20older%20Australians&author=S%20Oftedal&author=EG%20Holliday&author=J%20Attia&volume=23&publication_year=2020&pages=276-82&pmid=31615727&doi=10.1016/j.jsams.2019.09.018&)]
+  * 43.Dall PM, McCrorie PR, Granat MH, Stansfield BW. Step accumulation per minute epoch is not the same as cadence for free-living adults. Med Sci Sports Exerc 2013; 45: 1995–2001. [[DOI](https://doi.org/10.1249/MSS.0b013e3182955780)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/23568091/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Med%20Sci%20Sports%20Exerc&title=Step%20accumulation%20per%20minute%20epoch%20is%20not%20the%20same%20as%20cadence%20for%20free-living%20adults&author=PM%20Dall&author=PR%20McCrorie&author=MH%20Granat&author=BW%20Stansfield&volume=45&publication_year=2013&pages=1995-2001&pmid=23568091&doi=10.1249/MSS.0b013e3182955780&)]
+  * 44.Martin JB, Krč KM, Mitchell EA, Eng JJ, Noble JW. Pedometer accuracy in slow walking older adults. Int J Ther Rehabil 2012; 19: 387–93. [[DOI](https://doi.org/10.12968/ijtr.2012.19.7.387)] [[PMC free article](/articles/PMC4008448/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/24795762/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Int%20J%20Ther%20Rehabil&title=Pedometer%20accuracy%20in%20slow%20walking%20older%20adults&author=JB%20Martin&author=KM%20Kr%C4%8D&author=EA%20Mitchell&author=JJ%20Eng&author=JW%20Noble&volume=19&publication_year=2012&pages=387-93&pmid=24795762&doi=10.12968/ijtr.2012.19.7.387&)]
+  * 45.Prince SA, Adamo KB, Hamel ME, Hardt J, Connor Gorber S, Tremblay M. A comparison of direct versus self-report measures for assessing physical activity in adults: a systematic review. Int J Behav Nutr Phys Act 2008; 5: 56. [[DOI](https://doi.org/10.1186/1479-5868-5-56)] [[PMC free article](/articles/PMC2588639/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/18990237/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Int%20J%20Behav%20Nutr%20Phys%20Act&title=A%20comparison%20of%20direct%20versus%20self-report%20measures%20for%20assessing%20physical%20activity%20in%20adults:%20a%20systematic%20review&author=SA%20Prince&author=KB%20Adamo&author=ME%20Hamel&author=J%20Hardt&author=S%20Connor%20Gorber&volume=5&publication_year=2008&pages=56&pmid=18990237&doi=10.1186/1479-5868-5-56&)]
+  * 46.Murad MH, Chu H, Lin L, Wang Z. The effect of publication bias magnitude and direction on the certainty in evidence. BMJ Evid Based Med 2018; 23: 84–86. [[DOI](https://doi.org/10.1136/bmjebm-2018-110891)] [[PMC free article](/articles/PMC5969367/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/29650725/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=BMJ%20Evid%20Based%20Med&title=The%20effect%20of%20publication%20bias%20magnitude%20and%20direction%20on%20the%20certainty%20in%20evidence&author=MH%20Murad&author=H%20Chu&author=L%20Lin&author=Z%20Wang&volume=23&publication_year=2018&pages=84-86&pmid=29650725&doi=10.1136/bmjebm-2018-110891&)]
+
+
+
+## Associated Data
+
+_This section collects any data citations, data availability statements, or supplementary materials included in this article._
+
+### Supplementary Materials
+
+MMC1
+
+[NIHMS1787838-supplement-MMC1.pdf](/articles/instance/9289978/bin/NIHMS1787838-supplement-MMC1.pdf) (1.8MB, pdf) 
+
+![Close](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/close.svg)
+
+## ACTIONS
+
+  * [ ![View on publisher site icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/launch.svg) View on publisher site ](https://doi.org/10.1016/S2468-2667\(21\)00302-9)
+  * [ ![Download PDF icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/file_download.svg) PDF (1.1 MB) ](pdf/nihms-1787838.pdf)
+  * ![Cite icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/format_quote.svg) Cite
+  * ![Collections icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/action-bookmark-full.svg) ![Collections icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/action-bookmark-empty.svg) Collections
+  * ![Permalink icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/share.svg) Permalink
+
+## PERMALINK
+
+![Copy icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/content_copy.svg) Copy
+
+
+
+
+## RESOURCES
+
+###  Similar articles 
+
+###  Cited by other articles 
+
+###  Links to NCBI Databases 
+
+## Cite
+
+![Close icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/close.svg)
+
+  * ![Copy icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/content_copy.svg) Copy
+  * ![Download icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/file_download.svg) Download .nbib .nbib
+  * Format: AMA  APA  MLA  NLM 
+
+
+
+
+## Add to Collections
+
+Create a new collection
+
+Add to an existing collection
+
+Name your collection *
+
+Choose a collection 
+
+Unable to load your collection due to an error  
+Please try again
+
+Add  Cancel 
+
+Follow NCBI 
+
+[ NCBI on X (formerly known as Twitter) ](https://twitter.com/ncbi) [ NCBI on Facebook ](https://www.facebook.com/ncbi.nlm) [ NCBI on LinkedIn ](https://www.linkedin.com/company/ncbinlm) [ NCBI on GitHub ](https://github.com/ncbi) [ NCBI RSS feed ](https://ncbiinsights.ncbi.nlm.nih.gov/)
+
+Connect with NLM 
+
+[ NLM on X (formerly known as Twitter) ](https://twitter.com/nlm_nih) [ NLM on Facebook ](https://www.facebook.com/nationallibraryofmedicine) [ NLM on YouTube ](https://www.youtube.com/user/NLMNIH)
+
+[National Library of Medicine   
+8600 Rockville Pike  
+Bethesda, MD 20894](https://www.google.com/maps/place/8600+Rockville+Pike,+Bethesda,+MD+20894/%4038.9959508,
+            -77.101021,17z/data%3D!3m1!4b1!4m5!3m4!1s0x89b7c95e25765ddb%3A0x19156f88b27635b8!8m2!3d38.9959508!
+            4d-77.0988323)
+
+  * [ Web Policies ](https://www.nlm.nih.gov/web_policies.html)
+  * [ FOIA ](https://www.nih.gov/institutes-nih/nih-office-director/office-communications-public-liaison/freedom-information-act-office)
+  * [ HHS Vulnerability Disclosure ](https://www.hhs.gov/vulnerability-disclosure-policy/index.html)
+
+
+  * [ Help ](https://support.nlm.nih.gov/)
+  * [ Accessibility ](https://www.nlm.nih.gov/accessibility.html)
+  * [ Careers ](https://www.nlm.nih.gov/careers/careers.html)
+
+
+
+  * [ NLM ](https://www.nlm.nih.gov/)
+  * [ NIH ](https://www.nih.gov/)
+  * [ HHS ](https://www.hhs.gov/)
+  * [ USA.gov ](https://www.usa.gov/)
+
+
+
+Back to Top ![back to top icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/arrow_upward.svg)
+  *[*]: required

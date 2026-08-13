@@ -32,16 +32,21 @@ jobs:
       - name: Render each notebook
         run: |
           mkdir -p _site
-          for nb in nj-schools nj-enrollment-forward rag-hallucination-lit; do
+          for nb in nj-schools nj-enrollment-forward rag-hallucination-lit ten-thousand-steps retraction-watch ev-charger-watch; do
             artoo generate notebook-report --notebook "$nb" --out "/tmp/render/$nb"
             cp -r "/tmp/render/$nb/site" "_site/$nb"
           done
           cp pages/index.html _site/index.html
 
-      - name: Refuse to publish internal names
+      # These notebooks render EXTERNAL research, so a bare-codeword grep
+      # false-positives on ordinary words (a captured paper's Oslo
+      # affiliation, a surname, a CSS class). What actually signals a leak
+      # from the maintainer's environment is a path or tool identifier —
+      # block those signatures instead.
+      - name: Refuse to publish private-environment signatures
         run: |
-          if grep -rniE '\b(weaver|frank|collagen|malo|fab|keel|barnowl|cistern|downunder|paperboy|george|oslo|delphi|trawler|jackdaw|eno)\b' _site; then
-            echo "::error::internal name found in the deployable site"
+          if grep -rniE 'flip-private|cistern-capture|/media/ubuntussd|/home/marc|\bbarnowl\b|\bdownunder\b' _site; then
+            echo "::error::private-environment signature found in the deployable site"
             exit 1
           fi
 

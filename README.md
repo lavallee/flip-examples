@@ -102,12 +102,73 @@ Also featured: [flip's own website notebook](https://github.com/lavallee/flip/tr
 — the notebook backing every claim on the flip site, including a superseded
 claim kept on the record when OKF moved from v0.1 to v0.2.
 
+## ten-thousand-steps — "where does 10,000 steps actually come from?"
+
+> **Human:** Is 10,000 steps a day actually an evidence-based target?
+>
+> **Agent:** *captures the origin trail and the cohort evidence, and takes
+> the claim apart:* The number is the trade name of a 1965 Japanese
+> pedometer — manpo-kei, "10,000-steps meter" — not a clinical threshold.
+> In device-measured cohorts, the mortality benefit plateaus below it:
+> ~7,500 steps in older women (Lee 2019), 6,000–8,000 for adults 60+
+> (Paluch 2022). The folk claim stays on the record — held by the popular
+> press, rejected by this notebook, superseded by what the evidence
+> supports.
+
+What to look at: a belief kept as data with its holder
+(`stance holding --holder popular-press` beside the notebook's
+`rejecting`), a claim *about* a document carrying a severe attribution
+test instead of a corroboration count, a derivation chain
+(`--derives-from`), and a rival declared before the supersession — flip
+refuses a hollow supersede.
+
+## retraction-watch — "have any of these five classics been retracted?"
+
+> **Human:** Pick five famous, heavily-cited papers. Any of them
+> retracted or corrected?
+>
+> **Agent:** *captures Crossref's update metadata and the publisher pages
+> for each:* Watson & Crick 1953, Shannon 1948, Lowry 1951, and LeCun
+> 2015 — clean, and each "clean" is an absence claim naming exactly the
+> surfaces checked, armed to reopen if a Crossref update relation ever
+> appears. Séralini 2012 is the contrast: retracted in 2013, republished
+> in 2014, and the republication's metadata carries no relation back — a
+> one-directional trail, which is itself a finding.
+
+What to look at: honest nulls as first-class claims
+(`--absent-from named_surfaces --surface …` — the null's weight IS its
+coverage), reopen triggers armed on settled questions, zero-yield probes
+recorded with their cause, and anti-bot challenge pages kept in custody as
+evidence of what refused to be fetched.
+
+## ev-charger-watch — "is public EV charging getting more reliable?"
+
+> **Human:** Did US public EV-charger reliability actually improve?
+>
+> **Agent:** *works the question rather than answering it once:* J.D.
+> Power's failed-visit series says yes — 20% → 19% → 14% across
+> 2023–2025 — but that answers a *narrower* question than asked
+> (satisfaction visits, not measured uptime). Port counts answer an
+> *adjacent* one. The measured national trend is unresolved on purpose:
+> federal uptime reporting flows into a database the public can't read.
+> The answer is banded, three reopen triggers are armed, and the refresh
+> is written as a commission contract before anyone runs it.
+
+What to look at: the question journey end-to-end — evidence notes with
+scope verdicts (`--answers narrower|adjacent|as-worded`), a zero-yield
+probe with its cause tag, a re-pose `--sharpened scope`, a dormant
+sub-question with a review date, and a `pursuit`-kind question plan whose
+dated revisions show the route changing as evidence arrived.
+
 ## Rights
 
 Featured notebooks ship their captured bytes, so every capture here is
 redistributable: NJ DOE enrollment files are New Jersey public records
 published for reuse; the njschooldata.fyi explainer is the maintainer's own
-work. Notebook prose and structure: MIT, like flip itself.
+work. The newer notebooks capture public/government pages, open-access
+papers (PMC/CC), public API responses, and dated archive snapshots of
+publisher pages; anti-bot shells kept as custody are the refusals
+themselves. Notebook prose and structure: MIT, like flip itself.
 
 ## Exploring
 

@@ -1,0 +1,3 @@
+# Commissions
+
+* [K1](refresh-the-reliability-picture-against-the-next-reporting.md) - Refresh the reliability picture against the next reporting cycle: capture the J.D. Power 2026 EVX Public Charging primary (and its 2027 wave if the run happens…

@@ -1,0 +1,531 @@
+![U.S. Department of Energy | Office of Critical Minerals and Energy Innovation](/assets/eere-app-template-mea/logo-cmei-header-66178450.webp)
+
+[Alternative Fuels Data Center](/)
+
+[About](/about) | [Contacts](/contacts)
+
+____
+
+__
+
+__Menu
+
+[About](/about) | [Contacts](/contacts)
+
+  * Fuels & Vehicles __
+
+    * [Fuels & Vehicles](/fuels)
+    * [**Biodiesel**](/fuels/biodiesel) | [Diesel Vehicles](/vehicles/diesel)
+    * [**Electricity**](/fuels/electricity) | [Electric Vehicles](/vehicles/electric)
+    * [**Ethanol**](/fuels/ethanol) | [Flex Fuel Vehicles](/vehicles/flexible-fuel)
+    * [**Hydrogen**](/fuels/hydrogen) | [Fuel Cell Vehicles](/vehicles/fuel-cell)
+    * [**Natural Gas**](/fuels/natural-gas) | [Natural Gas Vehicles](/vehicles/natural-gas)
+    * [**Propane**](/fuels/propane) | [Propane Vehicles](/vehicles/propane)
+    * [**Renewable Diesel**](/fuels/renewable-diesel)
+    * [**Sustainable Aviation Fuel**](/fuels/sustainable-aviation-fuel)
+    * [**Emerging Fuels**](/fuels/emerging)
+    * [**Fuel Prices**](/fuels/prices)
+
+    * [ __Alternative Fuel & Advanced Vehicle Search ](/vehicles/search/)
+    * [ __Vehicle Cost Calculator](/calc/)
+
+  * Conserve Fuel __
+
+    * [Conserve Fuel](/conserve)
+    * [Idle Reduction](/conserve/idle-reduction-basics)
+    * [Parts & Equipment](/conserve/equipment)
+    * [Driving Behavior](/conserve/driving-behavior)
+    * [Fleet Rightsizing](/conserve/rightsizing)
+    * [System Efficiency](/conserve/system-efficiency)
+
+  * Station Locator __
+
+    * [Station Locator](/stations)
+    * [Find Stations](/stations)
+    * [Analyze Trends](/stations/trends)
+    * [Build Corridors](/stations/corridors)
+    * [Charging Networks](/stations/charging-networks)
+    * [About the Tool](/stations/about)
+
+  * Laws & Incentives __
+
+    * [Laws & Incentives](/laws)
+    * [Search](/laws/search)
+    * [Federal](/laws/fed_summary)
+    * [State](/laws/state)
+    * [Local Examples](/laws/local_examples)
+    * [Utility Incentives](/laws/utility-incentives)
+    * [Summary Tables](/laws/matrix)
+
+    * [ __Project Assistance & Funding Opportunities ](/project-assistance)
+
+  * More __
+
+    * [Maps & Data](/data)
+    * [Case Studies](/case)
+    * [Publications](/publications)
+    * [Tools](/tools)
+
+
+
+
+  * [Maps & Data](/data)
+  * [Case Studies](/case)
+  * [Publications](/publications)
+  * [Tools](/tools)
+
+
+
+  1. [AFDC](/)
+  2. Maps & Data
+
+
+
+# Maps and Data - U.S. Public Electric Vehicle Charging Infrastructure
+
+Find maps and charts showing transportation data and trends related to alternative fuels and vehicles.
+
+Browse by Category 
+
+  * [ All Categories ](/data)
+  * [ Fuels & Infrastructure ](/data/categories/fuels-infrastructure)
+    * [ Fuel Trends ](/data/categories/fuel-trends)
+    * [ Emissions ](/data/categories/emissions--2)
+    * [ Alternative Fueling Stations ](/data/categories/alternative-fueling-stations)
+    * [ Idle Reduction ](/data/categories/idle-reduction--3)
+    * [ Transportation Infrastructure ](/data/categories/transportation-infrastructure)
+    * [ Biofuels Production ](/data/categories/biofuels-production)
+  * [ Vehicles ](/data/categories/vehicles--2)
+    * [ AFVs and HEVs ](/data/categories/afvs-and-hevs)
+    * [ Fuel Consumption and Efficiency ](/data/categories/fuel-consumption-and-efficiency)
+    * [ Vehicle Market ](/data/categories/vehicle-market)
+    * [ Driving Patterns ](/data/categories/driving-patterns)
+  * [ Laws & Incentives ](/data/categories/laws-incentives--3)
+  * [ Clean Cities and Communities ](/data/categories/clean-cities)
+    * [ Vehicles ](/data/categories/vehicles--3)
+    * [ Energy Use Impact ](/data/categories/petroleum-use-reduction)
+  * [ Regulated Fleets ](/data/categories/regulated-fleets)
+    * [ State & Alt Fuel Providers ](/data/categories/states-alt-fuel-providers)
+    * [ Federal Fleets ](/data/categories/federal-fleets)
+
+
+
+Or 
+
+Go
+
+Sort by:
+
+Category
+
+Most Recent
+
+Most Popular
+
+108 results 
+
+###  Fuels & Infrastructure: Fuel Trends  ____
+
+  * [ ![](/files/u/data/thumbnail/10641/small-1d5d9146feb5e772ea8d3746de64c649.png) ](/data/10641)
+
+####  [Average Annual Retail Fuel Price of Gasoline](/data/10641)
+
+Trend of gasoline prices, actual and inflation-adjusted, from 1950 to 2023
+
+Last update January 2024
+
+[View Graph __](/data/10641)
+
+[Download Data](/files/u/data/data_source/10641/10641_gasoline_prices_by_year_1-26-24.xlsx)
+
+  * [ ![](/files/u/data_set/10969/thumbnail/small-d0a982c2a23cc05ce9b9efc8d54fc16f.png) ](/data/10969)
+
+####  [Average Renewable Diesel and Diesel Fuel Prices in California](/data/10969)
+
+Trend of renewable diesel and diesel motor fuel prices in California from 2017 to 2026
+
+Last update August 2026
+
+[View Graph __](/data/10969)
+
+[Download Data](/files/u/data_set/10969/data_source/7db2abb79c6af2f3e8271bbf435120bb.xlsx)
+
+  * [ ![](/files/u/data_set/10326/thumbnail/small-59c5bad6a87914d5b40fd4938c5adcae.png) ](/data/10326)
+
+####  [Average Retail Fuel Prices in the United States](/data/10326)
+
+Trend of alternative and traditional motor fuel prices from 2000 to 2026
+
+Last update August 2026
+
+[View Graph __](/data/10326)
+
+[Download Data](/files/u/data_set/10326/data_source/9dca1e6155fce7bf2b4d534928b698e7.xlsx)
+
+  * [ ![](/files/u/data_set/10881/thumbnail/small-18ef9ae44b10670a09b3930fe15cf6b6.png) ](/data/10881)
+
+####  [Change in U.S. Light-Duty Vehicle Registration Counts](/data/10881)
+
+Trend of light-duty vehicle registrations by fuel type, measured in percent change from 2016 through 2025
+
+Last update June 2026
+
+[View Graph __](/data/10881)
+
+[Download Data](/files/u/data_set/10881/data_source/d6e35e79b1f80c60238b12cc8717ff59.xlsx)
+
+  * [ ![](/files/u/data/thumbnail/10460/small-d9ebcc5ed27229485ceffebf5238a9de.png) ](/data/10460)
+
+####  [Consumption of Natural Gas in the United States](/data/10460)
+
+U.S. natural gas consumption by end use in 2022
+
+Last update January 2024
+
+[View Graph __](/data/10460)
+
+[Download Data](/files/u/data/data_source/10460/10460_natural_gas_consumption_1-25-24.xlsx)
+
+  * [ ![](/files/u/data/thumbnail/10661/small-1117efc21d38476a9f75b1dde145cd40.png) ](/data/10661)
+
+####  [Energy Use by Transportation Mode and Fuel Type](/data/10661)
+
+Amount of energy consumed through different transportation modes, 2019
+
+Last update May 2023
+
+[View Graph __](/data/10661)
+
+[Download Data](/files/u/data/data_source/10661/10661_Fuel_Use_by_Mode_and_Fuel_Type_5-17-23.xlsx)
+
+  * [ ![](/files/u/data_set/10327/thumbnail/small-d3a7458f4062117e04d4b23be205dcf4.png) ](/data/10327)
+
+####  [Fuel Taxes by Country](/data/10327)
+
+Comparison of gasoline and diesel taxes in eight nations from 2010-2023
+
+Last update June 2026
+
+[View Graph __](/data/10327)
+
+[Download Data](/files/u/data_set/10327/data_source/b69e3cc562267213bd4371d51dd8ae9c.xlsx)
+
+  * [ ![](/files/u/data/thumbnail/10566/small-ecb18e52a46f066e9c598ca7428eda7d.png) ](/data/10566)
+
+####  [Fuel Use by Transportation Mode in 2019](/data/10566)
+
+Breakdown of fuel used in the United States by transportation mode, 2019
+
+Last update May 2023
+
+[View Graph __](/data/10566)
+
+[Download Data](/files/u/data/data_source/10566/10566_petroleum_use_by_mode_5-17-23.xlsx)
+
+  * [ ![](/files/u/data/thumbnail/10331/small-7f6b8c3734df22cea660fc042327364a.png) ](/data/10331)
+
+####  [Global Ethanol Production by Country or Region](/data/10331)
+
+Quantity of ethanol produced by country/region from 2007 to 2024
+
+Last update January 2026
+
+[View Graph __](/data/10331)
+
+[Download Data](/files/u/data/data_source/10331/10331_world_ethanol_production_1-30-26.xlsx)
+
+  * [ ![](/files/u/data/thumbnail/10965/small-d5217b6e4ea2b1e8cc6e235e3b4de97f.png) ](/data/10965)
+
+####  [Renewable Diesel Production and Consumption](/data/10965)
+
+Renewable diesel domestic production and consumption from 2013 to 2024
+
+Last update February 2026
+
+[View Graph __](/data/10965)
+
+[Download Data](/files/u/data/data_source/10965/10965_renewable-diesel-production-consumption_02-3-26.xlsx)
+
+  * [ ![](/files/u/data/thumbnail/10967/small-2e1adbea5c1970e8faefd84e209a6f7f.png) ](/data/10967)
+
+####  [Sustainable Aviation Fuel Estimated Consumption](/data/10967)
+
+Estimated U.S. consumption of sustainable aviation fuel from 2016 to 2024
+
+Last update February 2026
+
+[View Graph __](/data/10967)
+
+[Download Data](/files/u/data/data_source/10967/10967_saf-estimated-consumption_2-3-26.xlsx)
+
+  * [ ![](/files/u/data_set/10325/thumbnail/small-205fa48d6f4e38aa0161935a2c582d53.png) ](/data/10325)
+
+####  [U.S. Biodiesel Production, Exports, and Consumption](/data/10325)
+
+Trend of biodiesel production, exports, and consumption from 2001 to 2025
+
+Last update May 2026
+
+[View Graph __](/data/10325)
+
+[Download Data](/files/u/data_set/10325/data_source/ba98f196f611281940806d4d32ed0d56.xlsx)
+
+  * [ ![](/files/u/data/thumbnail/10621/small-6c4bbadb48419a4515b80eaa5efdf6c7.png) ](/data/10621)
+
+####  [U.S. Crude Oil Imports by Country of Origin](/data/10621)
+
+Quantity of oil imports by country of production, from 1973 to 2024
+
+Last update February 2026
+
+[View Graph __](/data/10621)
+
+[Download Data](/files/u/data/data_source/10621/10621_crude_imports_2-3-26.xlsx)
+
+  * [ ![](/files/u/data/thumbnail/10323/small-6639b6e6f1c639a58bf3544abaeff44b.png) ](/data/10323)
+
+####  [U.S. Production, Consumption, and Trade of Ethanol](/data/10323)
+
+Trend of total ethanol fuel production and consumption from 2000 to 2024
+
+Last update January 2026
+
+[View Graph __](/data/10323)
+
+[Download Data](/files/u/data/data_source/10323/10323_ethanol_production_consumption_1-23-26.xlsx)
+
+  * [ ![](/files/u/data/thumbnail/10324/small-6688a9983c7ca711bff763961bb004c7.png) ](/data/10324)
+
+####  [U.S. Production, Consumption, and Trade of Petroleum Products](/data/10324)
+
+Trend of total petroleum product production, consumption, and trade from 1949 to 2024
+
+Last update January 2026
+
+[View Graph __](/data/10324)
+
+[Download Data](/files/u/data/data_source/10324/10324_petroleum_production_consumption_1-30-26.xlsx)
+
+  * [ ![](/files/u/data/thumbnail/10966/small-f1531f4a04db4a55c1eb0f1f74d92175.png) ](/data/10966)
+
+####  [U.S. Renewable Diesel Imports](/data/10966)
+
+Renewable diesel fuel imports to the United States from 2015 to 2024
+
+Last update February 2026
+
+[View Graph __](/data/10966)
+
+[Download Data](/files/u/data/data_source/10966/10966_renewable-diesel-imports_2-3-26.xlsx)
+
+
+
+
+###  Fuels & Infrastructure: Emissions  ____
+
+  * [ ![](/files/u/data/thumbnail/10802/small-946745da5b1cf40c0b1e832ccbefe57b.png) ](/data/10802)
+
+####  [Greenhouse Gas Emissions by Economic Sector](/data/10802)
+
+Trend of U.S. greenhouse gas emission for each economic sector
+
+Last update May 2024
+
+[View Graph __](/data/10802)
+
+[Download Data](/files/u/data/data_source/10802/10802_GHG_emissions_by_econ_sector_5-8-24.xlsx)
+
+
+
+
+###  Fuels & Infrastructure: Alternative Fueling Stations  ____
+
+  * [ ![](/files/u/data/thumbnail/10365/small-d20b0af5abb555bef63ba364b783f467.png) ](/data/10365)
+
+####  [Biodiesel Fueling Station Locations by State](/data/10365)
+
+Displays states and their respective biodiesel station counts
+
+[View Map __](/data/10365)
+
+  * [ ![](/files/u/data/thumbnail/10368/small-6dae77d27be678f105d0278edc7f260e.png) ](/data/10368)
+
+####  [Compressed Natural Gas Fueling Stations by State](/data/10368)
+
+Displays states and their respective compressed natural gas (CNG) station counts
+
+[View Map __](/data/10368)
+
+  * [ ![](/files/u/data/thumbnail/10367/small-44b36bb64be918b5dfc5aecde3d8538c.png) ](/data/10367)
+
+####  [E85 Fueling Station Locations by State](/data/10367)
+
+Displays states and their respective E85 station counts
+
+[View Map __](/data/10367)
+
+  * [ ![](/files/u/data/thumbnail/10366/small-ac32aa7144b4bd02c6e044b1f8fb901b.png) ](/data/10366)
+
+####  [Electric Vehicle Charging Ports by State](/data/10366)
+
+Displays states and their respective EV charging port counts
+
+[View Map __](/data/10366)
+
+  * [ ![](/files/u/data/thumbnail/10370/small-bccf28b0a2bcdbc9c9e76ff4fe33c585.png) ](/data/10370)
+
+####  [Hydrogen Fueling Station Locations by State](/data/10370)
+
+Displays states and their respective hydrogen station counts
+
+[View Map __](/data/10370)
+
+  * [ ![](/files/u/data/thumbnail/10369/small-1e780b903483986a842cf6b059205c78.png) ](/data/10369)
+
+####  [Liquefied Natural Gas Fueling Stations by State](/data/10369)
+
+Displays states and their respective liquefied natural gas (LNG) station counts
+
+[View Map __](/data/10369)
+
+  * [ ![](/files/u/data/thumbnail/10371/small-ea41cd7db8c55ce0fa71d08717f846a1.png) ](/data/10371)
+
+####  [Propane Fueling Station Locations by State](/data/10371)
+
+Displays states and their respective propane station counts
+
+[View Map __](/data/10371)
+
+  * [ ![](/files/u/data/thumbnail/10971/small-781dcbd39840ed3f8d215b7f3cd7a946.png) ](/data/10971)
+
+####  [Renewable Diesel Fueling Station Locations by State](/data/10971)
+
+Displays states and their respective renewable diesel station counts
+
+[View Map __](/data/10971)
+
+
+
+
+## U.S. Public Electric Vehicle Charging Infrastructure
+
+| 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023  
+---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---  
+EV Charging Ports | 417 | 564 | 771 | 1256 | 5248 | 12726 | 16619 | 22247 | 29968 | 38543 | 46218 | 57386 | 75808 | 96521 | 114715 | 136307 | 168388  
+Station Locations | 139 | 196 | 259 | 407 | 2109 | 5444 | 6938 | 9110 | 12128 | 15182 | 17314 | 20110 | 23951 | 28851 | 46558 | 53693 | 64641  
+  
+__Share/Embed
+
+Share
+
+Copy and share this link.
+
+Embed
+
+Copy and paste this HTML into your website.
+
+Include descriptive paragraph
+
+Auto width
+
+or
+
+px
+
+__Print
+
+__Download
+
+  * Download Excel spreadsheet
+  * * * *
+
+  * Download PNG image
+  * Download PDF document
+  * Download SVG vector image
+
+
+
+Source: [Alternative Fuels Data Center](https://afdc.energy.gov/stations/states)
+
+Notes: Between 2007 and 2013, the electric vehicle charging station counts are an estimate of the number of geographic locations (i.e., station locations) based on the number of EV charging ports because station counts were not captured in these years. EV charging port counts include available legacy, Level 1, Level 2, and DC fast EV charging ports through 2021. Beginning in 2022, charging port counts include both available and temporarily unavailable legacy, Level 1, Level 2, and DC fast charging ports.
+
+This chart shows the growth of U.S. public electric vehicle (EV) charging infrastructure since 2007. The number of EV [charging ports](https://afdc.energy.gov/fuels/electricity_infrastructure.html#terms) has grown consistently, and the number of EV charging [station locations](https://afdc.energy.gov/fuels/electricity_infrastructure.html#terms) has also increased steadily. Between 2018 and 2022, the number of EV charging ports more than doubled. In 2021 alone, the number of charging ports grew by more than 60%. For a chart including only private stations, see [U.S. Private Electric Vehicle Charging Infrastructure](https://afdc.energy.gov/data/10973). For a chart including public and private stations, see [U.S. Public and Private Electric Vehicle Charging Infrastructure](https://afdc.energy.gov/data/10964). 
+
+To view more details, notes, and acronyms, please download the Excel spreadsheet. 
+
+Source: [Alternative Fuels Data Center](https://afdc.energy.gov/stations/states)
+
+Notes: Between 2007 and 2013, the electric vehicle charging station counts are an estimate of the number of geographic locations (i.e., station locations) based on the number of EV charging ports because station counts were not captured in these years. EV charging port counts include available legacy, Level 1, Level 2, and DC fast EV charging ports through 2021. Beginning in 2022, charging port counts include both available and temporarily unavailable legacy, Level 1, Level 2, and DC fast charging ports.
+
+This chart shows the growth of U.S. public electric vehicle (EV) charging infrastructure since 2007. The number of EV [charging ports](https://afdc.energy.gov/fuels/electricity_infrastructure.html#terms) has grown consistently, and the number of EV charging [station locations](https://afdc.energy.gov/fuels/electricity_infrastructure.html#terms) has also increased steadily. Between 2018 and 2022, the number of EV charging ports more than doubled. In 2021 alone, the number of charging ports grew by more than 60%. For a chart including only private stations, see [U.S. Private Electric Vehicle Charging Infrastructure](https://afdc.energy.gov/data/10973). For a chart including public and private stations, see [U.S. Public and Private Electric Vehicle Charging Infrastructure](https://afdc.energy.gov/data/10964). 
+
+To view more details, notes, and acronyms, please download the Excel spreadsheet. 
+
+Display 15 25 50 100 150 Results 
+
+  * [1](/data/10972)
+  * [2](/data/10972?page=2)
+  * [3](/data/10972?page=3)
+  * …
+  * [Next ›](/data/10972?page=2)
+  * [Last »](/data/10972?page=5)
+
+
+
+[![TRS](/vite/assets/trs-DXiu77Hs.svg)](mailto:technicalresponse@icf.com)
+
+## Need project assistance?
+
+[Technical Response Service](mailto:technicalresponse@icf.com)
+
+[800-254-6735](tel:800-254-6735)
+
+  * [Fuels & Vehicles](/fuels/)
+  * [Station Locator](/stations)
+  * [Laws & Incentives](/laws)
+  * [Data Downloads](/data_download)
+  * [Developer APIs](https://developer.nlr.gov/docs/transportation)
+
+
+
+[![U.S. Department of Energy | Office of Critical Minerals and Energy Innovation](/assets/eere-app-template-mea/logo-cmei-header-66178450.webp)](https://www.energy.gov/cmei)
+
+The AFDC is a resource of the U.S. Department of Energy's [Transportation Technologies Office](https://energy.gov/eere/vehicles/technology-integration). 
+
+[![U.S. Department of Energy](/assets/eere-app-template-mea/logo-doe-ca91bb99.webp)](https://www.energy.gov)
+
+## Quick Links
+
+  * [Leadership & Offices](https://www.energy.gov/our-leadership-offices)
+  * [Mission](https://www.energy.gov/mission)
+  * [Contact Us](https://www.energy.gov/contact-us)
+  * [Careers](https://www.energy.gov/work-us-department-energy)
+
+
+
+## Resources
+
+  * [Budget & Performance](https://www.energy.gov/budget-performance)
+  * [Directives, Delegations, & Requirements](https://www.directives.doe.gov)
+  * [Freedom of Information Act (FOIA)](https://www.energy.gov/gc/freedom-information-act)
+  * [Inspector General](https://www.energy.gov/ig/office-inspector-general)
+  * [Privacy Program](https://www.energy.gov/cio/privacy-program)
+
+
+
+## Federal Government
+
+  * [USA.gov](https://www.usa.gov)
+  * [The White House](https://www.whitehouse.gov)
+
+
+
+  * [Open Gov](https://www.energy.gov/open-government)
+  * [Accessibility](https://www.energy.gov/cio/accessibility-standard-statement)
+  * [Privacy](https://www.energy.gov/about-us/web-policies/privacy)
+  * [Information Quality](https://www.energy.gov/cio/department-energy-information-quality-guidelines)
+  * [Web Policies](https://www.energy.gov/web-policies)
+  * [Vulnerability Disclosure Program](https://www.energy.gov/cio/articles/vulnerability-disclosure-policy)
+  * [Whistleblower Protection](https://www.energy.gov/whistleblower-protection-and-nondisclosure-agreements)
+
+

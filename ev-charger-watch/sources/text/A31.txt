@@ -1,0 +1,411 @@
+Skip to main content
+
+[](/)
+
+## Top Level Automotive
+
+  * [Automotive](/business/automotive)
+    * Automotive
+      * Column
+        * [Benchmarks, Insights & Awards](/business/automotive-benchmarks-insights-awards)
+          * [Product Quality](/business/automotive-benchmarks-insights-awards)
+          * [Vehicle Components](/business/automotive-benchmarks-insights-awards)
+          * [Electrification](/business/e-vision)
+          * [Retail & Customer Experience](/business/automotive-benchmarks-insights-awards)
+          * [Cross-Industry Customer Satisfaction](/business/automotive-benchmarks-insights-awards)
+        * [Analytics](/business/data-and-analytics)
+          * [Market Performance & Consumer Behavior](/business/pin-automotive-products)
+          * [Auto Financing Optimization](/business/pin-automotive-products)
+          * [Configuration Analysis ](/business/configuration-analytics)
+          * [Valuation Services](https://www.jdpowervalues.com/)
+          * [ALG Automotive Insights & Outlooks](https://www.jdpowervalues.com/alg-automotive-insights-outlook)
+          * [Repair Analytics](/business/repair-analytics)
+          * [Incentives Planning Optimization](/business/vantage)
+          * [Incentives Standardization](/business/power-payments)
+          * [Vehicle Build Specifications](/business/epianalytics-automotive-intelligence)
+          * [Textual Business Intelligence](/business/epianalytics-business-intelligence)
+          * [Speech-To-Text Analytics](/business/epianalytics-voice-text)
+      * Column
+        * [Data, Software & Technology](/business/data-software-technology)
+          * [Automotive Lender Intelligence](/business/automotive-lender-intelligence)
+          * [Build and Quote](/business/build-and-quote)
+          * [ChromeData Lender Desk](/business/chromedata-automotive-digital-retailing-api)
+          * [ChromeData VIN Descriptions](/business/chromedata-vin-descriptions)
+          * [JD Power Marketplace℠ ](/business/marketplace)
+          * [Vehicle Comparison & Configurations](/business/config-compare)
+          * [Automotive Imagery ](/business/dealer-inventory-image-solutions)
+          * [Media Library & Reviews](/business/automotive-digital-showroom)
+          * [Custom Software Solutions ](/business/professional-services)
+          * [Inventory Management](/business/chromedata-automotive-inventory-management-software)
+          * [Insurance Risk Analysis](/business/studyprice-vin-specific-insurance-risk-analysis)
+          * [Vehicle Pricing](/business/autoplanner)
+          * [Specialized Data Sets](/business/feature-exchange-vin-backed-parts-ordering)
+          * [eCommerce Solutions](/business/parts-accessories)
+          * [EpiAnalytics AI Solutions](/business/epianalytics)
+          * [Darwin F&I Solutions](https://darwinautomotive.com/)
+          * [EV Solutions by ZappyRide](https://www.zappyride.com/zr-ev-data-products)
+        * [Digital](/business/automotive-digital-marketing)
+          * [Dealer EV Education](/business/ev-expert-certification)
+          * [OEM Digital Program Management](/business/smartdigital-automotive-digital-retailing-solutions)
+          * [SmartLeads Third-Party Leads Program](/business/smartleads)
+          * [Retail Video Marketing](/business/automotive-video-marketing)
+          * [Darwin Digital Retailing](https://darwinautomotive.com/digital-retailing/)
+      * Column
+        * [Advisory](/business/automotive-consulting)
+          * [Quality System Development & Management](/business/automotive-consulting)
+          * [Contenting Optimization for Profitability & Sales Performance](/business/automotive-consulting)
+          * [Technology Development & Implementation](/business/automotive-consulting)
+          * [Production Process & Quality Improvements](/business/automotive-consulting)
+          * [Dealership Research, Certification & Training](/business/automotive-dealership-research-certification-and-training)
+        * [Product Demos and Data Updates](/business/autodata-product-demos)
+          * [Product Demos](/business/autodata-product-demos)
+          * [Data Updates](/business/jd-power-solutions-client-support)
+          * [Autodata Solutions Support](/business/jd-power-solutions-client-support)
+
+
+
+## Top Level Financial Services
+
+  * [Financial Services](/business/financial-services-market-research)
+    * Financial Services
+      * Column
+        * [Banking](/business/banking-research-data-and-analytics)
+          * [Checking Account Churn](/business/financial-services-churn-data-analytics)
+          * [Credit Union Satisfaction](/business/us-credit-union-satisfaction-study)
+          * [Direct Banking Satisfaction](/business/us-direct-banking-satisfaction-study)
+          * [Digital Banking Satisfaction](/business/digital-banking-and-credit-card-studies-platform)
+          * [Financial Health Satisfaction](/business/financial-health-and-advice-satisfaction-study)
+          * [Financial Protection Satisfaction](/business/financial-protection-satisfaction-study)
+          * [National Banking Satisfaction](/business/us-national-banking-satisfaction-study)
+          * [Retail Banking Satisfaction](/business/retail-banking-satisfaction-study)
+          * [Savings Account Churn](/business/financial-services-churn-data-analytics)
+          * [Small Business Banking Satisfaction](/business/small-business-banking-satisfaction-study)
+        * [Wealth](/business/wealth-management-data-and-analytics)
+          * [Financial Advisor Satisfaction](/business/financial-advisor-satisfaction-study)
+          * [Investor Satisfaction](/business/investor-satisfaction-study)
+          * [Individual Retirement Churn](/business/financial-services-churn-data-analytics)
+          * [Retirement Plan Digital Satisfaction](/business/retirement-plan-digital-experience-study)
+          * [Wealth Management Digital Satisfaction](/business/wealth-digital-experience)
+      * Column
+        * [Payments](/business/payments-data-and-analytics)
+          * [Buy Now Pay Later Satisfaction](/business/buy-now-pay-later-satisfaction-study)
+          * [Checkout and Point of Sale Choice](/business/consumer-point-sale-pos-choice-study)
+          * [Credit Card Satisfaction](/business/credit-card-consumer-insights)
+          * [Credit Card Churn](/business/financial-services-churn-data-analytics)
+          * [Debit Card Satisfaction](https://www.jdpower.com/business/debit-card-satisfaction-study)
+          * [Digital Credit Card Satisfaction](/business/digital-banking-and-credit-card-studies-platform)
+          * [Digital Wallet Satisfaction](/business/digital-wallet-satisfaction-study)
+          * [Financial Health Satisfaction](/business/financial-health-and-advice-satisfaction-study)
+          * [Financial Protection Satisfaction](/business/financial-protection-satisfaction-study)
+          * [Merchant Services Satisfaction](/business/merchant-services-satisfaction-study)
+          * [Small Business Credit Card Satisfaction](/business/small-business-credit-card-satisfaction-study)
+        * [Lending](/business/lending-research-data-and-analytics)
+          * [Auto Financial Digital Satisfaction](/business/us-automotive-finance-digital-experience-study)
+          * [Automotive Financing Satisfaction](/business/automotive-financing-satisfaction-study)
+          * [Auto Loan Churn](/business/financial-services-churn-data-analytics)
+          * [Consumer Lending Satisfaction](/business/consumer-lending-satisfaction-study)
+          * [Dealer Financing Satisfaction](/business/dealer-financing-satisfaction-study)
+          * [HELOC/HELOAN Churn](/business/financial-services-churn-data-analytics)
+          * [Mortgage Origination Satisfaction](/business/mortgage-origination-satisfaction-study)
+          * [Mortgage Servicer Digital Experience](/business/mortgage-servicer-digital-experience-study)
+          * [Mortgage Servicer Satisfaction](https://www.jdpower.com/business/mortgage-servicer-satisfaction-study)
+          * [Personal Loan Churn](https://www.jdpower.com/business/financial-services-churn-data-analytics)
+      * Column
+        * Customer Engagement Programs
+          * [Digital Advisory Solutions ](https://www.jdpower.com/business/digital-intelligence)
+          * [Customer Service Advisory ](https://www.jdpower.com/business/customer-service-best-practices)
+          * [Customer Experience Tracking](https://www.jdpower.com/business/pulse-cx)
+          * [Brand Licensing Opportunities](https://www.jdpower.com/business/jd-power-financial-services-awards)
+        * Insights & Expertise
+          * [View Insights](https://www.jdpower.com/business/financial-services-insights)
+          * [Contact Our Experts](https://hub.jdpower.com/us-fs-website-inquiry-form-webpage)
+          * [Speaker Request](https://hub.jdpower.com/j.d.-power-speakers-bureau)
+          * [Join Our Mailing List](https://hub.jdpower.com/fs-insights-list-opt-in)
+
+
+
+## Top Level Insurance
+
+  * Solutions 
+    * Solutions 
+      * Column
+        * [Automotive](/business/automotive)
+          * [For OEMs](/business/oem)
+          * [For Dealers](/business/dealer)
+          * [Benchmarks](/business/automotive-benchmarks-insights-awards)
+          * [Data & Analytics](/business/data-and-analytics)
+          * [Software & Technology](/business/automotive-software-technology)
+          * [Digital Marketing](/business/automotive_digital_marketing)
+          * [Consulting](/business/automotive-consulting)
+          * [Awards & Licensing](/business/jd-power-automotive-awards)
+          * [Insights & Press Releases](/business/automotive-insights)
+      * Column
+        * [Financial Services](/business/financial-services)
+          * [Benchmarks](/business/financial-services)
+            * [ > Banking](/business/banking-research-data-and-analytics)
+            * [ > Wealth](/business/wealth-management-data-and-analytics)
+            * [ > Payments](/business/payments-data-and-analytics)
+            * [ > Lending](/business/lending-research-data-and-analytics)
+          * [Churn Data & Analytics](/business/financial-services-churn-data-analytics)
+          * [Customer Experience Improvement](/business/financial-services-customer-experience-improvement)
+          * [Consulting](/business/financial-services-consulting)
+          * [Awards & Licensing](/business/jd-power-financial-services-awards)
+          * [Insights & Press Releases](/business/financial-services-insights "Leader in the Voice of the Customer Research")
+      * Column
+        * [Insurance](/business/insurance)
+          * [Benchmarks](/business/insurance-benchmarks-custom-research)
+            * [ > P&C](/business/insurance-benchmarks-custom-research)
+            * [ > Life Insurance](/business/life-insurance-benchmarking-research-analytics)
+          * [Data & Analytics](/business/insurance-data-analytics)
+          * [Customer Experience Improvement](/business/insurance-customer-experience-improvement)
+          * [Consulting](/business/insurance-consulting)
+          * [Awards & Licensing](/business/jd-power-insurance-awards)
+          * [Insights & Press Releases](https://hub.jdpower.com/insurance-intelligence-library)
+        * [View By Industry](/business/industries)
+
+
+
+## Header Menu
+
+  * [Industries](/business/industries)
+    * [Automotive](/business/automotive)
+      * [ > OEM](/business/oem)
+      * [ > Dealer](/business/dealer)
+    * [Financial Services](/business/financial-services)
+    * [Insurance](/business/insurance)
+    * [Utilities](/business/utilities)
+    * [Healthcare](/business/healthcare)
+    * [Home & Retail](/business/home)
+    * [Travel & Hospitality](/business/travel-and-hospitality)
+    * [Tech, Media & Telecom](/business/technology-media-and-telecom)
+    * [Customer Service Solutions](/business/customer-service-solutions)
+  * [Insights](/business/pressroom)
+    * [Syndicated Studies](/business/syndicated-surveys-faqs)
+    * [Awards](/business/awards)
+    * [Brand Licensing](/business/jd-power-brand-licensing)
+    * [Insights Library](/business/resources)
+    * [Press Releases](/business/pressroom)
+  * [About Us](/business/about-us)
+    * [Who We Are](/business/about-us)
+    * [Careers](/business/careers?cache=786)
+    * [Events](/business/events)
+    * [Support](/business/jd-power-solutions-client-support)
+    * [Speakers](https://hub.jdpower.com/j.d.-power-speakers-bureau)
+    * [Contact](/business/contact-jd-power)
+  * [For Vehicle Shoppers](https://www.jdpower.com/consumer-resources)
+    * [Car Values and Pricing](https://www.jdpower.com/consumer-resources)
+    * [Shop Cars for Sale](https://www.jdpower.com/cars-for-sale)
+    * [Best Cars and Trucks by Ratings](https://www.jdpower.com/cars/rankings)
+  * Log In
+    * [Darwin FI Login](https://fi.darwinautomotive.com/Authentication/Login)
+    * [PowerSource](https://powersource.jdpower.com/login.aspx?ReturnUrl=/)
+    * [Values Online](https://extapps.jdpowervalues.com/valuesonline)
+    * [ChromeData](https://inventorycc.com/icc/Login/Login)
+    * [Data Updates](http://update.chromedata.com/update/index.do)
+  * [Search](/business/search)
+  * [Global Site](https://www.jdpower.com/business)
+    * [Canada](https://canada.jdpower.com/)
+    * [China](https://china.jdpower.com/)
+    * [Europe](https://www.autovista.com/)
+    * [Japan](https://japan.jdpower.com/)
+    * [Mexico](https://mexico.jdpower.com/)
+
+
+
+Menu
+
+[ ![Home](/themes/custom/themekit/logo.svg) ](/business)
+
+## Top Level Insurance
+
+  * Solutions 
+    * Close Submenu Solutions 
+    * Solutions 
+      * Column
+        * [Automotive](/business/automotive)
+          * [For OEMs](/business/oem)
+          * [For Dealers](/business/dealer)
+          * [Benchmarks](/business/automotive-benchmarks-insights-awards)
+          * [Data & Analytics](/business/data-and-analytics)
+          * [Software & Technology](/business/automotive-software-technology)
+          * [Digital Marketing](/business/automotive_digital_marketing)
+          * [Consulting](/business/automotive-consulting)
+          * [Awards & Licensing](/business/jd-power-automotive-awards)
+          * [Insights & Press Releases](/business/automotive-insights)
+      * Column
+        * [Financial Services](/business/financial-services)
+          * [Benchmarks](/business/financial-services)
+            * [ > Banking](/business/banking-research-data-and-analytics)
+            * [ > Wealth](/business/wealth-management-data-and-analytics)
+            * [ > Payments](/business/payments-data-and-analytics)
+            * [ > Lending](/business/lending-research-data-and-analytics)
+          * [Churn Data & Analytics](/business/financial-services-churn-data-analytics)
+          * [Customer Experience Improvement](/business/financial-services-customer-experience-improvement)
+          * [Consulting](/business/financial-services-consulting)
+          * [Awards & Licensing](/business/jd-power-financial-services-awards)
+          * [Insights & Press Releases](/business/financial-services-insights "Leader in the Voice of the Customer Research")
+      * Column
+        * [Insurance](/business/insurance)
+          * [Benchmarks](/business/insurance-benchmarks-custom-research)
+            * [ > P&C](/business/insurance-benchmarks-custom-research)
+            * [ > Life Insurance](/business/life-insurance-benchmarking-research-analytics)
+          * [Data & Analytics](/business/insurance-data-analytics)
+          * [Customer Experience Improvement](/business/insurance-customer-experience-improvement)
+          * [Consulting](/business/insurance-consulting)
+          * [Awards & Licensing](/business/jd-power-insurance-awards)
+          * [Insights & Press Releases](https://hub.jdpower.com/insurance-intelligence-library)
+        * [View By Industry](/business/industries)
+
+
+
+## Header Menu
+
+  * [Industries](/business/industries)
+    * [Automotive](/business/automotive)
+      * [ > OEM](/business/oem)
+      * [ > Dealer](/business/dealer)
+    * [Financial Services](/business/financial-services)
+    * [Insurance](/business/insurance)
+    * [Utilities](/business/utilities)
+    * [Healthcare](/business/healthcare)
+    * [Home & Retail](/business/home)
+    * [Travel & Hospitality](/business/travel-and-hospitality)
+    * [Tech, Media & Telecom](/business/technology-media-and-telecom)
+    * [Customer Service Solutions](/business/customer-service-solutions)
+  * [Insights](/business/pressroom)
+    * [Syndicated Studies](/business/syndicated-surveys-faqs)
+    * [Awards](/business/awards)
+    * [Brand Licensing](/business/jd-power-brand-licensing)
+    * [Insights Library](/business/resources)
+    * [Press Releases](/business/pressroom)
+  * [About Us](/business/about-us)
+    * [Who We Are](/business/about-us)
+    * [Careers](/business/careers?cache=786)
+    * [Events](/business/events)
+    * [Support](/business/jd-power-solutions-client-support)
+    * [Speakers](https://hub.jdpower.com/j.d.-power-speakers-bureau)
+    * [Contact](/business/contact-jd-power)
+  * [For Vehicle Shoppers](https://www.jdpower.com/consumer-resources)
+    * [Car Values and Pricing](https://www.jdpower.com/consumer-resources)
+    * [Shop Cars for Sale](https://www.jdpower.com/cars-for-sale)
+    * [Best Cars and Trucks by Ratings](https://www.jdpower.com/cars/rankings)
+  * Log In
+    * [Darwin FI Login](https://fi.darwinautomotive.com/Authentication/Login)
+    * [PowerSource](https://powersource.jdpower.com/login.aspx?ReturnUrl=/)
+    * [Values Online](https://extapps.jdpowervalues.com/valuesonline)
+    * [ChromeData](https://inventorycc.com/icc/Login/Login)
+    * [Data Updates](http://update.chromedata.com/update/index.do)
+  * [Search](/business/search)
+  * [Global Site](https://www.jdpower.com/business)
+    * [Canada](https://canada.jdpower.com/)
+    * [China](https://china.jdpower.com/)
+    * [Europe](https://www.autovista.com/)
+    * [Japan](https://japan.jdpower.com/)
+    * [Mexico](https://mexico.jdpower.com/)
+
+
+
+Press Release
+
+#  **Public Charging Issues May Short-Circuit EV Growth, JD Power Finds**
+
+_Volta, Tesla Supercharger Rank Highest in Respective Segments_
+
+16 August 2023
+
+[Download Press Release](/sites/default/files/file/2023-08/2023094%20U.S.%20EVX%20Public%20Charging.pdf "2023094 U.S. EVX Public Charging.pdf")
+
+**TROY, Mich.: 16 Aug. 2023** — While automakers continue to introduce new electric vehicles (EVs) and experience growth in market share, the beleaguered public vehicle charging infrastructure has not kept pace. If anything, it is falling further behind. The recent move to open Tesla Superchargers to non-Tesla owners could improve the situation, but such effort might not be the answer that some suggest, as overall satisfaction continues to decline, according to the JD Power 2023 U.S. Electric Vehicle Experience (EVX) Public Charging Study,SM released today.
+
+Despite the increase in public charging stations across the United States, customer satisfaction with public Level 2 charging has declined to 617 (on a 1,000-point scale), 16 points lower than a year ago and the lowest level since the study began in 2021. Though purported to be the wave of the future, satisfaction with DC (direct current) fast chargers has declined even further, dropping 20 points to 654. More troubling is that satisfaction in both charging station segments has declined in nearly every attribute measured in the study. Since consumer skepticism regarding public charging availability is the primary reason vehicle shoppers reject EVs, this performance could prove to be a further hindrance to EV acceptance.
+
+"The declining customer satisfaction scores for public charging should be concerning to automakers and, more broadly, to public charging stakeholders," said **Brent Gruber, executive director of the EV practice at JD Power**. "The availability of public charging stations is still a critical obstacle, but it isn't the only one. EV owners continue to have issues with many aspects of public charging, as the cost and speed of charging and the availability of things to do while waiting for their vehicle to charge are the least satisfying aspects. At the same time, the reliability of public chargers continues to be a problem. The situation is stuck at a level where one of every five visits ends without charging, the majority of which are due to station outages."
+
+Tesla owners are relatively satisfied with the Tesla Supercharger network (745), but when they go outside the network to use other public charging options, satisfaction declines by nearly 200 points (550). “With greater adoption of the North American Charging Standard (NACS) pioneered by Tesla, it may provide a boost in fast-charging satisfaction among owners of EVs from other brands as they begin to use Tesla’s Supercharger stations,” Gruber said. “We’re monitoring whether the use of Tesla Superchargers by non-Tesla owners will affect satisfaction, but the move does help address charger scarcity and offer access to industry-leading reliable chargers. It’s just too early to tell if it can reach the satisfaction levels of Tesla owners who are already part of that fully integrated Tesla ecosystem.”
+
+Following are key findings of the 2023 study:
+
+  * **Satisfaction with charging speed declines:** EV owners are increasingly dissatisfied with the amount of time it takes to charge their vehicles. The attribute for speed of charging has the most significant negative effect on overall Level 2 satisfaction, decreasing 36 points year over year to 455. Interestingly, those using DC fast chargers don’t fare much better as satisfaction with the speed of charging declines 30 points to 588.
+  * **Public chargers must be placed in appropriate locations:** The reasons EV owners cite for choosing a Level 2 or a DC fast charger and the time they spend at the charger clearly indicate that public chargers should be located where they will most effectively serve their customers. Convenience is desired by both Level 2 and DC fast charger users, but DC fast charger users indicate a planned road trip is also a key reason for selection. DC fast charger users spend approximately 30 minutes charging their vehicle, preferring to get back on the road as soon as possible. “The data suggests that DC chargers—which charge faster—should be located along travel routes, while Level 2 chargers—essentially used for convenience charging—should be easily accessible near places where EV owners may already be visiting such as retail venues and entertainment venues,” Gruber said.
+  * **Non-charge visits remain an issue, and results differ by geographic location** : The study finds that 20% of all users say they visited a charger but did not charge their vehicle. Reasons range from the charger being inoperable to long lines to use the charger. EV owners in the Miami-Port St. Lucie-Ft. Lauderdale Combined Statistical Area (CSA) had the worst experience in this regard, with 35% of visits failing to result in charging. The CSAs in Seattle-Tacoma, Denver-Aurora and Dallas-Ft. Worth each had 29% of visits failing to result in a charge. The Cleveland-Akron-Canton CSA had the lowest percentage of failed visits with a charging failure rate of 12%.
+
+
+
+"The results of this year's study should be very concerning to all those involved in the transition from gas-powered vehicles to electric vehicles," Gruber said. “Although the majority of EV charging occurs at home, public charging needs to provide a much better experience across the board—not just for the users of today, but also to alleviate the concerns of skeptical future customers. A lot of work is underway to address these issues but there is certainly much more work to be done.”
+
+## **Study Rankings**
+
+**Volta** ranks highest among Level 2 charging stations, with a score of 665. **Tesla Destination** (661) ranks second and **ChargePoint** (618) ranks third.
+
+**Tesla Supercharger** ranks highest among DC fast chargers for a third consecutive year, with a score of 739. It is the only DC fast charger brand to rank above segment average.
+
+The study, now in its third year, measures EV owners’ satisfaction with two types of public charge point operators: Level 2 charging stations and DC fast charger stations. Satisfaction is measured across 10 factors (in order of importance): ease of charging; speed of charging; physical condition of charging station; availability of chargers; convenience of this location; things to do while charging; how safe you feel at this location; ease of finding this location; cost of charging; and ease of payment.
+
+The 2023 U.S. Electric Vehicle Experience (EVX) Public Charging Study is driven by a collaboration with PlugShare, the leading EV driver app maker and research firm. The study examines consumer attitudes, behaviors and satisfaction, setting the standard for benchmarking the overall experience of public EV charging. Respondents included 15,079 owners of battery electric vehicles (BEVs) and plug-in hybrid electric vehicles (PHEVs). The study was fielded from January through June 2023.
+
+For more information about the U.S. Electric Vehicle Experience (EVX) Public Charging Study, visit <https://www.jdpower.com/business/automotive/electric-vehicle-experience-evx-public-charging-study>.
+
+**About JD Power**  
+**JD Power**  is a global leader in consumer insights, advisory services and data and analytics. A pioneer in the use of big data, artificial intelligence (AI) and algorithmic modeling capabilities to understand consumer behavior, JD Power has been delivering incisive industry intelligence on customer interactions with brands and products for more than 50 years. The world's leading businesses across major industries rely on JD Power to guide their customer-facing strategies.
+
+JD Power has offices in North America, Europe and Asia Pacific. To learn more about the company’s business offerings, visit [JDPower.com/business](https://www.jdpower.com/business). The JD Power auto shopping tool can be found at [JDPower.com](https://www.jdpower.com/).
+
+**About PlugShare**  
+Based in El Segundo, Calif., PlugShare maintains the most comprehensive census of EV infrastructure in the world. They make the PlugShare app for iOS, Android and the Web, the most popular EV driver app globally, in use by most drivers in North America and over one million EV drivers worldwide. PlugShare also provides sophisticated data tools, reports, custom consulting and comprehensive research on EVs for automakers, utilities, charging networks, government and the rest of the EV industry. It operates the world’s largest EV driver survey research panel, PlugInsights, now with over 63,000 members.
+
+**Media Relations Contacts**  
+Geno Effler, JD Power; West Coast; 714-621-6224; [[email protected]](/cdn-cgi/l/email-protection#79141c1d1018570b1c15180d1016170a39131d0918571a1614)  
+Shane Smith; East Coast; 424-903-3665; [[email protected]](/cdn-cgi/l/email-protection#8af9f9e7e3fee2cafaebe9e3ece3e9e9e5e7e7ffe4e3e9ebfee3e5e4f9edf8e5fffaa4e9e5e7)
+
+**About JD Power and Advertising/Promotional Rules:**  <http://www.jdpower.com/business/about-us/press-release-info>
+
+![2023 U.S. Electric Vehicle Experience \(EVX\) Public Charging Study](/sites/default/files/styles/small/public/image/2023-08/2023094a.JPG?itok=E08BLuHO)
+
+![2023 U.S. Electric Vehicle Experience \(EVX\) Public Charging Study](/sites/default/files/styles/small/public/image/2023-08/2023094b.JPG?itok=VPTsF9YS)
+
+Media Contacts
+
+#### Geno Effler
+
+(714) 621-6224
+
+[[email protected]](/cdn-cgi/l/email-protection#462b23222f276834232a27322f292835062c2236276825292b)
+
+[ JD Power-GlobalData Forecast March 2026 26 March 2026 Automotive Read More  ](/business/press-releases/jd-power-globaldata-forecast-march-2026) [ 2026 Mexico Sales Satisfaction Index (SSI) Study 26 March 2026 Automotive Read More  ](/business/press-releases/2026-mexico-sales-satisfaction-index-ssi-study) [ 2026 U.S. Electric Vehicle Experience (EVX) Home Charging Study 24 March 2026 Automotive Read More  ](/business/press-releases/2026-us-electric-vehicle-experience-evx-home-charging-study)
+
+## Questions?
+
+Please direct all media inquiries to JD Power's Corporate Communications Department
+
+**To join the JD Power mailing list** , please fill out this [form](https://discover.jdpa.com/subscribe-marketing-communications). 
+
+**For all other inquiries,  **you can contact us [here](/business/contact-jd-power).
+
+**JD Power**  
+  
+Corporate Communications  
+  
+[[email protected]](/cdn-cgi/l/email-protection)
+
+## Footer menu
+
+  * [About Us](/business/about-us)
+  * [Careers](/business/careers)
+  * [Contact Us](/business/contact-jd-power)
+  * [Privacy Policy](https://www.jdpower.com/privacy)
+  * [Your Privacy Choices](https://www.jdpower.com/privacy/dsar)
+  * [Terms of Use](https://www.jdpower.com/Terms-of-Use)
+
+
+
+## Social
+
+  * [Twitter](https://twitter.com/JDPower)
+  * [Facebook](https://www.facebook.com/jdpower/)
+  * [LinkedIn](https://www.linkedin.com/company/jd-power-and-associates)
+  * [Instagram](https://www.instagram.com/jdpowerofficial)
+  * [YouTube](https://www.youtube.com/user/jdpowercorporate)
+
+
+
+©2026 J.D.Power. All Rights Reserved

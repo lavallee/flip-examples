@@ -1,0 +1,210 @@
+![U.S. Department of Energy | Office of Critical Minerals and Energy Innovation](/assets/eere-app-template-mea/logo-cmei-header-66178450.webp)
+
+[Alternative Fuels Data Center](/)
+
+[About](/about) | [Contacts](/contacts)
+
+____
+
+__
+
+__Menu
+
+[About](/about) | [Contacts](/contacts)
+
+  * Fuels & Vehicles __
+
+    * [Fuels & Vehicles](/fuels)
+    * [**Biodiesel**](/fuels/biodiesel) | [Diesel Vehicles](/vehicles/diesel)
+    * [**Electricity**](/fuels/electricity) | [Electric Vehicles](/vehicles/electric)
+    * [**Ethanol**](/fuels/ethanol) | [Flex Fuel Vehicles](/vehicles/flexible-fuel)
+    * [**Hydrogen**](/fuels/hydrogen) | [Fuel Cell Vehicles](/vehicles/fuel-cell)
+    * [**Natural Gas**](/fuels/natural-gas) | [Natural Gas Vehicles](/vehicles/natural-gas)
+    * [**Propane**](/fuels/propane) | [Propane Vehicles](/vehicles/propane)
+    * [**Renewable Diesel**](/fuels/renewable-diesel)
+    * [**Sustainable Aviation Fuel**](/fuels/sustainable-aviation-fuel)
+    * [**Emerging Fuels**](/fuels/emerging)
+    * [**Fuel Prices**](/fuels/prices)
+
+    * [ __Alternative Fuel & Advanced Vehicle Search ](/vehicles/search/)
+    * [ __Vehicle Cost Calculator](/calc/)
+
+  * Conserve Fuel __
+
+    * [Conserve Fuel](/conserve)
+    * [Idle Reduction](/conserve/idle-reduction-basics)
+    * [Parts & Equipment](/conserve/equipment)
+    * [Driving Behavior](/conserve/driving-behavior)
+    * [Fleet Rightsizing](/conserve/rightsizing)
+    * [System Efficiency](/conserve/system-efficiency)
+
+  * Station Locator __
+
+    * [Station Locator](/stations)
+    * [Find Stations](/stations)
+    * [Analyze Trends](/stations/trends)
+    * [Build Corridors](/stations/corridors)
+    * [Charging Networks](/stations/charging-networks)
+    * [About the Tool](/stations/about)
+
+  * Laws & Incentives __
+
+    * [Laws & Incentives](/laws)
+    * [Search](/laws/search)
+    * [Federal](/laws/fed_summary)
+    * [State](/laws/state)
+    * [Local Examples](/laws/local_examples)
+    * [Utility Incentives](/laws/utility-incentives)
+    * [Summary Tables](/laws/matrix)
+
+    * [ __Project Assistance & Funding Opportunities ](/project-assistance)
+
+  * More __
+
+    * [Maps & Data](/data)
+    * [Case Studies](/case)
+    * [Publications](/publications)
+    * [Tools](/tools)
+
+
+
+
+  * [Maps & Data](/data)
+  * [Case Studies](/case)
+  * [Publications](/publications)
+  * [Tools](/tools)
+
+
+
+  1. [AFDC](/)
+  2. [Fuels & Vehicles](/fuels)
+  3. [Electricity](/fuels/electricity)
+
+
+
+____More in this section
+
+  * [Electricity Basics](/fuels/electricity-basics)
+  * [Benefits & Considerations](/fuels/electricity-benefits)
+  * [Stations](/fuels/electricity-stations)
+    * [State & Local Infrastructure Planning](/fuels/electricity-infrastructure-planning)
+    * [Procurement & Installation](/fuels/electricity-infrastructure-development)
+    * [Operation & Maintenance](/fuels/electricity-infrastructure-maintenance-and-operation)
+    * [Charging at Home](/fuels/electricity-charging-home)
+    * [Charging for Multifamily Housing](/fuels/electricity-charging-multi)
+    * [Charging in Public](/fuels/electricity-charging-public)
+    * [Workplace Charging](/fuels/electricity-charging-workplace)
+    * [Charging Infrastructure Trends](/fuels/electricity-infrastructure-trends)
+  * [Vehicles](/vehicles/electric)
+  * [Laws & Incentives](/fuels/laws/ELEC)
+
+
+
+# Electric Vehicle Charging Infrastructure Trends
+
+The U.S. Department of Energy's [Alternative Fueling Station Locator](/stations/) contains information on public and private non-residential alternative fueling stations in the United States and Canada and currently tracks ethanol (E85), biodiesel, renewable diesel, compressed natural gas, electric vehicle (EV) charging, hydrogen, liquefied natural gas, and propane stations. Of these fuels, EV charging continues to experience rapidly changing technology and growing infrastructure.
+
+The quarterly reports on EV charging infrastructure trends from the Alternative Fueling Station Locator provide snapshots of the state of EV charging infrastructure in the United States. Using data from the Station Locator, these reports break down the growth of public and private non-residential charging infrastructure by charging level, network, and location. Additionally, beginning in the First Quarter 2023, these reports measure progress towards meeting the projected public charging needs cited in the [2030 National Charging Network: Estimating U.S. Light-Duty Demand for Electric Vehicle Charging Infrastructure](https://driveelectric.gov/files/2030-charging-network.pdf) report.
+
+These reports help transportation planners, policymakers, researchers, infrastructure developers, and other transportation stakeholders understand the rapidly changing landscape for EV charging.
+
+## Second Quarter 2024
+
+In Q2 of 2024, there was a 6.3% increase in the number of EV charging ports in the Station Locator, including a 6.5% increase in public ports and a 4.4% increase in private ports. DC fast charging ports increased by the greatest percentage (7.4%). The Northeast region had the largest increase in public charging in Q2 (13.2%), though California continues to lead the country in the number of available public EV charging ports.
+
+Read the [Second Quarter 2024 report](https://afdc.energy.gov/files/u/publication/electric_vehicle_charging_infrastructure_trends_second_quarter_2024.pdf).
+
+## First Quarter 2024
+
+In Q1 of 2024, there was a 4.6% increase in the number of EV charging ports in the Station Locator, including a 4.8% increase in public ports and a 3.2% increase in private ports. DC fast charging ports increased by the greatest percentage (8.2%). The Northeast region had the largest increase in public charging in Q1 (6.9%), though California continues to lead the country in the number of available public EV charging ports.
+
+Read the [First Quarter 2024 report](https://afdc.energy.gov/files/u/publication/electric_vehicle_charging_infrastructure_trends_first_quarter_2024.pdf).
+
+## Fourth Quarter 2023
+
+In Q4 of 2023, there was a 5.0% increase in the number of EV charging ports in the Station Locator, including a 5.2% increase in public ports and a 3.5% increase in private ports. DC fast charging ports increased by the greatest percentage (9.2%). The Southeast region had the largest increase in public charging in Q4 (7.8%), though California continues to lead the country in the number of available public EV charging ports.
+
+Read the [Fourth Quarter 2023 report](https://afdc.energy.gov/files/u/publication/electric_vehicle_charging_infrastructure_trends_fourth_quarter_2023.pdf).
+
+## Third Quarter 2023
+
+In Q3 of 2023, there was a 7.7% increase in the number of EV charging ports in the Station Locator, including an 8.4% increase in public ports and a 2.8% increase in private ports. Level 1 EV charging ports increased by the greatest percentage (15.5%). The Northwest region had the largest increase in public charging in Q3 (13.0%), though California continues to lead the country in the number of available public EV charging ports.
+
+Read the [Third Quarter 2023 report](https://afdc.energy.gov/files/u/publication/electric_vehicle_charging_infrastructure_trends_third_quarter_2023.pdf?4af909bc94).
+
+## Past Quarterly Reports
+
+  * [Second Quarter 2023](https://afdc.energy.gov/files/u/publication/electric_vehicle_charging_infrastructure_trends_second_quarter_2023.pdf)
+  * [First Quarter 2023](https://afdc.energy.gov/files/u/publication/electric_vehicle_charging_infrastructure_trends_first_quarter_2023.pdf)
+  * [Fourth Quarter 2022](https://afdc.energy.gov/files/u/publication/electric_vehicle_charging_infrastructure_trends_fourth_quarter_2022.pdf)
+  * [Third Quarter 2022](https://afdc.energy.gov/files/u/publication/electric_vehicle_charging_infrastructure_trends_third_quarter_2022.pdf)
+  * [Second Quarter 2022](https://afdc.energy.gov/files/u/publication/electric_vehicle_charging_infrastructure_trends_second_quarter_2022.pdf)
+  * [First Quarter 2022](https://afdc.energy.gov/files/u/publication/electric_vehicle_charging_infrastructure_trends_first_quarter_2022.pdf)
+  * [Fourth Quarter 2021](https://afdc.energy.gov/files/u/publication/electric_vehicle_charging_infrastructure_trends_fourth_quarter_2021.pdf)
+  * [Third Quarter 2021](https://afdc.energy.gov/files/u/publication/electric_vehicle_charging_infrastructure_trends_third_quarter_2021.pdf)
+  * [Second Quarter 2021](https://afdc.energy.gov/files/u/publication/electric_vehicle_charging_infrastructure_trends_second_quarter_2021.pdf)
+  * [First Quarter 2021](https://afdc.energy.gov/files/u/publication/electric_vehicle_charging_infrastructure_trends_first_quarter_2021.pdf)
+  * [Fourth Quarter 2020](https://afdc.energy.gov/files/u/publication/electric_vehicle_charging_infrastructure_trends_fourth_quarter_2020.pdf)
+  * [Third Quarter 2020](https://afdc.energy.gov/files/u/publication/electric_vehicle_charging_infrastructure_trends_third_quarter_2020.pdf)
+  * [Second Quarter 2020](https://afdc.energy.gov/files/u/publication/ev_charging_infastructure_trends.pdf)
+  * [First Quarter 2020](https://afdc.energy.gov/files/u/publication/electric_vehicle_infrastructure_trends_first_quarter_2020.pdf)
+
+
+
+[![TRS](/vite/assets/trs-DXiu77Hs.svg)](mailto:technicalresponse@icf.com)
+
+## Need project assistance?
+
+[Technical Response Service](mailto:technicalresponse@icf.com)
+
+[800-254-6735](tel:800-254-6735)
+
+  * [Fuels & Vehicles](/fuels/)
+  * [Station Locator](/stations)
+  * [Laws & Incentives](/laws)
+  * [Data Downloads](/data_download)
+  * [Developer APIs](https://developer.nlr.gov/docs/transportation)
+
+
+
+[![U.S. Department of Energy | Office of Critical Minerals and Energy Innovation](/assets/eere-app-template-mea/logo-cmei-header-66178450.webp)](https://www.energy.gov/cmei)
+
+The AFDC is a resource of the U.S. Department of Energy's [Transportation Technologies Office](https://energy.gov/eere/vehicles/technology-integration). 
+
+[![U.S. Department of Energy](/assets/eere-app-template-mea/logo-doe-ca91bb99.webp)](https://www.energy.gov)
+
+## Quick Links
+
+  * [Leadership & Offices](https://www.energy.gov/our-leadership-offices)
+  * [Mission](https://www.energy.gov/mission)
+  * [Contact Us](https://www.energy.gov/contact-us)
+  * [Careers](https://www.energy.gov/work-us-department-energy)
+
+
+
+## Resources
+
+  * [Budget & Performance](https://www.energy.gov/budget-performance)
+  * [Directives, Delegations, & Requirements](https://www.directives.doe.gov)
+  * [Freedom of Information Act (FOIA)](https://www.energy.gov/gc/freedom-information-act)
+  * [Inspector General](https://www.energy.gov/ig/office-inspector-general)
+  * [Privacy Program](https://www.energy.gov/cio/privacy-program)
+
+
+
+## Federal Government
+
+  * [USA.gov](https://www.usa.gov)
+  * [The White House](https://www.whitehouse.gov)
+
+
+
+  * [Open Gov](https://www.energy.gov/open-government)
+  * [Accessibility](https://www.energy.gov/cio/accessibility-standard-statement)
+  * [Privacy](https://www.energy.gov/about-us/web-policies/privacy)
+  * [Information Quality](https://www.energy.gov/cio/department-energy-information-quality-guidelines)
+  * [Web Policies](https://www.energy.gov/web-policies)
+  * [Vulnerability Disclosure Program](https://www.energy.gov/cio/articles/vulnerability-disclosure-policy)
+  * [Whistleblower Protection](https://www.energy.gov/whistleblower-protection-and-nondisclosure-agreements)
+
+

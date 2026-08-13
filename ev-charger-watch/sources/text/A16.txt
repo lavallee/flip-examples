@@ -1,0 +1,325 @@
+Site Feedback
+
+##### You are using an unsupported browser  ×
+
+You are using an unsupported browser. This web site is designed for the current versions of Microsoft Edge, Google Chrome, Mozilla Firefox, or Safari. 
+
+×
+
+### Site Feedback
+
+The Office of the Federal Register publishes documents on behalf of Federal agencies but does not have any authority over their programs. We recommend you directly contact the agency associated with the content in question. 
+
+* * *
+
+If you have comments or suggestions on how to improve the www.ecfr.gov website or have questions about using www.ecfr.gov, please choose the 'Website Feedback' button below. 
+
+[ Website Feedback ]()
+
+If you would like to comment on the current content, please use the 'Content Feedback' button below for instructions on contacting the issuing agency 
+
+[ Content Feedback ]()
+
+If you have questions for the Agency that issued the current document please contact the agency directly.
+
+×
+
+### Website Feedback
+
+* Your Name
+
+* Email
+
+Attachment
+
+* How can we help you?
+
+* I am requesting technical help or providing website feedback
+
+This contact form is only for website help or website suggestions. If you have questions or comments regarding a published document please contact the publishing agency. Comments or questions about document content can not be answered by OFR staff. Please do not provide confidential information or personal data. 
+
+  * ☰
+  *     * [ ](/)
+    * [ Home ](/)
+    * Browse 
+      * [ Titles](/titles)
+      * [ Agencies](/agencies)
+      * [ Incorporation by Reference](/incorporation-by-reference)
+      * [ Recent Updates](/issues)
+    * [ Search ](/search)
+    * [ Recent Changes ](/recent-changes)
+    * [ Corrections ](/corrections/2026)
+    * Reader Aids 
+      * [Reader Aids Home](/reader-aids)
+      * [Using the eCFR Point-in-Time System](/reader-aids/using-ecfr)
+      * [Understanding the eCFR](/reader-aids/understanding-the-ecfr)
+      * [Government Policy and OFR Procedures](/reader-aids/government-policy-and-ofr-procedures)
+      * [Developer Resources](/reader-aids/ecfr-developer-resources)
+      * [Recent Site Updates](/reader-aids/ecfr-recent-updates)
+    * My eCFR 
+      * [My Subscriptions](/my/subscriptions)
+      * [Sign Out](/sign_out)
+      * [Sign In / Sign Up](https://www.ecfr.gov/auth/sign_in?jwt=eyJhbGciOiJIUzI1NiJ9.eyJub3RpZmljYXRpb25zIjp7ImluZm8iOiJZb3Ugd2lsbCBiZSByZWRpcmVjdGVkIGJhY2sgdG8gdGhlIGVDRlIgYWZ0ZXIgeW91IGhhdmUgc2lnbmVkIGluIG9yIGNyZWF0ZWQgYW4gYWNjb3VudC4ifX0.-sYkHWfC02yb0CpuUqmPkxxnF0yzlNHaS5520hYIUy8&redirect_to=https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-680/section-680.116)
+    * # [eCFR](/ "eCFR Home")
+
+## The Electronic Code of Federal Regulations
+
+###### Enhanced Content :: FR Reference
+
+Enhanced content is provided to the user to provide additional context.
+
+###### Enhanced Content :: FR Reference
+
+#  Title 23 
+
+This content is from the eCFR and is authoritative but unofficial.
+
+Displaying title 23, up to date as of 8/11/2026. Title 23 was last amended 7/13/2026.
+
+view historical versions
+
+A [drafting site is available](https://drafting.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-680/section-680.116) for use when drafting amendatory language 
+
+[switch to drafting site](https://drafting.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-680/section-680.116)
+
+**Navigate by entering citations or phrases** (eg: 1 CFR 1.1 49 CFR 172.101 Organization and Purpose 1/1.1 Regulation Y FAR). 
+
+Choosing an item from citations and headings will bring you directly to the content. Choosing an item from full text search results will bring you to those results. Pressing enter in the search box will also bring you to search results. 
+
+Background and more details are available in the _[Search & Navigation](/reader-aids/using-ecfr/navigating-to-content-of-interest#search-navigation) _ guide. 
+
+    1. [Title 23 —Highways](/current/title-23)
+    2. [ Chapter I —Federal Highway Administration, Department of Transportation](/current/title-23/chapter-I)
+    3. [Subchapter G —Engineering and Traffic Operations](/current/title-23/chapter-I/subchapter-G)
+    4. [Part 680 —National Electric Vehicle Infrastructure Standards and Requirements](/current/title-23/chapter-I/subchapter-G/part-680?toc=1)
+    5. § 680.116 
+
+    * [Previous](/current/title-23/chapter-I/subchapter-G/part-680/section-680.114)
+    * [Next](/current/title-23/chapter-I/subchapter-G/part-680/section-680.118)
+    * Top
+
+    *     * Table of Contents
+
+###### Enhanced Content - Table of Contents
+
+The in-page Table of Contents is available only when multiple sections are being viewed. 
+
+Use the navigation links in the gray bar above to view the table of contents that this content belongs to. 
+
+###### Enhanced Content - Table of Contents
+
+    * Details
+
+###### Enhanced Content - Details
+
+URL
+     https://www.ecfr.gov/current/title-23/part-680/section-680.116 
+Citation
+     23 CFR 680.116 
+Agency 
+    Federal Highway Administration, Department of Transportation
+
+* * *
+
+[Part 680](/current/title-23/part-680)
+
+#### Authority:
+
+[23 U.S.C. 109](https://www.govinfo.gov/link/uscode/23/109), [23 U.S.C. 315](https://www.govinfo.gov/link/uscode/23/315); [Pub. L. 117-58](https://www.govinfo.gov/link/plaw/117/public/58), title VIII of division J. 
+
+#### Source:
+
+[88 FR 12752](https://www.federalregister.gov/citation/88-FR-12752), Feb. 28, 2023, unless otherwise noted. 
+
+###### Enhanced Content - Details
+
+    * Print/PDF
+
+###### Enhanced Content - Print
+
+Generate PDF
+
+This content is from the eCFR and may include recent changes applied to the CFR. The official, published CFR, is updated annually and available below under "Published Edition". You can learn more about the process [here](https://www.govinfo.gov/help/cfr#about). 
+
+###### Enhanced Content - Print
+
+    * Display Options
+
+###### Enhanced Content - Display Options
+
+###### Enhanced Content - Display Options
+
+    * Subscribe
+
+###### Enhanced Content - Subscribe
+
+**Subscribe to:** 23 CFR 680.116
+
+Via Email:
+
+###### Enhanced Content - Subscribe
+
+    *     * Timeline
+
+###### Enhanced Content - Timeline
+
+###### Enhanced Content - Timeline
+
+    * Go to Date
+
+###### Enhanced Content - Go to Date
+
+Date
+
+###### Enhanced Content - Go to Date
+
+    * Compare Dates
+
+###### Enhanced Content - Compare Dates
+
+Compare
+
+to
+
+Show changes as:red/greenpurple/orange
+
+Show strike-through for removed contentyesno
+
+###### Enhanced Content - Compare Dates
+
+    *     * Published Edition
+
+###### Enhanced Content - Published Edition
+
+View the most recent official publication: 
+
+      * [View Title 23 on govinfo.gov](https://www.govinfo.gov/app/collection/cfr/2026)
+      * [View the PDF for 23 CFR 680.116](https://www.govinfo.gov/link/cfr/23/680?link-type=pdf&sectionnum=116&year=mostrecent)
+
+These links go to the official, published CFR, which is updated annually. As a result, it may not include the most recent changes applied to the CFR. [Learn more](https://www.govinfo.gov/help/cfr#about). 
+
+###### Enhanced Content - Published Edition
+
+    *     * Developer Tools
+
+###### Enhanced Content - Developer Tools
+
+  
+  
+
+
+Information and documentation can be found in our [developer resources](/reader-aids/ecfr-developer-resources). 
+
+###### Enhanced Content - Developer Tools
+
+###### eCFR Content
+
+The _Code of Federal Regulations_ (CFR) is the official legal print publication containing the codification of the general and permanent rules published in the _Federal Register_ by the departments and agencies of the Federal Government. The Electronic Code of Federal Regulations (eCFR) is a continuously updated online version of the CFR. It is not an official legal edition of the CFR.
+
+[Learn more](/reader-aids/understanding-the-ecfr/what-is-the-ecfr) about the eCFR, its status, and the editorial process.
+
+#### § 680.116 Information on publicly available electric vehicle charging infrastructure locations, pricing, real time availability, and accessibility through mapping.
+
+(a) _Communication of price._
+
+(1) The price for charging must be displayed prior to initiating a charging transaction and be based on the price for electricity to charge in $/kWh. If the price for charging is not currently based on the price for electricity to charge an Electric Vehicle in $/kWh, the requirements of this subparagraph must be satisfied within one year from February 28, 2023.
+
+(2) The price for charging displayed and communicated via the charging network must be the real-time price (_i.e.,_ price at that moment in time). The price at the start of the session cannot change during the session.
+
+(3) Price structure including any other fees in addition to the price for electricity to charge must be clearly displayed and explained.
+
+(b) _Minimum uptime._ States or other direct recipients must ensure that each charging port has an average annual uptime of greater than 97%.
+
+(1) A charging port is considered “up” when its hardware and software are both online and available for use, or in use, and the charging port successfully dispenses electricity in accordance with requirements for minimum power level (see [§ 680.106(d)](/current/title-23/section-680.106#p-680.106\(d\))).
+
+(2) Charging port uptime must be calculated on a monthly basis for the previous twelve months.
+
+(3) Charging port uptime percentage must be calculated using the following equation:
+
+µ = ((525,600−(T_outage−T_excluded))/525,600) × 100 
+
+where: 
+
+µ = port uptime percentage, 
+
+T_outage = total minutes of outage in previous year, and 
+
+T_excluded = total minutes of outage in previous year caused by the following reasons outside the charging station operator's control, provided that the charging station operator can demonstrate that the charging port would otherwise be operational: electric utility service interruptions, failure to charge or meet the EV charging customer's expectation for power delivery due to the fault of the vehicle, scheduled maintenance, vandalism, or natural disasters. Also excluded are hours outside of the identified hours of operation of the charging station.
+
+(c) _Third-party data sharing._ States or other direct recipients must ensure that the following data fields are made available, free of charge, to third-party software developers, via application programming interface:
+
+(1) Unique charging station name or identifier;
+
+(2) Address (street address, city, State, and zip code) of the property where the charging station is located;
+
+(3) Geographic coordinates in decimal degrees of exact charging station location;
+
+(4) Charging station operator name;
+
+(5) Charging network provider name;
+
+(6) Charging station status (operational, under construction, planned, or decommissioned);
+
+(7) Charging station access information:
+
+(i) Charging station access type (public or limited to commercial vehicles);
+
+(ii) Charging station access days/times (hours of operation for the charging station);
+
+(8) Charging port information:
+
+(i) Number of charging ports;
+
+(ii) Unique port identifier;
+
+(iii) Connector types available by port;
+
+(iv) Charging level by port (DCFC, AC Level 2, etc.);
+
+(v) Power delivery rating in kilowatts by port;
+
+(vi) Accessibility by vehicle with trailer (pull-through stall) by port (yes/no);
+
+(vii) Real-time status by port in terms defined by Open Charge Point Interface 2.2.1;
+
+(9) Pricing and payment information:
+
+(i) Pricing structure;
+
+(ii) Real-time price to charge at each charging port, in terms defined by Open Charge Point Interface 2.2.1; and
+
+(iii) Payment methods accepted at charging station.
+
+###### eCFR Content
+
+## Pages
+
+    * [Home](/)
+    * [Titles](/)
+    * [Search](/search)
+    * [Recent Changes](/recent-changes)
+    * [Corrections](/corrections)
+
+## Reader Aids
+
+    * [Using the eCFR Point-in-Time System](https://www.ecfr.gov/reader-aids/using-ecfr)
+    * [Understanding the eCFR](https://www.ecfr.gov/reader-aids/understanding-the-ecfr)
+    * [Government Policy and OFR Procedures](https://www.ecfr.gov/reader-aids/government-policy-and-ofr-procedures)
+    * [Developer Resources](https://www.ecfr.gov/reader-aids/ecfr-developer-resources)
+    * [Recent Site Updates](https://www.ecfr.gov/reader-aids/ecfr-recent-updates)
+
+## Information
+
+    * [About This Site](/reader-aids/government-policy-and-ofr-procedures/about-this-site)
+    * [Legal Status](/reader-aids/government-policy-and-ofr-procedures/about-this-site#legal-status)
+    * [Privacy](/reader-aids/government-policy-and-ofr-procedures/privacy)
+    * [Accessibility](/reader-aids/government-policy-and-ofr-procedures/accessibility)
+    * [FOIA](/reader-aids/government-policy-and-ofr-procedures/foia)
+    * [No Fear Act](https://www.archives.gov/eeo/policy/no-fear-notice.html)
+    * [Continuity Information](https://www.archives.gov/federal-register/contact.html#coop)
+
+## My eCFR
+
+    * [My Subscriptions](/my/subscriptions)
+    * [Sign In / Sign Up](https://www.ecfr.gov/auth/sign_in?jwt=eyJhbGciOiJIUzI1NiJ9.eyJub3RpZmljYXRpb25zIjp7ImluZm8iOiJZb3Ugd2lsbCBiZSByZWRpcmVjdGVkIGJhY2sgdG8gdGhlIGVDRlIgYWZ0ZXIgeW91IGhhdmUgc2lnbmVkIGluIG9yIGNyZWF0ZWQgYW4gYWNjb3VudC4ifX0.-sYkHWfC02yb0CpuUqmPkxxnF0yzlNHaS5520hYIUy8&redirect_to=https://www.ecfr.gov/current/title-23/chapter-I/subchapter-G/part-680/section-680.116)
+  *[*]: required

@@ -1,0 +1,632 @@
+Skip to main content 
+
+![](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/us_flag.svg)
+
+An official website of the United States government 
+
+Here's how you know
+
+Here's how you know
+
+![](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/icon-dot-gov.svg)
+
+**Official websites use .gov**   
+A **.gov** website belongs to an official government organization in the United States. 
+
+![](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/icon-https.svg)
+
+**Secure .gov websites use HTTPS**   
+A **lock** (  Lock Locked padlock icon  ) or **https://** means you've safely connected to the .gov website. Share sensitive information only on official, secure websites. 
+
+[ ![NCBI home page](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/ncbi-logos/nih-nlm-ncbi--white.svg) ](https://www.ncbi.nlm.nih.gov/)
+
+![](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/search.svg) Search 
+
+![](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/person.svg) Log in ![](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/expand_less.svg) ![](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/expand_more.svg)
+
+  * [ Dashboard ](https://www.ncbi.nlm.nih.gov/myncbi/)
+  * [ Publications ](https://www.ncbi.nlm.nih.gov/myncbi/collections/bibliography/)
+  * [ Account settings ](https://www.ncbi.nlm.nih.gov/account/settings/)
+  * Log out 
+
+
+
+Search…  Search NCBI 
+
+Primary site navigation 
+
+![Close](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/close.svg) Search  ![Search](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0Ij48cGF0aCBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTE1LjUgMTRoLS43OWwtLjI4LS4yN0E2LjQ3MSA2LjQ3MSAwIDAgMCAxNiA5LjUgNi41IDYuNSAwIDEgMCA5LjUgMTZjMS42MSAwIDMuMDktLjU5IDQuMjMtMS41N2wuMjcuMjh2Ljc5bDUgNC45OUwyMC40OSAxOWwtNC45OS01em0tNiAwQzcuMDEgMTQgNSAxMS45OSA1IDkuNVM3LjAxIDUgOS41IDUgMTQgNy4wMSAxNCA5LjUgMTEuOTkgMTQgOS41IDE0eiIvPjwvc3ZnPg==)
+
+Logged in as: ****
+
+  * [ Dashboard ](https://www.ncbi.nlm.nih.gov/myncbi/)
+  * [ Publications ](https://www.ncbi.nlm.nih.gov/myncbi/collections/bibliography/)
+  * [ Account settings ](https://www.ncbi.nlm.nih.gov/account/settings/)
+
+
+
+Log in 
+
+[](/ "Home")
+
+![PMC search open icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/search.svg) ![PMC search close ison](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/close.svg)
+
+Search PMC Full-Text Archive Search in PMC ![Search](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons-bg/search--white.svg)
+
+  * [ Journal List ](/journals/)
+  * [ User Guide ](/about/userguide/)
+
+
+
+  * ![Open resources icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/more_vert.svg)
+  * [ ![View on publisher site icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/launch.svg) ](https://doi.org/10.1001/jamainternmed.2019.0899 "View on publisher site")
+  * ![Collections icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/action-bookmark-full.svg) ![Collections icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/action-bookmark-empty.svg)
+  * ![Cite icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/format_quote.svg)
+  * ![Show article permalink icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/share.svg)
+
+## PERMALINK
+
+![Copy icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/content_copy.svg) Copy
+
+
+
+
+![Open article navigation icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/list.svg)
+
+As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with, the contents by NLM or the National Institutes of Health.  
+Learn more: [PMC Disclaimer](/about/disclaimer/) | [ PMC Copyright Notice ](/about/copyright/)
+
+![JAMA Network logo](https://cdn.ncbi.nlm.nih.gov/pmc/banners/logo-jamasd.png)
+
+JAMA Intern Med
+
+. 2019 May 29;179(8):1105–1112. doi: [10.1001/jamainternmed.2019.0899](https://doi.org/10.1001/jamainternmed.2019.0899)
+
+  * [Search in PMC](https://pmc.ncbi.nlm.nih.gov/search/?term="JAMA%20Intern%20Med"\[jour\])
+  * [Search in PubMed](https://pubmed.ncbi.nlm.nih.gov/?term="JAMA%20Intern%20Med"\[jour\])
+  * [View in NLM Catalog](https://www.ncbi.nlm.nih.gov/nlmcatalog?term="JAMA%20Intern%20Med"\[Title%20Abbreviation\])
+  * [Add to search](?term="JAMA%20Intern%20Med"\[jour\])
+
+
+
+# Association of Step Volume and Intensity With All-Cause Mortality in Older Women
+
+[I-Min Lee](https://pubmed.ncbi.nlm.nih.gov/?term="Lee%20IM"\[Author\])
+
+###  I-Min Lee, MBBS, ScD
+
+1Division of Preventive Medicine, Brigham and Women’s Hospital, Harvard Medical School, Boston, Massachusetts
+
+2Department of Epidemiology, Harvard T.H. Chan School of Public Health, Boston, Massachusetts
+
+Find articles by [I-Min Lee](https://pubmed.ncbi.nlm.nih.gov/?term="Lee%20IM"\[Author\])
+
+1,2,✉, [Eric J Shiroma](https://pubmed.ncbi.nlm.nih.gov/?term="Shiroma%20EJ"\[Author\])
+
+###  Eric J Shiroma, ScD
+
+3Laboratory of Epidemiology and Population Science, National Institute on Aging, Baltimore, Maryland
+
+Find articles by [Eric J Shiroma](https://pubmed.ncbi.nlm.nih.gov/?term="Shiroma%20EJ"\[Author\])
+
+3, [Masamitsu Kamada](https://pubmed.ncbi.nlm.nih.gov/?term="Kamada%20M"\[Author\])
+
+###  Masamitsu Kamada, PhD
+
+4Department of Health and Social Behavior, School of Public Health, Graduate School of Medicine, The University of Tokyo, Tokyo, Japan
+
+Find articles by [Masamitsu Kamada](https://pubmed.ncbi.nlm.nih.gov/?term="Kamada%20M"\[Author\])
+
+4, [David R Bassett](https://pubmed.ncbi.nlm.nih.gov/?term="Bassett%20DR"\[Author\])
+
+###  David R Bassett, PhD
+
+5Department of Kinesiology, Recreation, and Sport Studies, University of Tennessee, Knoxville
+
+Find articles by [David R Bassett](https://pubmed.ncbi.nlm.nih.gov/?term="Bassett%20DR"\[Author\])
+
+5, [Charles E Matthews](https://pubmed.ncbi.nlm.nih.gov/?term="Matthews%20CE"\[Author\])
+
+###  Charles E Matthews, PhD
+
+6Metabolic Epidemiology Branch, Division of Cancer Epidemiology and Genetics, National Cancer Institute, Bethesda, Maryland
+
+Find articles by [Charles E Matthews](https://pubmed.ncbi.nlm.nih.gov/?term="Matthews%20CE"\[Author\])
+
+6, [Julie E Buring](https://pubmed.ncbi.nlm.nih.gov/?term="Buring%20JE"\[Author\])
+
+###  Julie E Buring, ScD
+
+1Division of Preventive Medicine, Brigham and Women’s Hospital, Harvard Medical School, Boston, Massachusetts
+
+2Department of Epidemiology, Harvard T.H. Chan School of Public Health, Boston, Massachusetts
+
+Find articles by [Julie E Buring](https://pubmed.ncbi.nlm.nih.gov/?term="Buring%20JE"\[Author\])
+
+1,2
+
+  * Author information
+  * Article notes
+  * Copyright and License information
+
+
+
+1Division of Preventive Medicine, Brigham and Women’s Hospital, Harvard Medical School, Boston, Massachusetts
+
+2Department of Epidemiology, Harvard T.H. Chan School of Public Health, Boston, Massachusetts
+
+3Laboratory of Epidemiology and Population Science, National Institute on Aging, Baltimore, Maryland
+
+4Department of Health and Social Behavior, School of Public Health, Graduate School of Medicine, The University of Tokyo, Tokyo, Japan
+
+5Department of Kinesiology, Recreation, and Sport Studies, University of Tennessee, Knoxville
+
+6Metabolic Epidemiology Branch, Division of Cancer Epidemiology and Genetics, National Cancer Institute, Bethesda, Maryland
+
+**Accepted for Publication:** February 25, 2019.
+
+✉
+
+**Corresponding Author:** I-Min Lee, MBBS, ScD, Brigham and Women’s Hospital, Harvard Medical School, 900 Commonwealth Ave E, Boston, MA 02215 (ilee@rics.bwh.harvard.edu).
+
+**Published Online:** May 29, 2019. doi:[10.1001/jamainternmed.2019.0899](https://doi.org/10.1001/jamainternmed.2019.0899)
+
+**Author Contributions:** Drs Lee and Shiroma had full access to all of the data in the study and take responsibility for the integrity of the data and the accuracy of the data analysis.
+
+_Study concept and design:_ Lee, Shiroma, Matthews.
+
+_Acquisition, analysis, or interpretation of data:_ Lee, Shiroma, Kamada, Bassett, Buring.
+
+_Drafting of the manuscript:_ Lee, Shiroma.
+
+_Critical revision of the manuscript for important intellectual content:_ Lee, Kamada, Bassett, Matthews, Buring.
+
+_Statistical analysis:_ Lee, Shiroma.
+
+_Obtained funding:_ Lee.
+
+_Administrative, technical, or material support:_ Lee, Shiroma, Kamada, Bassett.
+
+_Study supervision:_ Lee.
+
+**Conflict of Interest Disclosures:** Dr Lee reports receiving grants from the National Institutes of Health during the conduct of the study. Dr Bassett reports receiving personal and travel fees from ActiGraph outside of the submitted work and is a member of its Scientific Advisory Board; the device used in this study was selected in 2009, prior to his involvement in the study. Dr Buring reports receiving grants from the National Institutes of Health during the conduct of the study. Dr Shiroma reports receiving support from the Intramural Research Program at the National Institute on Aging. Dr Matthews reports receiving support from the National Cancer Institute. No other disclosures are reported.
+
+**Funding/Support:** This research was supported by grants from the National Institutes of Health (CA154647, CA047988, CA182913, HL043851, HL080467, and HL099355).
+
+**Role of the Funder/Sponsor:** The sponsor, as well as ActiGraph Corp, had no involvement in the design and conduct of the study; collection, management, analysis, and interpretation of the data; preparation, review, or approval of the manuscript; and decision to submit the manuscript for publication.
+
+**Meeting Presentation:** This article was presented at the American College of Sports Medicine Annual Meeting; May 29, 2019; Orlando, Florida.
+
+**Additional Contributions:** We are grateful to the participants and staff of the Women’s Health Study, particularly Eunjung Kim, MS, for assistance with data set preparation. None of these individuals received any compensation for their contributions.
+
+✉
+
+Corresponding author.
+
+Received 2019 Jan 14; Accepted 2019 Feb 25; Issue date 2019 Aug.
+
+Copyright 2019 American Medical Association. All Rights Reserved.
+
+[PMC Copyright notice](/about/copyright/)
+
+PMCID: PMC6547157 PMID: [31141585](https://pubmed.ncbi.nlm.nih.gov/31141585/)
+
+See "[Association of Daily Step Count and Step Intensity With Mortality Among US Adults](/articles/PMC7093766/)" in _JAMA_ , volume 323 on page 1151.
+
+* * *
+
+This cohort study of 16 741 older women from the Women’s Health Study examines associations of number of steps per day and stepping intensity with all-cause mortality.
+
+## Key Points
+
+### Question
+
+Are increased numbers of steps per day associated with lower mortality rates among older women?
+
+### Findings
+
+In this cohort study of 16 741 women with a mean age of 72 years, steps per day were measured over 7 days. Women who averaged approximately 4400 steps/d had significantly lower mortality rates during a follow-up of 4.3 years compared with the least active women who took approximately 2700 steps/d; as more steps per day were accrued, mortality rates progressively decreased before leveling at approximately 7500 steps/d.
+
+### Meaning
+
+More steps taken per day are associated with lower mortality rates until approximately 7500 steps/d.
+
+## Abstract
+
+### Importance
+
+A goal of 10 000 steps/d is commonly believed by the public to be necessary for health, but this number has limited scientific basis. Additionally, it is unknown whether greater stepping intensity is associated with health benefits, independent of steps taken per day.
+
+### Objective
+
+To examine associations of number of steps per day and stepping intensity with all-cause mortality.
+
+### Design, Setting, and Participants
+
+This prospective cohort study included 18 289 US women from the Women’s Health Study who agreed to participate by wearing an accelerometer during waking hours for 7 days between 2011 and 2015. A total of 17 708 women wore and returned their devices; data were downloaded successfully from 17 466 devices. Of these women, 16 741 were compliant wearers (≥10 h/d of wear on ≥4 days) and included in the analyses, which took place between 2018 and 2019.
+
+### Exposures
+
+Steps per day and several measures of stepping intensity (ie, peak 1-minute cadence; peak 30-minute cadence; maximum 5-minute cadence; time spent at a stepping rate of ≥40 steps/min, reflecting purposeful steps).
+
+### Main Outcomes and Measures
+
+All-cause mortality.
+
+### Results
+
+Of the 16 741 women who met inclusion criteria, the mean (SD) age was 72.0 (5.7) years. Mean step count was 5499 per day, with 51.4%, 45.5%, and 3.1% of time spent at 0, 1 to 39 (incidental steps), and 40 steps/min or greater (purposeful steps), respectively. During a mean follow-up of 4.3 years, 504 women died. Median steps per day across low-to-high quartiles of distribution were 2718, 4363, 5905, and 8442, respectively. The corresponding quartile hazard ratios (HRs) associated with mortality and adjusted for potential confounders were 1.00 (reference), 0.59 (95% CI, 0.47-0.75), 0.54 (95% CI, 0.41-0.72), and 0.42 (95% CI, 0.30-0.60), respectively (_P_ < .01). In spline analysis, HRs were observed to decline progressively with higher mean steps per day until approximately 7500 steps/d, after which they leveled. For measures of stepping intensity, higher intensities were associated with significantly lower mortality rates; however, after adjusting for steps per day, all associations were attenuated, and most were no longer significant (highest vs lowest quartile for peak 1-minute cadence, HR = 0.87 [95% CI, 0.68-1.11]; peak 30-minute cadence, HR = 0.86 [95% CI, 0.65-1.13]; maximum 5-minute cadence, HR = 0.80 [95% CI, 0.62-1.05]; and time spent at a stepping rate of ≥40 steps/min, HR = 1.27 [95% CI, 0.96-1.68]; _P_ > .05).
+
+### Conclusions and Relevance
+
+Among older women, as few as approximately 4400 steps/d was significantly related to lower mortality rates compared with approximately 2700 steps/d. With more steps per day, mortality rates progressively decreased before leveling at approximately 7500 steps/d. Stepping intensity was not clearly related to lower mortality rates after accounting for total steps per day.
+
+## Introduction
+
+Wearable technologies, known as _wearables_ , that can track a person’s physical activity behavior are popular consumer items with more than 125 million units shipped worldwide in 2017.1 Such wearables, as well as smartphones, measure number of steps taken via an accelerometer within the device. Worldwide, the average number of steps accrued daily (measured by smartphones) is approximately 5000; in the United States it is 4800.2 A common goal of 10 000 steps/d has been perpetuated by the lay press and is often used as the default by software programs on wearables and smartphones.3,4 However, the origin of the goal of 10 000 steps per day is unclear. It likely derives from the trade name of a pedometer sold in 1965 by Yamasa Clock and Instrument Company in Japan called Manpo-kei, which translates to “10 000 steps meter” in Japanese.5,6
+
+There is limited information on how many daily steps are needed for health,7,8,9,10,11,12,13 particularly as related to clinical end points and mortality.14,15,16,17 Additionally, steps walked can be slow or fast, and it is unknown how stepping intensity is associated with health18 (though there are data on walking pace,19 a related but not identical concept20). An expert committee recently identified a critical gap in knowledge on the dose-response association of steps with health outcomes.18 The 2018 Physical Activity Guidelines Advisory Committee, in a scientific report underpinning the second edition of physical activity guidelines for Americans,18 explained why this information is important: “Steps are a basic unit of locomotion and as such, provide an easy-to-understand metric of ambulation.”18(p8) Furthermore, “…steps can be at light-, moderate-, and vigorous-intensity levels, providing a range of exertion choice to promote walking at all ages and for all levels of fitness. For these reasons, the measure of steps per day has the potential to significantly improve the translation of research findings into public health recommendations, policies, and programs.”18(p8)
+
+To provide information, we addressed 2 key questions using data from a cohort of approximately 18 000 women asked to wear an accelerometer for 7 days and followed for mortality: (1) How many steps per day are associated with lower mortality rates? and (2) For a given step volume (ie, number of steps per day), is the intensity of stepping related to mortality?
+
+## Methods
+
+### Study Participants
+
+Participants were included from the Women’s Health Study (WHS), a randomized trial evaluating the balance of risks and benefits of using low-dose aspirin and vitamin E for preventing cancer and cardiovascular disease (CVD) among 39 876 women 45 years and older in the United States during the years 1992 through 2004.21,22,23 When the trial ended, women were invited into an observational study, and 33 682 (89% of survivors) consented.
+
+From 2011 through 2015, an ancillary study that assessed physical activity using accelerometers was conducted; details have been previously published.24 Briefly, 18 289 women (62% of survivors) agreed to participate and were eligible; of these, 17 708 subsequently wore and returned their devices. Data were downloaded successfully from the devices of 17 466 women (no data were available from 242 women owing to device failure). All women provided written informed consent to participate, and the study was approved by the Brigham and Women’s Hospital’s institutional review board committee.
+
+### Assessment of Steps
+
+We mailed participants ActiGraph GT3X+ accelerometers (ActiGraph Corp, Pensacola, Florida) and asked them to wear the device on the hip for 7 consecutive days, removing it only during sleep and water-based activities. Women returned the devices by mail, and data were screened for wear time using standard techniques.24,25,26 Only women wearing the device for 10 h/d or more on 4 or more days (convention for compliant wear27) are included (n = 16 741; 96% of those with device data).
+
+The accelerometer data were collected at 30 Hz and aggregated into 60-second, time-stamped epochs using the normal filter. Steps per day were determined using the manufacturer’s step algorithm. To calculate step volume, we summed steps across all compliant days and divided this by number of compliant days to obtain mean steps per day. For stepping intensity, we used several proposed measures that reflected a person’s best natural effort in a free-living environment (Table 1).28 Peak 1-minute cadence is the highest number of steps recorded in any single minute of the day; peak 30-minute cadence is the mean steps per minute of the 30 highest 1-minute epochs that need not be consecutive. Maximum 5-minute cadence is the mean steps per minute across any consecutive 5-minute span of the day with the highest number of steps. Maximum 10-minute cadence has also been proposed28; we omitted this for brevity because the correlation of maximum 5-minute and 10-minute cadences was very high (Spearman correlation, _r_ = 0.99); thus, findings would be similar. Finally, we summed time spent at stepping rates of 0, 1 through 39 (incidental steps), and 40 steps/min or greater (purposeful steps).28 We also were interested in a stepping rate of 100 steps/min or greater because this corresponds to walking at moderate intensity or faster.28 However, women hardly stepped at this intensity (median, 0.2% of time); thus, only descriptive statistics are provided.
+
+#### Table 1. Definitions of Step Variables Used.
+
+Term | Definition or Explanationa  
+---|---  
+Steps per day | Number of steps recorded for the day  
+Peak 1-min cadence | Number of steps recorded for the single highest minute of the day  
+Peak 30-min cadence | Mean steps/min from the 30 highest minutes of the day; the minutes do not need to be consecutive  
+Maximum 5-min cadence | Mean steps/min from the maximum number of steps recorded over any 5 continuous minutes of the day  
+Stepping rate of 1 to 39 steps/min | Corresponds to incidental or sporadic steps taken  
+Stepping rate of ≥40 steps/min | Corresponds to purposeful steps taken  
+Stepping rate of ≥100 steps/min | Corresponds to walking at moderate intensity (≥3 METs) and higher; equivalent to 2.5 mph and faster  
+  
+[Open in a new tab](table/ioi190028t1/)
+
+Abbreviation: METs, metabolic equivalents.
+
+a
+
+Only days when the device was worn for 10 or more hours (compliant wear) were used.
+
+### Assessment of Other Variables
+
+Annual questionnaires about sociodemographic characteristics, health habits, and personal and family medical history were completed by participants. When women reported CVD and cancer, medical records were obtained to confirm diagnoses.9,10,11 We used information from the questionnaire closest to the time that the accelerometer was worn to ascertain weight, height, smoking status, alcohol use, postmenopausal hormone use, self-rated health, hypertension, high cholesterol, diabetes, CVD, cancer, cancer screening, and family medical history. Diet measured by a 131-item food frequency questionnaire was assessed at the start of the WHS.
+
+### Ascertainment of Mortality
+
+Deaths were reported by family members or postal authorities, with medical records and death certificates obtained to confirm the reports, or they were ascertained through the National Death Index. Women were followed through December 31, 2017; mortality follow-up is more than 99% complete.29
+
+### Statistical Analyses
+
+We categorized women into quartiles of mean steps taken per day, and compared characteristics across quartiles. We then examined the associations of steps per day with all-cause mortality using Cox proportional hazards models. Initial models (Model 1) estimated hazard ratios (HRs) of mortality, adjusting for age and accelerometer wear time (both continuous). Model 2 additionally adjusted for potential confounders: smoking (never, past, current); alcohol use (rarely, monthly, weekly, daily); intakes of saturated fat, fiber, fruit, and vegetables (quintiles of each); postmenopausal hormone therapy (never, past, current); self-rated health (excellent, very good, good, fair/poor); CVD; cancer; cancer screening; parental history of myocardial infarction before 60 years of age; family history of cancer (no or yes for each). Model 3 further adjusted for mediators through which steps may influence mortality rates: body mass index (BMI; calculated as weight in kilograms divided by height in meters squared; continuous); history of hypertension, high cholesterol, diabetes (no or yes for each). Because women who accrue more steps per day also are likely to be stepping at higher intensity, we additionally adjusted for stepping intensity in a fourth model (Model 4, adjusted for Model 2 variables plus peak 1-minute cadence).
+
+To investigate dose-response associations, steps per day were analyzed 3 ways: (1) as quartiles, (2) in 1000-step/d units (modeled as a continuous variable, as well as in discrete categories comparing progressively higher 1000-step/d categories against a referent of 1-1999 steps/d [approximately 5% of women]), and (3) using restricted cubic splines, with 3 knots placed at the 5th, 50th, and 95th percentiles as recommended.30 Because of sparse data, we truncated analysis at 13 500 steps/d (99% of distribution).
+
+We next examined stepping intensity measures and all-cause mortality. Because all stepping intensity variables correlated highly with steps per day (Spearman correlation, _r_ ≥ 0.8; _P_ < .001), we used the residual method31 to adjust for steps per day.
+
+Finally, we conducted sensitivity analyses to minimize reverse causation bias (ie, spurious associations resulting from sick women who decreased their steps) by excluding: (1) the first year of follow-up and women with prevalent CVD, cancer, or diabetes, (2) women self-reporting their health as less than excellent/good, or (3) those with a BMI less than 18.5 kg/m2.
+
+## Results
+
+Women included in this analysis had a mean (SD) age of 72.0 (5.7) years (range, 62-101 years) at baseline; they were younger and healthier than nonparticipants of the study. They were compliant with device wear (≥10 h/d) on a median of 7 days and wore the device for a mean (SD) of 14.9 (1.3) h/d. The mean step count was 5499 steps/d (median, 5094 steps/d). With regard to stepping intensity (Table 1), the mean peak 1-minute and 30-minute cadences were 92 and 58 steps/min, respectively, while the mean maximum 5-minute cadence was 63 steps/min (100 steps/min is approximately equivalent to walking at 2.5 mph28). On average, participants spent 51.4% of monitored time taking no steps, 45.5% of time stepping at 1 to 39 steps/min (incidental steps), and 3.1% of time at 40 steps/min or more (purposeful steps). Table 2 provides more details by quartiles of mean steps per day. Within each low-to-high quartile, median step counts were 2718, 4363, 5905, and 8442 steps/d, respectively.
+
+### Table 2. Baseline Characteristics of Participants by Quartiles of Mean Steps per Day.
+
+Characteristic | Quartiles of Mean Steps per Day, Mean (SD)  
+---|---  
+Quartile 1 (Lowest) | Quartile 2 | Quartile 3 | Quartile 4 (Highest)  
+Total participants, No. | 4185 | 4185 | 4186 | 4185  
+Age, y | 75.2 (6.4) | 72.3 (5.4) | 70.9 (4.8) | 69.7 (4.3)  
+BMI | 28.2 (5.9) | 26.9 (5.0) | 25.6 (4.2) | 24.2 (3.6)  
+Smokers, No. (%) | 235 (5.6) | 142 (3.4) | 135 (3.2) | 77 (1.8)  
+Alcohol use, No. (%) | 2179 (52.1) | 2498 (59.7) | 2782 (62.5) | 2908 (69.5)  
+Using postmenopausal hormones, No. (%) | 346 (8.3) | 395 (9.4) | 485 (11.6) | 432 (10.3)  
+Saturated fat intake, g/d | 20.9 (6.2) | 20.8 (5.9) | 20.3 (5.9) | 19.8 (6.0)  
+Fiber intake, g/d | 21.8 (6.9) | 22.0 (6.8) | 22.4 (7.7) | 23.0 (7.1)  
+Servings of fruits and vegetables per day | 6.6 (4.0) | 6.6 (3.7) | 6.8 (3.6) | 6.9 (3.6)  
+History of hypertension, No. (%) | 3506 (83.8) | 3018 (72.1) | 2638 (63.0) | 2273 (54.3)  
+History of high cholesterol, No. (%) | 3355 (80.2) | 3210 (76.7) | 2950 (70.5) | 2764 (66.1)  
+History of diabetes, No. (%) | 698 (16.7) | 403 (9.6) | 226 (5.4) | 175 (4.2)  
+Cardiovascular disease, No. (%) | 177 (4.2) | 106 (2.5) | 67 (1.6) | 50 (1.2)  
+Cancer, No. (%) | 607 (14.5) | 511 (12.2) | 449 (10.7) | 424 (10.1)  
+No. of days with compliant wear, median (IQR)a | 7 (6-7) | 7 (7-7) | 7 (7-7) | 7 (7-7)  
+H/d of wear on compliant daysa | 14.4 (1.4) | 14.8 (1.2) | 15.0 (1.2) | 15.3 (1.1)  
+Steps/d, median (IQR) | 2718 (2128-3202) | 4363 (3992-4738) | 5905 (5493-6403) | 8442 (7580-9954)  
+Peak cadence, steps/min |  |  |  |   
+1 min | 63.1 (18.4) | 84.6 (15.9) | 97.9 (14.9) | 113.6 (14.6)  
+30 min | 31.2 (9.5) | 48.1 (11.3) | 63.3 (15.0) | 88.0 (19.8)  
+Maximum 5 min-cadence, steps/min | 35.7 (13.3) | 54.2 (16.0) | 70.0 (19.2) | 93.8 (21.5)  
+Portion of day spent at stepping rate/min, % |  |  |  |   
+0 | 61.3 | 52.7 | 48.1 | 43.4  
+1-39 | 37.9 | 45.3 | 48.5 | 50.1  
+40-99 | 0.7 | 1.7 | 2.5 | 4.3  
+≥100 | 0.1 | 0.3 | 0.7 | 2.2  
+  
+[Open in a new tab](table/ioi190028t2/)
+
+Abbreviations: BMI, body mass index, calculated as weight in kilograms divided by height in meters squared; IQR, interquartile range.
+
+a
+
+Defined as 10 or more hours of device wear.
+
+During an average follow-up of 4.3 years, 504 women died. Adjusting for age and wear time, the HRs for increasing quartiles of steps per day were 1.00 (reference), 0.51, 0.44, and 0.33, respectively (_P_ < .01) (Table 3). Further adjustment for potential confounders attenuated the associations to 1.00, 0.59, 0.54, and 0.42, respectively (_P_ < .01). The absolute rate reduction comparing extreme quartiles was 9.3 deaths per 1000 person-years. For every additional 1000 steps/d, the HR declined by 15%. Additional adjustment for BMI, hypertension, high cholesterol, and diabetes shifted quartile HRs to become more similar to those adjusted for age and wear time only (1.00, 0.54, 0.47, 0.34; _P_ < .01). When adjusting for stepping intensity in addition to confounders, associations were attenuated but all remained significant (HRs per quartile: 1.00, 0.68, 0.68, 0.58; _P_ < .01).
+
+### Table 3. Hazard Ratios and 95% CIs for All-Cause Mortality by Mean Steps per Day.
+
+Variable | No. of Cases | No. of Women | Hazard Ratio (95% CI)a  
+---|---|---|---  
+Model 1 | Model 2 | Model 3 | Model 4 (Adjusted for Stepping Intensity)  
+Mean steps/d |  |  |  |  |  |   
+Quartile 1 (lowest) | 275 | 4185 | [Reference] | [Reference] | [Reference] | [Reference]  
+Quartile 2 | 103 | 4185 | 0.51 (0.40-0.64) | 0.59 (0.47-0.75) | 0.54 (0.43-0.69) | 0.68 (0.53-0.89)  
+Quartile 3 | 77 | 4186 | 0.44 (0.34-0.58) | 0.54 (0.41-0.72) | 0.47 (0.35-0.62) | 0.68 (0.49-0.94)  
+Quartile 4 (highest) | 49 | 4185 | 0.33 (0.23-0.45) | 0.42 (0.30-0.60) | 0.34 (0.24-0.48) | 0.58 (0.38-0.88)  
+_P_ value for trend |  |  | <.01 | <.01 | <.01 | <.01  
+Per 1000 steps/d |  |  | 0.80 (0.76-0.84) | 0.85 (0.81-0.90) | 0.82 (0.78-0.87) | 0.89 (0.83-0.95)  
+  
+[Open in a new tab](table/ioi190028t3/)
+
+a
+
+Model 1 is adjusted for age and wear time. Model 2 is adjusted for Model 1 variables plus smoking status; alcohol use; intakes of saturated fat, fiber, fruits, and vegetables; hormone therapy; parental history of myocardial infarction; family history of cancer; general health; history of cardiovascular disease; history of cancer; and cancer screening. Model 3 is adjusted for Model 2 variables plus body mass index, calculated as weight in kilograms divided by height in meters squared; history of hypertension, high cholesterol, and diabetes. Model 4 is adjusted for Model 2 variables plus peak 1-minute cadence.
+
+Next, we examined step counts in discrete 1000-step/d categories compared against 2000 steps/d or fewer (Figure, A). Hazard ratios declined significantly, beginning at 3000 to 3999 steps/d, with additional reductions observed at higher steps per day. Spline analyses yielded a similar, but more detailed, dose-response curve showing a steady decline in HRs with more steps per day until approximately 7500 steps/d, beyond which the curve leveled (Figure, B).
+
+### Figure. Dose-Response Association Between Mean Steps per Day and All-Cause Mortality.
+
+[![Figure. ](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/c5cd/6547157/c28b445b3f9f/jamainternmed-179-1105-g001.jpg)](https://www.ncbi.nlm.nih.gov/core/lw/2.0/html/tileshop_pmc/tileshop_pmc_inline.html?title=Click%20on%20image%20to%20zoom&p=PMC3&id=6547157_jamainternmed-179-1105-g001.jpg)
+
+[Open in a new tab](figure/ioi190028f1/)
+
+A, The x-axis is a log scale. Data are shown as hazard ratios with 95% CIs. Model 1 is adjusted for age and wear time. Model 2 is adjusted for Model 1 variables plus smoking status; alcohol use; intakes of saturated fat, fiber, fruits, and vegetables; hormone therapy; parental history of myocardial infarction; family history of cancer; general health; history of cardiovascular disease; history of cancer; and cancer screening. B, The y-axis is a log scale with the shaded area representing 95% CIs (linear trend, _P_ < .001; nonlinear trend, _P_ < .001). The reference group is 2000 steps/d. Model is adjusted for age; wear time; smoking status; alcohol use; intakes of saturated fat, fiber, fruits, and vegetables; hormone therapy; parental history of myocardial infarction; family history of cancer; general health; history of cardiovascular disease; history of cancer; cancer screening.
+
+In sensitivity analyses to minimize reverse causation bias, the results led to similar conclusions (eTables 1, 2, and 3 in the Supplement). For example, excluding the first year of follow-up and women with CVD, cancer, and diabetes, the Model 2 HR for the highest quartile of steps per day was 0.50 (95% CI, 0.32-0.78). Restricting analyses only to women reporting excellent/good health, the corresponding HR was 0.44 (95% CI, 0.31-0.62), and when including only women with a BMI of 18.5 kg/m2 or greater, the corresponding HR was 0.43 (95% CI, 0.30-0.60).
+
+Table 4 shows results for measures of stepping intensity and all-cause mortality. For all measures, there were strong inverse associations. After adjusting for potential confounders (Model 2), comparing the highest with lowest quartiles of peak 1-minute and 30-minute cadences, maximum 5-minute cadence, and time spent at stepping rate of 40 steps/min or greater, the HRs were 0.53, 0.47, 0.50, and 0.52, respectively (_P_ < 0.01). All quartile measures were highly correlated with steps per day (Spearman correlation, _r_ = 0.80, 0.88, 0.81, and 0.91, respectively; _P_ < .001); therefore, the findings may have reflected associations with steps per day. When we adjusted additionally for steps per day, all associations were attenuated, and most were no longer significant (highest vs lowest quartile for peak 1-minute cadence, HR = 0.87 [95% CI, 0.68-1.11]; peak 30-minute cadence, HR = 0.86 [95% CI, 0.65-1.13]; maximum 5-minute cadence, HR = 0.80 [95% CI, 0.62-1.05]; and time spent at stepping rate of ≥40 steps/min, HR = 1.27 [95% CI, 0.96-1.68]; _P_ > .05).
+
+### Table 4. Hazard Ratios and 95% CIs for All-Cause Mortality by Stepping Intensity.
+
+Stepping Measurea | No. of Cases | No. of Women | Hazard Ratio (95% CI)b  
+---|---|---|---  
+Model 1 | Model 2 | Model 4 (Adjusted for Steps/d)  
+**Peak 1-min Cadence**  
+Quartile 1 (lowest) | 263 | 4197 | [Reference] | [Reference] | [Reference]  
+Quartile 2 | 98 | 4178 | 0.50 (0.39-0.63) | 0.60 (0.47-0.77) | 0.77 (0.60-0.98)  
+Quartile 3 | 81 | 4168 | 0.46 (0.35-0.59) | 0.59 (0.45-0.76) | 0.69 (0.53-0.90)  
+Quartile 4 (highest) | 62 | 4198 | 0.40 (0.30-0.53) | 0.53 (0.39-0.72) | 0.87 (0.68-1.11)  
+_P_ value for trend |  |  | <.01 | <.01 | .12  
+**Peak 30-min Cadence**  
+Quartile 1 (lowest) | 272 | 4185 | [Reference] | [Reference] | [Reference]  
+Quartile 2 | 93 | 4185 | 0.46 (0.36-0.59) | 0.56 (0.43-0.71) | 0.83 (0.66-1.04)  
+Quartile 3 | 81 | 4186 | 0.46 (0.36-0.60) | 0.58 (0.45-0.76) | 0.82 (0.64-1.06)  
+Quartile 4 (highest) | 58 | 4185 | 0.36 (0.27-0.48) | 0.47 (0.34-0.64) | 0.86 (0.65-1.13)  
+_P_ value for trend |  |  | <.01 | <.01 | .19  
+**Maximum 5-min Cadence**  
+Quartile 1 (lowest) | 263 | 4185 | [Reference] | [Reference] | [Reference]  
+Quartile 2 | 97 | 4185 | 0.50 (0.39-0.63) | 0.61 (0.48-0.78) | 0.72 (0.57-0.90)  
+Quartile 3 | 81 | 4184 | 0.47 (0.36-0.60) | 0.58 (0.44-0.75) | 0.75 (0.59-0.96)  
+Quartile 4 (highest) | 63 | 4187 | 0.38 (0.29-0.51) | 0.50 (0.37-0.67) | 0.80 (0.62-1.05)  
+_P_ value for trend |  |  | <.01 | <.01 | .08  
+**Time Spent at Stepping Rate of ≥40 Steps/Min, %**  
+Quartile 1 (lowest) | 274 | 4185 | [Reference] | [Reference] | [Reference]  
+Quartile 2 | 86 | 4185 | 0.42 (0.33-0.54) | 0.50 (0.39-0.65) | 0.96 (0.72-1.28)  
+Quartile 3 | 82 | 4186 | 0.46 (0.36-0.60) | 0.58 (0.45-0.76) | 1.15 (0.87-1.52)  
+Quartile 4 (highest) | 62 | 4185 | 0.40 (0.30-0.53) | 0.52 (0.38-0.70) | 1.27 (0.96-1.68)  
+_P_ value for trend |  |  | <.01 | <.01 | .03  
+  
+[Open in a new tab](table/ioi190028t4/)
+
+a
+
+Refer to Table 1 for definitions.
+
+b
+
+Model 1 is adjusted for age and wear time. Model 2 is adjusted for Model 1 variables plus smoking status; alcohol use; intakes of saturated fat, fiber, fruits, and vegetables; hormone therapy; parental history of myocardial infarction; family history of cancer; general health; history of cardiovascular disease; history of cancer; and cancer screening. Model 4 is adjusted for Model 2 variables plus steps per day.
+
+## Discussion
+
+In this study of older women with a mean age of 72 years, we observed the second quartile of step volume distribution (approximately 4400 steps/d) to be associated with a 41% reduction in mortality rate compared with the lowest quartile (approximately 2700 steps/d). When analyzed in finer gradations using spline analysis, the dose-response curve was L-shaped and mirrored the curve seen in studies using self-reported physical activity but with larger risk reductions.32 We observed a steady decline in mortality rates with more steps accrued up to approximately 7500 steps/d, beyond which rates leveled. After accounting for number of steps taken, all stepping-intensity associations were attenuated with most becoming no longer significant, which suggests that step volume, rather than step intensity, may be more important in this population. There was little fast stepping among these older women (only 0.2% of time was spent at a stepping rate equivalent to walking at approximately 2.5 mph or faster). However, participants had comparable stepping intensity to other similarly aged samples (eg, peak 30-minute cadence was 58 steps/min in the WHS, 63 steps/min in community-dwelling, nondemented women aged 71 years,33 and 53 steps/min in National Health and Nutrition Examination Survey participants aged ≥70 years34).
+
+The present study provides a unique contribution because there are few data on the association between steps and mortality. Many previous studies have examined walking in relation to health. A meta-analysis of walking intervention trials reported improvements in cardiovascular risk factors,35 while meta-analyses of observational studies found amounts of walking36 and faster pace19 (all self-reported) to be inversely related to mortality rates. Walking pace and stepping rate are related but not interchangeable measures; walking pace gauges intensity when walking purposefully (eg, for exercise or transportation), while stepping rate assesses overall best natural effort in a free-living environment.28 Additionally, walking pace in previous studies was self-reported.
+
+In contrast to walking, there are few longitudinal studies of steps and clinical outcomes. The NAVIGATOR trial, which measured daily steps as part of its protocol, published findings from several observational analyses. NAVIGATOR is a completed randomized clinical trial that tested treatment of nateglinide and valsartan for reducing cardiovascular events among more than 9000 persons with impaired glucose tolerance or high cardiovascular risk worldwide over 6 years. At baseline and 12 months, participants wore a pedometer for 7 days and recorded their steps on a daily log. For every additional 2000 steps/d taken, risk of developing cardiovascular events decreased by 10%14, diabetes by 5.5%13, and metabolic syndrome risk score by 0.29 _z_ score.11 Change in step counts over 12 months was inversely related to risk of cardiovascular events,14 and weakly and inversely related to 2-hour, but not fasting, glucose.12
+
+For mortality, studies in Australia (n = 2576),15 Great Britain (n = 1655),17 and Japan (n = 419)16 noted higher step counts (pedometer or accelerometer assessed) to be associated with lower mortality rates during follow-up of 5 to 10 years. Among Australians, every 1000-step/d increment was associated with 6% risk reduction, and in British participants it was associated with a 14% risk reduction. In Japanese participants, only the most active quartile, with a mean of 10 241 steps/d, experienced a significant risk reduction; however, statistical power was limited.
+
+Other studies have examined steps in relation to cardiometabolic markers. A Finnish 3-month walking intervention trial among 78 persons with abnormal oral glucose tolerance observed an average of 5576 steps/d (accelerometer assessed) in intervention participants vs 4434 steps/d in control participants, which yielded improvements in some cardiometabolic markers.10 A 5-year study of approximately 500 Australians observed a 13% decreased risk in the odds of developing dysglycemia for every 1000-step/d increment (pedometer assessed),8 and increases in step counts over 5 years related favorably to adiposity and insulin sensitivity.9
+
+Current guidelines recommend 150 min/wk or more of moderate-intensity physical activity, such as brisk walking.37 When postmenopausal women with approximately 4600 steps/d at baseline underwent supervised walking over 6 months to achieve guideline levels, they accumulated approximately 16 400 steps/wk in their exercise sessions.38 This translates to approximately 2300 steps/d during exercise, if divided evenly over 7 days. Added to baseline levels, it suggests that approximately 7000 (4600 + 2300 = 6900) steps/d may be sufficient to achieve guideline levels.
+
+We believe there a need for step data, even if there is a large body of research on walking, because in addition to not being identical constructs, steps are intuitively understood and, therefore, easily translated to clinical advice, wellness programs, public health recommendations, etc. Steps also are already measured by many using wearables or smartphones. Furthermore, steps can provide motivation: a review of exercise studies found that monitoring steps as part of an exercise intervention resulted in an increase of approximately 2200 steps/d.39
+
+One issue that merits discussion is the validity of step counts. A recent study reported that in healthy individuals, step counts measured using the same device used in this study performed similarly, whether worn at the hip or ankle.40 In another study that compared the present study device with commercial devices, correlations were very high for step counts (Actigraph vs Fitbit Zip or Fitbit Charge [Fitbit, San Francisco, California]; Pearson correlation, _r_ > 0.95), though absolute counts were underestimated (Actigraph, approximately 7400 steps/d; Fitbit Zip, approximately 8100 steps/d; and Fitbit Charge, approximately 8200 steps/d).41
+
+A major strength of the present study is that it is substantially larger than previous studies. Accelerometers also capture step data continuously and store it in memory. Thus, WHS participants did not need to log their steps daily, which could have resulted in errors of transcription or misreporting, as well as missing data (eg, NAVIGATOR, the largest study to date, imputed 25%-45% of participant step data14). To our knowledge, this is also the first study to examine free-living stepping intensity and long-term health outcomes. We were able to control for many potential confounders, statistically minimizing bias to the extent possible in observational studies. Additionally, we conducted several sensitivity analyses to minimize bias from reverse causation; results from these analyses support the primary findings.
+
+### Limitations
+
+Limitations of this study include its observational design. Although sensitivity analyses resulted in similar conclusions, reverse causation bias remains a possibility. Diet information was obtained at the start of the WHS and not at device wear. We only used a single assessment of steps; however, repeated assessments in a subgroup of participants showed good stability of steps over 2 to 3 years, with intraclass correlations of approximately 0.8.42 Findings may have reflected prior habitual stepping and associated healthy state. Only women who could walk outside of the home without assistance were eligible for participation, but we did not have detailed measures on disability or depression during device wear. Women in the WHS are primarily white, of higher socioeconomic status, and more active (mean, 5499 steps/d) than a national sample (women ≥60 years old had a mean of 4027 steps/d43). It is unclear whether our results apply to other populations who are less or more active (eg, Australians and Swiss nationals take approximately 9000-10 000 steps/d; Japanese persons, approximately 7000-7500 steps/d; the Old Order Amish, approximately 14 000-18 000 steps/d; and women accrue fewer daily steps than men43). Finally, only all-cause mortality was investigated. With longer follow-up and larger numbers of other clinical end points (eg, CVD and cancer), we will examine other health outcomes.
+
+## Conclusions
+
+This large study of device-assessed steps and all-cause mortality among older women showed that an average of approximately 4400 steps/d was significantly associated with lower mortality rates compared with approximately 2700 steps/d. More steps per day accrued were associated with steady declines in mortality rates up to approximately 7500 steps/d, beyond which rates leveled. Number of steps, rather than stepping intensity, was the step metric consistently related to lower mortality rates. These findings may serve as encouragement to the many sedentary individuals for whom 10 000 steps/d pose an unattainable goal.
+
+Supplement 1.
+
+**eTable 1.** Hazard Ratios and 95% Confidence Intervals for All-Cause Mortality by Mean Steps per Day – Sensitivity analysis #1: excluding the first year of follow-up and women with prevalent cardiovascular disease, cancer or diabetes
+
+**eTable 2.** Hazard Ratios and 95% Confidence Intervals for All-Cause Mortality by Mean Steps per Day – Sensitivity analysis #2: excluding women who self-reported their health as less than excellent/good
+
+**eTable 3.** Hazard Ratios and 95% Confidence Intervals for All-Cause Mortality by Mean Steps per Day – Sensitivity analysis #3: excluding women with body mass index <18.5 kg/m2
+
+[Click here for additional data file.](/articles/instance/6547157/bin/jamainternmed-179-1105-s001.pdf) (953.1KB, pdf) 
+
+## References
+
+  * 1.International Data Corporation Worldwide quarterly wearables device tracker. Published June 21, 2017.
+  * 2.Althoff T, Sosič R, Hicks JL, King AC, Delp SL, Leskovec J. Large-scale physical activity data reveal worldwide activity inequality. Nature. 2017;547(7663):336-339. doi: 10.1038/nature23018  [[DOI](https://doi.org/10.1038/nature23018)] [[PMC free article](/articles/PMC5774986/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/28693034/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Nature&title=Large-scale%20physical%20activity%20data%20reveal%20worldwide%20activity%20inequality&volume=547&issue=7663&publication_year=2017&pages=336-339&pmid=28693034&doi=10.1038/nature23018&)]
+  * 3.Fitbit staff The magic of 10,000 steps. <https://blog.fitbit.com/the-magic-of-10000-steps/>. Published June 22, 2010. Accessed November 28, 2018.
+  * 4.Torjesen I. Sixty seconds on . . . exercise. BMJ. 2018;362:k3006. doi: 10.1136/bmj.k3006  [[DOI](https://doi.org/10.1136/bmj.k3006)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/29991492/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=BMJ&title=Sixty%20seconds%20on%20.%20.%20.%20exercise&volume=362&publication_year=2018&pages=k3006&pmid=29991492&doi=10.1136/bmj.k3006&)]
+  * 5.Hatano Y. Prevalence and use of pedometer. Res J Walking. 1997;1(1):45-54. [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Res%20J%20Walking.&title=Prevalence%20and%20use%20of%20pedometer&volume=1&issue=1&publication_year=1997&pages=45-54&)]
+  * 6.Tudor-Locke C, Bassett DR Jr. How many steps/day are enough? Preliminary pedometer indices for public health. Sports Med. 2004;34(1):1-8. doi: 10.2165/00007256-200434010-00001  [[DOI](https://doi.org/10.2165/00007256-200434010-00001)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/14715035/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Sports%20Med&title=How%20many%20steps/day%20are%20enough?%20Preliminary%20pedometer%20indices%20for%20public%20health&volume=34&issue=1&publication_year=2004&pages=1-8&pmid=14715035&doi=10.2165/00007256-200434010-00001&)]
+  * 7.Bassett DR Jr, Toth LP, LaMunion SR, Crouter SE. Step counting: a review of measurement considerations and health-related applications. Sports Med. 2017;47(7):1303-1315. doi: 10.1007/s40279-016-0663-1  [[DOI](https://doi.org/10.1007/s40279-016-0663-1)] [[PMC free article](/articles/PMC5488109/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/28005190/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Sports%20Med&title=Step%20counting:%20a%20review%20of%20measurement%20considerations%20and%20health-related%20applications&volume=47&issue=7&publication_year=2017&pages=1303-1315&pmid=28005190&doi=10.1007/s40279-016-0663-1&)]
+  * 8.Ponsonby AL, Sun C, Ukoumunne OC, et al. Objectively measured physical activity and the subsequent risk of incident dysglycemia: the Australian Diabetes, Obesity and Lifestyle Study (AusDiab). Diabetes Care. 2011;34(7):1497-1502. doi: 10.2337/dc10-2386  [[DOI](https://doi.org/10.2337/dc10-2386)] [[PMC free article](/articles/PMC3120195/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/21562319/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Diabetes%20Care&title=Objectively%20measured%20physical%20activity%20and%20the%20subsequent%20risk%20of%20incident%20dysglycemia:%20the%20Australian%20Diabetes,%20Obesity%20and%20Lifestyle%20Study%20\(AusDiab\)&volume=34&issue=7&publication_year=2011&pages=1497-1502&pmid=21562319&doi=10.2337/dc10-2386&)]
+  * 9.Dwyer T, Ponsonby AL, Ukoumunne OC, et al. Association of change in daily step count over five years with insulin sensitivity and adiposity: population based cohort study. BMJ. 2011;342:c7249. doi: 10.1136/bmj.c7249  [[DOI](https://doi.org/10.1136/bmj.c7249)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/21233153/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=BMJ&title=Association%20of%20change%20in%20daily%20step%20count%20over%20five%20years%20with%20insulin%20sensitivity%20and%20adiposity:%20population%20based%20cohort%20study&volume=342&publication_year=2011&pages=c7249&pmid=21233153&doi=10.1136/bmj.c7249&)]
+  * 10.Herzig KH, Ahola R, Leppäluoto J, Jokelainen J, Jämsä T, Keinänen-Kiukaanniemi S. Light physical activity determined by a motion sensor decreases insulin resistance, improves lipid homeostasis and reduces visceral fat in high-risk subjects: PreDiabEx study RCT. Int J Obes (Lond). 2014;38(8):1089-1096. doi: 10.1038/ijo.2013.224  [[DOI](https://doi.org/10.1038/ijo.2013.224)] [[PMC free article](/articles/PMC4125749/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/24285336/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Int%20J%20Obes%20\(Lond\)&title=Light%20physical%20activity%20determined%20by%20a%20motion%20sensor%20decreases%20insulin%20resistance,%20improves%20lipid%20homeostasis%20and%20reduces%20visceral%20fat%20in%20high-risk%20subjects:%20PreDiabEx%20study%20RCT&volume=38&issue=8&publication_year=2014&pages=1089-1096&pmid=24285336&doi=10.1038/ijo.2013.224&)]
+  * 11.Huffman KM, Sun JL, Thomas L, et al. Impact of baseline physical activity and diet behavior on metabolic syndrome in a pharmaceutical trial: results from NAVIGATOR. Metabolism. 2014;63(4):554-561. doi: 10.1016/j.metabol.2014.01.002  [[DOI](https://doi.org/10.1016/j.metabol.2014.01.002)] [[PMC free article](/articles/PMC4103164/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/24559843/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Metabolism&title=Impact%20of%20baseline%20physical%20activity%20and%20diet%20behavior%20on%20metabolic%20syndrome%20in%20a%20pharmaceutical%20trial:%20results%20from%20NAVIGATOR&volume=63&issue=4&publication_year=2014&pages=554-561&pmid=24559843&doi=10.1016/j.metabol.2014.01.002&)]
+  * 12.Yates T, Davies MJ, Haffner SM, et al. Physical activity as a determinant of fasting and 2-h post-challenge glucose: a prospective cohort analysis of the NAVIGATOR trial. Diabet Med. 2015;32(8):1090-1096. doi: 10.1111/dme.12762  [[DOI](https://doi.org/10.1111/dme.12762)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/25818859/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Diabet%20Med&title=Physical%20activity%20as%20a%20determinant%20of%20fasting%20and%202-h%20post-challenge%20glucose:%20a%20prospective%20cohort%20analysis%20of%20the%20NAVIGATOR%20trial&volume=32&issue=8&publication_year=2015&pages=1090-1096&pmid=25818859&doi=10.1111/dme.12762&)]
+  * 13.Kraus WE, Yates T, Tuomilehto J, et al. Relationship between baseline physical activity assessed by pedometer count and new-onset diabetes in the NAVIGATOR trial. BMJ Open Diabetes Res Care. 2018;6(1):e000523. doi: 10.1136/bmjdrc-2018-000523  [[DOI](https://doi.org/10.1136/bmjdrc-2018-000523)] [[PMC free article](/articles/PMC6067333/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/30073088/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=BMJ%20Open%20Diabetes%20Res%20Care&title=Relationship%20between%20baseline%20physical%20activity%20assessed%20by%20pedometer%20count%20and%20new-onset%20diabetes%20in%20the%20NAVIGATOR%20trial&volume=6&issue=1&publication_year=2018&pages=e000523&pmid=30073088&doi=10.1136/bmjdrc-2018-000523&)]
+  * 14.Yates T, Haffner SM, Schulte PJ, et al. Association between change in daily ambulatory activity and cardiovascular events in people with impaired glucose tolerance (NAVIGATOR trial): a cohort analysis. Lancet. 2014;383(9922):1059-1066. doi: 10.1016/S0140-6736(13)62061-9  [[DOI](https://doi.org/10.1016/S0140-6736\(13\)62061-9)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/24361242/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Lancet&title=Association%20between%20change%20in%20daily%20ambulatory%20activity%20and%20cardiovascular%20events%20in%20people%20with%20impaired%20glucose%20tolerance%20\(NAVIGATOR%20trial\):%20a%20cohort%20analysis&volume=383&issue=9922&publication_year=2014&pages=1059-1066&pmid=24361242&doi=10.1016/S0140-6736\(13\)62061-9&)]
+  * 15.Dwyer T, Pezic A, Sun C, et al. Objectively measured daily steps and subsequent long term all-cause mortality: the Tasped Prospective Cohort Study. PLoS One. 2015;10(11):e0141274. doi: 10.1371/journal.pone.0141274  [[DOI](https://doi.org/10.1371/journal.pone.0141274)] [[PMC free article](/articles/PMC4633039/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/26536618/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=PLoS%20One&title=Objectively%20measured%20daily%20steps%20and%20subsequent%20long%20term%20all-cause%20mortality:%20the%20Tasped%20Prospective%20Cohort%20Study&volume=10&issue=11&publication_year=2015&pages=e0141274&pmid=26536618&doi=10.1371/journal.pone.0141274&)]
+  * 16.Yamamoto N, Miyazaki H, Shimada M, et al. Daily step count and all-cause mortality in a sample of Japanese elderly people: a cohort study. BMC Public Health. 2018;18(1):540. doi: 10.1186/s12889-018-5434-5  [[DOI](https://doi.org/10.1186/s12889-018-5434-5)] [[PMC free article](/articles/PMC5913891/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/29685125/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=BMC%20Public%20Health&title=Daily%20step%20count%20and%20all-cause%20mortality%20in%20a%20sample%20of%20Japanese%20elderly%20people:%20a%20cohort%20study&volume=18&issue=1&publication_year=2018&pages=540&pmid=29685125&doi=10.1186/s12889-018-5434-5&)]
+  * 17.Jefferis BJ, Parsons TJ, Sartini C, et al. Objectively measured physical activity, sedentary behaviour and all-cause mortality in older men: does volume of activity matter more than pattern of accumulation? Br J Sports Med. 2018;bjsports-2017-098733. doi: 10.1136/bjsports-2017-098733 [[DOI](https://doi.org/10.1136/bjsports-2017-098733)] [[PMC free article](/articles/PMC6691867/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/29440040/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Br%20J%20Sports%20Med&title=Objectively%20measured%20physical%20activity,%20sedentary%20behaviour%20and%20all-cause%20mortality%20in%20older%20men:%20does%20volume%20of%20activity%20matter%20more%20than%20pattern%20of%20accumulation?&publication_year=2018&pages=bjsports-2017-098733&pmid=29440040&doi=10.1136/bjsports-2017-098733&)]
+  * 18.Physical Activity Guidelines Advisory Committee 2018\. Physical activity guidelines advisory committee report. <https://health.gov/paguidelines/second-edition/report/>. Published February 2018. Accessed November 29, 2018.
+  * 19.Stamatakis E, Kelly P, Strain T, Murtagh EM, Ding D, Murphy MH. Self-rated walking pace and all-cause, cardiovascular disease and cancer mortality: individual participant pooled analysis of 50 225 walkers from 11 population British cohorts. Br J Sports Med. 2018;52(12):761-768. doi: 10.1136/bjsports-2017-098677  [[DOI](https://doi.org/10.1136/bjsports-2017-098677)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/29858463/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Br%20J%20Sports%20Med&title=Self-rated%20walking%20pace%20and%20all-cause,%20cardiovascular%20disease%20and%20cancer%20mortality:%20individual%20participant%20pooled%20analysis%20of%2050%E2%80%89225%20walkers%20from%2011%20population%20British%20cohorts&volume=52&issue=12&publication_year=2018&pages=761-768&pmid=29858463&doi=10.1136/bjsports-2017-098677&)]
+  * 20.Wang H, Zhang YF, Xu LL, Jiang CM. Step rate–determined walking intensity and walking recommendation in Chinese young adults: a cross-sectional study. BMJ Open. 2013;3(1):e001801. doi: 10.1136/bmjopen-2012-001801  [[DOI](https://doi.org/10.1136/bmjopen-2012-001801)] [[PMC free article](/articles/PMC3549247/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/23335555/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=BMJ%20Open&title=Step%20rate%E2%80%93determined%20walking%20intensity%20and%20walking%20recommendation%20in%20Chinese%20young%20adults:%20a%20cross-sectional%20study&volume=3&issue=1&publication_year=2013&pages=e001801&pmid=23335555&doi=10.1136/bmjopen-2012-001801&)]
+  * 21.Cook NR, Lee IM, Gaziano JM, et al. Low-dose aspirin in the primary prevention of cancer: the Women’s Health Study: a randomized controlled trial. JAMA. 2005;294(1):47-55. doi: 10.1001/jama.294.1.47  [[DOI](https://doi.org/10.1001/jama.294.1.47)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/15998890/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=JAMA&title=Low-dose%20aspirin%20in%20the%20primary%20prevention%20of%20cancer:%20the%20Women%E2%80%99s%20Health%20Study:%20a%20randomized%20controlled%20trial&volume=294&issue=1&publication_year=2005&pages=47-55&pmid=15998890&doi=10.1001/jama.294.1.47&)]
+  * 22.Lee I-M, Cook NR, Gaziano JM, et al. Vitamin E in the primary prevention of cardiovascular disease and cancer: the Women’s Health Study: a randomized controlled trial. JAMA. 2005;294(1):56-65. doi: 10.1001/jama.294.1.56  [[DOI](https://doi.org/10.1001/jama.294.1.56)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/15998891/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=JAMA&title=Vitamin%20E%20in%20the%20primary%20prevention%20of%20cardiovascular%20disease%20and%20cancer:%20the%20Women%E2%80%99s%20Health%20Study:%20a%20randomized%20controlled%20trial&volume=294&issue=1&publication_year=2005&pages=56-65&pmid=15998891&doi=10.1001/jama.294.1.56&)]
+  * 23.Ridker PM, Cook NR, Lee IM, et al. A randomized trial of low-dose aspirin in the primary prevention of cardiovascular disease in women. N Engl J Med. 2005;352(13):1293-1304. doi: 10.1056/NEJMoa050613  [[DOI](https://doi.org/10.1056/NEJMoa050613)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/15753114/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=N%20Engl%20J%20Med&title=A%20randomized%20trial%20of%20low-dose%20aspirin%20in%20the%20primary%20prevention%20of%20cardiovascular%20disease%20in%20women&volume=352&issue=13&publication_year=2005&pages=1293-1304&pmid=15753114&doi=10.1056/NEJMoa050613&)]
+  * 24.Lee I-M, Shiroma EJ, Evenson KR, Kamada M, LaCroix AZ, Buring JE. Using devices to assess physical activity and sedentary behavior in a large cohort study: the Women’s Health Study. J Meas Phys Behav. 2018;1(2):60-69. doi: 10.1123/jmpb.2018-0005  [[DOI](https://doi.org/10.1123/jmpb.2018-0005)] [[PMC free article](/articles/PMC6338453/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/30666321/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=J%20Meas%20Phys%20Behav&title=Using%20devices%20to%20assess%20physical%20activity%20and%20sedentary%20behavior%20in%20a%20large%20cohort%20study:%20the%20Women%E2%80%99s%20Health%20Study&volume=1&issue=2&publication_year=2018&pages=60-69&pmid=30666321&doi=10.1123/jmpb.2018-0005&)]
+  * 25.Choi L, Liu Z, Matthews CE, Buchowski MS. Validation of accelerometer wear and nonwear time classification algorithm. Med Sci Sports Exerc. 2011;43(2):357-364. doi: 10.1249/MSS.0b013e3181ed61a3  [[DOI](https://doi.org/10.1249/MSS.0b013e3181ed61a3)] [[PMC free article](/articles/PMC3184184/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/20581716/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Med%20Sci%20Sports%20Exerc&title=Validation%20of%20accelerometer%20wear%20and%20nonwear%20time%20classification%20algorithm&volume=43&issue=2&publication_year=2011&pages=357-364&pmid=20581716&doi=10.1249/MSS.0b013e3181ed61a3&)]
+  * 26.Choi L, Ward SC, Schnelle JF, Buchowski MS. Assessment of wear/nonwear time classification algorithms for triaxial accelerometer. Med Sci Sports Exerc. 2012;44(10):2009-2016. doi: 10.1249/MSS.0b013e318258cb36  [[DOI](https://doi.org/10.1249/MSS.0b013e318258cb36)] [[PMC free article](/articles/PMC3443532/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/22525772/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Med%20Sci%20Sports%20Exerc&title=Assessment%20of%20wear/nonwear%20time%20classification%20algorithms%20for%20triaxial%20accelerometer&volume=44&issue=10&publication_year=2012&pages=2009-2016&pmid=22525772&doi=10.1249/MSS.0b013e318258cb36&)]
+  * 27.Tudor-Locke C, Camhi SM, Troiano RP. A catalog of rules, variables, and definitions applied to accelerometer data in the National Health and Nutrition Examination Survey, 2003-2006. Prev Chronic Dis. 2012;9:E113. [[DOI](https://doi.org/10.5888/pcd9.110332)] [[PMC free article](/articles/PMC3457743/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/22698174/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Prev%20Chronic%20Dis&title=A%20catalog%20of%20rules,%20variables,%20and%20definitions%20applied%20to%20accelerometer%20data%20in%20the%20National%20Health%20and%20Nutrition%20Examination%20Survey,%202003-2006&volume=9&publication_year=2012&pages=E113&pmid=22698174&doi=10.5888/pcd9.110332&)]
+  * 28.Tudor-Locke C, Han H, Aguiar EJ, et al. How fast is fast enough? Walking cadence (steps/min) as a practical estimate of intensity in adults: a narrative review. Br J Sports Med. 2018;52(12):776-788. doi: 10.1136/bjsports-2017-097628  [[DOI](https://doi.org/10.1136/bjsports-2017-097628)] [[PMC free article](/articles/PMC6029645/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/29858465/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Br%20J%20Sports%20Med&title=How%20fast%20is%20fast%20enough?%20Walking%20cadence%20\(steps/min\)%20as%20a%20practical%20estimate%20of%20intensity%20in%20adults:%20a%20narrative%20review&volume=52&issue=12&publication_year=2018&pages=776-788&pmid=29858465&doi=10.1136/bjsports-2017-097628&)]
+  * 29.Shiroma EJ, Sesso HD, Moorthy MV, Buring JE, Lee I-M. Do moderate-intensity and vigorous-intensity physical activities reduce mortality rates to the same extent? J Am Heart Assoc. 2014;3(5):e000802. doi: 10.1161/JAHA.114.000802  [[DOI](https://doi.org/10.1161/JAHA.114.000802)] [[PMC free article](/articles/PMC4323799/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/25326527/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=J%20Am%20Heart%20Assoc&title=Do%20moderate-intensity%20and%20vigorous-intensity%20physical%20activities%20reduce%20mortality%20rates%20to%20the%20same%20extent?&volume=3&issue=5&publication_year=2014&pages=e000802&pmid=25326527&doi=10.1161/JAHA.114.000802&)]
+  * 30.Desquilbet L, Mariotti F. Dose-response analyses using restricted cubic spline functions in public health research. Stat Med. 2010;29(9):1037-1057. [[DOI](https://doi.org/10.1002/sim.3841)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/20087875/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Stat%20Med&title=Dose-response%20analyses%20using%20restricted%20cubic%20spline%20functions%20in%20public%20health%20research&volume=29&issue=9&publication_year=2010&pages=1037-1057&pmid=20087875&doi=10.1002/sim.3841&)]
+  * 31.Willett W, Stampfer MJ. Total energy intake: implications for epidemiologic analyses. Am J Epidemiol. 1986;124(1):17-27. doi: 10.1093/oxfordjournals.aje.a114366  [[DOI](https://doi.org/10.1093/oxfordjournals.aje.a114366)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/3521261/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Am%20J%20Epidemiol&title=Total%20energy%20intake:%20implications%20for%20epidemiologic%20analyses&volume=124&issue=1&publication_year=1986&pages=17-27&pmid=3521261&doi=10.1093/oxfordjournals.aje.a114366&)]
+  * 32.Arem H, Moore SC, Patel A, et al. Leisure time physical activity and mortality: a detailed pooled analysis of the dose-response relationship. JAMA Intern Med. 2015;175(6):959-967. doi: 10.1001/jamainternmed.2015.0533  [[DOI](https://doi.org/10.1001/jamainternmed.2015.0533)] [[PMC free article](/articles/PMC4451435/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/25844730/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=JAMA%20Intern%20Med&title=Leisure%20time%20physical%20activity%20and%20mortality:%20a%20detailed%20pooled%20analysis%20of%20the%20dose-response%20relationship&volume=175&issue=6&publication_year=2015&pages=959-967&pmid=25844730&doi=10.1001/jamainternmed.2015.0533&)]
+  * 33.Schuna JM Jr, Brouillette RM, Foil HC, Fontenot SL, Keller JN, Tudor-Locke C. Steps per day, peak cadence, body mass index, and age in community-dwelling older adults. Med Sci Sports Exerc. 2013;45(5):914-919. doi: 10.1249/MSS.0b013e31827e47ac  [[DOI](https://doi.org/10.1249/MSS.0b013e31827e47ac)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/23247705/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Med%20Sci%20Sports%20Exerc&title=Steps%20per%20day,%20peak%20cadence,%20body%20mass%20index,%20and%20age%20in%20community-dwelling%20older%20adults&volume=45&issue=5&publication_year=2013&pages=914-919&pmid=23247705&doi=10.1249/MSS.0b013e31827e47ac&)]
+  * 34.Tudor-Locke C, Brashear MM, Katzmarzyk PT, Johnson WD. Peak stepping cadence in free-living adults: 2005-2006 NHANES. J Phys Act Health. 2012;9(8):1125-1129. doi: 10.1123/jpah.9.8.1125  [[DOI](https://doi.org/10.1123/jpah.9.8.1125)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/22207030/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=J%20Phys%20Act%20Health&title=Peak%20stepping%20cadence%20in%20free-living%20adults:%202005-2006%20NHANES&volume=9&issue=8&publication_year=2012&pages=1125-1129&pmid=22207030&doi=10.1123/jpah.9.8.1125&)]
+  * 35.Oja P, Kelly P, Murtagh EM, Murphy MH, Foster C, Titze S. Effects of frequency, intensity, duration and volume of walking interventions on CVD risk factors: a systematic review and meta-regression analysis of randomised controlled trials among inactive healthy adults. Br J Sports Med. 2018;52(12):769-775. doi: 10.1136/bjsports-2017-098558  [[DOI](https://doi.org/10.1136/bjsports-2017-098558)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/29858464/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Br%20J%20Sports%20Med&title=Effects%20of%20frequency,%20intensity,%20duration%20and%20volume%20of%20walking%20interventions%20on%20CVD%20risk%20factors:%20a%20systematic%20review%20and%20meta-regression%20analysis%20of%20randomised%20controlled%20trials%20among%20inactive%20healthy%20adults&volume=52&issue=12&publication_year=2018&pages=769-775&pmid=29858464&doi=10.1136/bjsports-2017-098558&)]
+  * 36.Kelly P, Kahlmeier S, Götschi T, et al. Systematic review and meta-analysis of reduction in all-cause mortality from walking and cycling and shape of dose response relationship. Int J Behav Nutr Phys Act. 2014;11:132. doi: 10.1186/s12966-014-0132-x  [[DOI](https://doi.org/10.1186/s12966-014-0132-x)] [[PMC free article](/articles/PMC4262114/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/25344355/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Int%20J%20Behav%20Nutr%20Phys%20Act&title=Systematic%20review%20and%20meta-analysis%20of%20reduction%20in%20all-cause%20mortality%20from%20walking%20and%20cycling%20and%20shape%20of%20dose%20response%20relationship&volume=11&publication_year=2014&pages=132&pmid=25344355&doi=10.1186/s12966-014-0132-x&)]
+  * 37.US Department of Health and Human Services Physical activity guidelines for Americans, 2nd edition. <https://health.gov/paguidelines/second-edition/pdf/Physical_Activity_Guidelines_2nd_edition.pdf>. Published 2018. Accessed November 29, 2018.
+  * 38.Jordan AN, Jurca GM, Locke CT, Church TS, Blair SN. Pedometer indices for weekly physical activity recommendations in postmenopausal women. Med Sci Sports Exerc. 2005;37(9):1627-1632. doi: 10.1249/01.mss.0000177455.58960.aa  [[DOI](https://doi.org/10.1249/01.mss.0000177455.58960.aa)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/16177618/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Med%20Sci%20Sports%20Exerc&title=Pedometer%20indices%20for%20weekly%20physical%20activity%20recommendations%20in%20postmenopausal%20women&volume=37&issue=9&publication_year=2005&pages=1627-1632&pmid=16177618&doi=10.1249/01.mss.0000177455.58960.aa&)]
+  * 39.Bravata DM, Smith-Spangler C, Sundaram V, et al. Using pedometers to increase physical activity and improve health: a systematic review. JAMA. 2007;298(19):2296-2304. doi: 10.1001/jama.298.19.2296  [[DOI](https://doi.org/10.1001/jama.298.19.2296)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/18029834/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=JAMA&title=Using%20pedometers%20to%20increase%20physical%20activity%20and%20improve%20health:%20a%20systematic%20review&volume=298&issue=19&publication_year=2007&pages=2296-2304&pmid=18029834&doi=10.1001/jama.298.19.2296&)]
+  * 40.Campos C, DePaul VG, Knorr S, Wong JS, Mansfield A, Patterson KK. Validity of the ActiGraph activity monitor for individuals who walk slowly post-stroke. Top Stroke Rehabil. 2018;25(4):295-304. doi: 10.1080/10749357.2018.1446487  [[DOI](https://doi.org/10.1080/10749357.2018.1446487)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/29557275/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Top%20Stroke%20Rehabil&title=Validity%20of%20the%20ActiGraph%20activity%20monitor%20for%20individuals%20who%20walk%20slowly%20post-stroke&volume=25&issue=4&publication_year=2018&pages=295-304&pmid=29557275&doi=10.1080/10749357.2018.1446487&)]
+  * 41.Toth LP, Park S, Springer CM, Feyerabend MD, Steeves JA, Bassett DR. Video-recorded validation of wearable step counters under free-living conditions. Med Sci Sports Exerc. 2018;50(6):1315-1322. doi: 10.1249/MSS.0000000000001569  [[DOI](https://doi.org/10.1249/MSS.0000000000001569)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/29381649/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Med%20Sci%20Sports%20Exerc&title=Video-recorded%20validation%20of%20wearable%20step%20counters%20under%20free-living%20conditions&volume=50&issue=6&publication_year=2018&pages=1315-1322&pmid=29381649&doi=10.1249/MSS.0000000000001569&)]
+  * 42.Keadle SK, Shiroma EJ, Kamada M, Matthews CE, Harris TB, Lee I-M. Reproducibility of accelerometer-assessed physical activity and sedentary time. Am J Prev Med. 2017;52(4):541-548. doi: 10.1016/j.amepre.2016.11.010  [[DOI](https://doi.org/10.1016/j.amepre.2016.11.010)] [[PMC free article](/articles/PMC5362292/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/28062274/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Am%20J%20Prev%20Med&title=Reproducibility%20of%20accelerometer-assessed%20physical%20activity%20and%20sedentary%20time&volume=52&issue=4&publication_year=2017&pages=541-548&pmid=28062274&doi=10.1016/j.amepre.2016.11.010&)]
+  * 43.Bassett DR Jr, Wyatt HR, Thompson H, Peters JC, Hill JO. Pedometer-measured physical activity and health behaviors in US adults. Med Sci Sports Exerc. 2010;42(10):1819-1825. doi: 10.1249/MSS.0b013e3181dc2e54  [[DOI](https://doi.org/10.1249/MSS.0b013e3181dc2e54)] [[PMC free article](/articles/PMC2927728/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/20305579/)] [[Google Scholar](https://scholar.google.com/scholar_lookup?journal=Med%20Sci%20Sports%20Exerc&title=Pedometer-measured%20physical%20activity%20and%20health%20behaviors%20in%20US%20adults&volume=42&issue=10&publication_year=2010&pages=1819-1825&pmid=20305579&doi=10.1249/MSS.0b013e3181dc2e54&)]
+
+
+
+## Associated Data
+
+_This section collects any data citations, data availability statements, or supplementary materials included in this article._
+
+### Supplementary Materials
+
+Supplement 1.
+
+**eTable 1.** Hazard Ratios and 95% Confidence Intervals for All-Cause Mortality by Mean Steps per Day – Sensitivity analysis #1: excluding the first year of follow-up and women with prevalent cardiovascular disease, cancer or diabetes
+
+**eTable 2.** Hazard Ratios and 95% Confidence Intervals for All-Cause Mortality by Mean Steps per Day – Sensitivity analysis #2: excluding women who self-reported their health as less than excellent/good
+
+**eTable 3.** Hazard Ratios and 95% Confidence Intervals for All-Cause Mortality by Mean Steps per Day – Sensitivity analysis #3: excluding women with body mass index <18.5 kg/m2
+
+[Click here for additional data file.](/articles/instance/6547157/bin/jamainternmed-179-1105-s001.pdf) (953.1KB, pdf) 
+
+* * *
+
+Articles from JAMA Internal Medicine are provided here courtesy of **American Medical Association**
+
+![Close](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/close.svg)
+
+## ACTIONS
+
+  * [ ![View on publisher site icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/launch.svg) View on publisher site ](https://doi.org/10.1001/jamainternmed.2019.0899)
+  * ![Cite icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/format_quote.svg) Cite
+  * ![Collections icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/action-bookmark-full.svg) ![Collections icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/action-bookmark-empty.svg) Collections
+  * ![Permalink icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/share.svg) Permalink
+
+## PERMALINK
+
+![Copy icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/content_copy.svg) Copy
+
+
+
+
+## RESOURCES
+
+###  Similar articles 
+
+###  Cited by other articles 
+
+###  Links to NCBI Databases 
+
+## Cite
+
+![Close icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/close.svg)
+
+  * ![Copy icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/content_copy.svg) Copy
+  * ![Download icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/file_download.svg) Download .nbib .nbib
+  * Format: AMA  APA  MLA  NLM 
+
+
+
+
+## Add to Collections
+
+Create a new collection
+
+Add to an existing collection
+
+Name your collection *
+
+Choose a collection 
+
+Unable to load your collection due to an error  
+Please try again
+
+Add  Cancel 
+
+Follow NCBI 
+
+[ NCBI on X (formerly known as Twitter) ](https://twitter.com/ncbi) [ NCBI on Facebook ](https://www.facebook.com/ncbi.nlm) [ NCBI on LinkedIn ](https://www.linkedin.com/company/ncbinlm) [ NCBI on GitHub ](https://github.com/ncbi) [ NCBI RSS feed ](https://ncbiinsights.ncbi.nlm.nih.gov/)
+
+Connect with NLM 
+
+[ NLM on X (formerly known as Twitter) ](https://twitter.com/nlm_nih) [ NLM on Facebook ](https://www.facebook.com/nationallibraryofmedicine) [ NLM on YouTube ](https://www.youtube.com/user/NLMNIH)
+
+[National Library of Medicine   
+8600 Rockville Pike  
+Bethesda, MD 20894](https://www.google.com/maps/place/8600+Rockville+Pike,+Bethesda,+MD+20894/%4038.9959508,
+            -77.101021,17z/data%3D!3m1!4b1!4m5!3m4!1s0x89b7c95e25765ddb%3A0x19156f88b27635b8!8m2!3d38.9959508!
+            4d-77.0988323)
+
+  * [ Web Policies ](https://www.nlm.nih.gov/web_policies.html)
+  * [ FOIA ](https://www.nih.gov/institutes-nih/nih-office-director/office-communications-public-liaison/freedom-information-act-office)
+  * [ HHS Vulnerability Disclosure ](https://www.hhs.gov/vulnerability-disclosure-policy/index.html)
+
+
+  * [ Help ](https://support.nlm.nih.gov/)
+  * [ Accessibility ](https://www.nlm.nih.gov/accessibility.html)
+  * [ Careers ](https://www.nlm.nih.gov/careers/careers.html)
+
+
+
+  * [ NLM ](https://www.nlm.nih.gov/)
+  * [ NIH ](https://www.nih.gov/)
+  * [ HHS ](https://www.hhs.gov/)
+  * [ USA.gov ](https://www.usa.gov/)
+
+
+
+Back to Top ![back to top icon](https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/bb3d0162/var/data/static/img/usa-icons/arrow_upward.svg)
+  *[*]: required
