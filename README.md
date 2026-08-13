@@ -14,6 +14,8 @@ own sessions. What you're browsing is the durable record that conversation
 left behind — reusable, remixable, and auditable in a way a chat transcript
 or a one-shot research PDF is not.
 
+**Browse them rendered:** [lavallee.github.io/flip-examples](https://lavallee.github.io/flip-examples/) — every page generated from the notebook itself.
+
 ## nj-schools — "did NJ school enrollment actually dip?"
 
 The whole notebook came from an exchange like this:

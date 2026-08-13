@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>flip examples</title>
+<style>
+  :root { --ink: #1c1917; --muted: #57534e; --line: #e7e5e4; --bg: #fdfcfb; --accent: #9a3412; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink: #e7e5e4; --muted: #a8a29e; --line: #33302d; --bg: #171412; --accent: #fb923c; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 17px/1.6 Georgia, 'Times New Roman', serif; }
+  main { max-width: 42rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+  h1 { font-size: 1.9rem; margin: 0 0 .4rem; }
+  .dek { color: var(--muted); margin: 0 0 2.2rem; }
+  .card { border-top: 1px solid var(--line); padding: 1.4rem 0; }
+  .card h2 { font-size: 1.15rem; margin: 0 0 .35rem; }
+  .card h2 a { color: var(--accent); text-decoration: none; }
+  .card h2 a:hover { text-decoration: underline; }
+  .card p { margin: 0 0 .5rem; color: var(--muted); }
+  .links a { color: var(--ink); font-size: .88rem; margin-right: 1rem; }
+  footer { border-top: 1px solid var(--line); margin-top: 2.5rem; padding-top: 1.2rem;
+           color: var(--muted); font-size: .88rem; }
+  footer a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>flip examples</h1>
+  <p class="dek">Real, browsable <a href="https://github.com/lavallee/flip"
+  style="color:var(--accent)">flip</a> notebooks — research with custody,
+  grading, and corroboration discipline. No human typed the flip commands
+  in any of these; each was built by an agent inside an ordinary working
+  conversation. Every page below is rendered from the notebook itself.</p>
+
+  <div class="card">
+    <h2><a href="nj-schools/">nj-schools — did NJ enrollment actually dip?</a></h2>
+    <p>Four NJ DOE fall-enrollment files under custody, graded, totals
+    computed two independent ways. The dip was real but modest — and the
+    decline since 2023-24 is now bigger than the pandemic dip.</p>
+    <div class="links"><a href="https://github.com/lavallee/flip-examples/tree/main/nj-schools">notebook source</a></div>
+  </div>
+
+  <div class="card">
+    <h2><a href="nj-enrollment-forward/">nj-enrollment-forward — what happens next?</a></h2>
+    <p>The forward-looking half: dated forecasts with probabilities,
+    resolution criteria, and annulment conditions — the two-object rule
+    (claims carry grades, forecasts carry probabilities) in practice.</p>
+    <div class="links"><a href="https://github.com/lavallee/flip-examples/tree/main/nj-enrollment-forward">notebook source</a></div>
+  </div>
+
+  <div class="card">
+    <h2><a href="rag-hallucination-lit/">rag-hallucination-lit — a small literature review</a></h2>
+    <p>Papers captured as PDFs with hashes, graded, and read into claims —
+    the lit-review kind's collection contract checked by the doctor from
+    day one.</p>
+    <div class="links"><a href="https://github.com/lavallee/flip-examples/tree/main/rag-hallucination-lit">notebook source</a></div>
+  </div>
+
+  <footer>
+    Built with <a href="https://github.com/lavallee/flip">flip</a> and
+    rendered with <a href="https://github.com/lavallee/artoo">artoo</a>.
+    Clone the repo and the whole set is a flip workspace —
+    <code>flip ws show</code> gives the merged roster.
+  </footer>
+</main>
+</body>
+</html>

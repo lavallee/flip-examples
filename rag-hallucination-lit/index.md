@@ -1,13 +1,13 @@
 ---
 okf_version: '0.2'
-flip: '0.8'
+flip: '0.9'
 slug: rag-hallucination-lit
 uid: nb-wvcgb3wh
 title: Does retrieval augmentation reduce hallucination?
 kind: lit-review
 status: active
 created: '2026-07-26'
-updated: '2026-07-26'
+updated: '2026-08-13'
 visibility: public
 renders_public: false
 source_trail_public: true

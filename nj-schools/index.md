@@ -1,13 +1,13 @@
 ---
 okf_version: '0.2'
-flip: '0.8'
+flip: '0.9'
 slug: nj-schools
 uid: nb-bxzfkk5w
 title: NJ enrollment dip
 kind: scout
 status: active
 created: '2026-07-25'
-updated: '2026-07-28'
+updated: '2026-08-13'
 visibility: public
 renders_public: false
 source_trail_public: true

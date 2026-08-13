@@ -1,0 +1,61 @@
+# Renders every notebook with artoo and publishes the set to GitHub Pages.
+#
+# The notebooks are canonical; the renders are derived and disposable, so
+# they are regenerated here on every push rather than committed. artoo's
+# notebook-report is deterministic (no model calls): same notebook, same
+# page.
+name: pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv tool install flip-notebook
+      - run: uv tool install artoo-artifacts
+
+      - name: Render each notebook
+        run: |
+          mkdir -p _site
+          for nb in nj-schools nj-enrollment-forward rag-hallucination-lit; do
+            artoo generate notebook-report --notebook "$nb" --out "/tmp/render/$nb"
+            cp -r "/tmp/render/$nb/site" "_site/$nb"
+          done
+          cp pages/index.html _site/index.html
+
+      - name: Refuse to publish internal names
+        run: |
+          if grep -rniE '\b(weaver|frank|collagen|malo|fab|keel|barnowl|cistern|downunder|paperboy|george|oslo|delphi|trawler|jackdaw|eno)\b' _site; then
+            echo "::error::internal name found in the deployable site"
+            exit 1
+          fi
+
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
