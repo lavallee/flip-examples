@@ -25,6 +25,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
+      # Run before anything is built. The case study in
+      # autonomous-research-loop/ is prose and excerpts that never reach the
+      # rendered site, so the _site gate below cannot see it — this pass can.
+      - name: Refuse private-environment signatures in the source tree
+        run: scripts/check-private-signatures.sh
+
       - uses: astral-sh/setup-uv@v5
       - run: uv tool install flip-notebook
       - run: uv tool install artoo-artifacts
@@ -38,17 +45,12 @@ jobs:
           done
           cp pages/index.html _site/index.html
 
-      # These notebooks render EXTERNAL research, so a bare-codeword grep
-      # false-positives on ordinary words (a captured paper's Oslo
-      # affiliation, a surname, a CSS class). What actually signals a leak
-      # from the maintainer's environment is a path or tool identifier —
-      # block those signatures instead.
+      # The gate that stands between a leak and the public web. --strict has
+      # no exclusions: everything in the deployable is scanned. The signature
+      # list, and the reasoning behind blocking signatures rather than bare
+      # codewords, live in the script.
       - name: Refuse to publish private-environment signatures
-        run: |
-          if grep -rniE 'flip-private|cistern-capture|/media/ubuntussd|/home/marc|\bbarnowl\b|\bdownunder\b' _site; then
-            echo "::error::private-environment signature found in the deployable site"
-            exit 1
-          fi
+        run: scripts/check-private-signatures.sh --strict _site
 
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5

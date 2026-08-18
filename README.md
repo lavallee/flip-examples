@@ -14,6 +14,11 @@ own sessions. What you're browsing is the durable record that conversation
 left behind — reusable, remixable, and auditable in a way a chat transcript
 or a one-shot research PDF is not.
 
+There was no conversation at all behind the last entry,
+[`autonomous-research-loop`](#the-big-one--a-case-study-not-a-notebook) — a
+case study of what flip's record looks like after 43 unattended sessions over
+three days. Start with the small notebooks; finish there.
+
 **Browse them rendered:** [lavallee.github.io/flip-examples](https://lavallee.github.io/flip-examples/) — every page generated from the notebook itself.
 
 ## nj-schools — "did NJ school enrollment actually dip?"
@@ -160,15 +165,87 @@ probe with its cause tag, a re-pose `--sharpened scope`, a dormant
 sub-question with a review date, and a `pursuit`-kind question plan whose
 dated revisions show the route changing as evidence arrived.
 
+---
+
+# The big one — a case study, not a notebook
+
+Everything above is a notebook you can clone and run `flip doctor` against.
+This last entry is different, and it is the reason the set is worth reading
+twice.
+
+## [autonomous-research-loop](autonomous-research-loop/) — "what does this look like after 43 unattended sessions?"
+
+Every notebook above was built in a conversation, in one sitting or a few, and
+closed at 11–45 files. **[`autonomous-research-loop/`](autonomous-research-loop/)**
+is a case study of two **private** notebooks that were not: they were built by
+an unattended research loop that ran for just under 67 hours across 43
+sessions, with no person present, sessions starting two minutes after the last
+one ended at four in the morning.
+
+|  | practitioner notebook | `retraction-watch` (largest above) |
+| --- | ---: | ---: |
+| Captured sources | 380 | 19 |
+| Claims | 82 | 8 |
+| Questions | 47 (0 open) | 6 (1 open) |
+| Work sessions | 43 | 1 |
+| Markdown files | 664 | 45 |
+| On disk | 390 MB | 2.6 MB |
+
+Those notebooks cannot ship — their own manifests say `visibility: private` —
+so the case study works the way a case study should: [twelve verbatim
+excerpts](autonomous-research-loop/excerpts/) from the real pages, every
+redaction marked where it occurs and [explained in
+full](autonomous-research-loop/SANITIZATION.md), and every count checkable
+against the file listing it came from.
+
+What only this scale can show:
+
+- **A [session cadence](autonomous-research-loop/cadence.md) no human
+  produces.** All 43 sessions with real start/end timestamps. Median gap
+  between sessions: 16 minutes. On the last day, 22 sessions from 00:01 to
+  20:18, with 2–5 minutes between them for the whole afternoon.
+- **A question that [reopened](autonomous-research-loop/excerpts/question-Q11-reopened.md).**
+  Answered, reopened 50 minutes later because an audit of a paper the notebook
+  already held failed recomputation, re-answered 40 seconds after that. The
+  first answer stays on the page, with the reason for the reopen between them.
+- **Claims [deliberately left unconfirmed](autonomous-research-loop/excerpts/claim-C18-unconfirmed.md).**
+  Two of 82, both `load_bearing: true`, both named by id in the handoff so
+  nobody mistakes them for unfinished work. One is the best anecdote in the
+  corpus and stays at `unconfirmed` because its source records
+  `base_defined: false`.
+- **An [honest null](autonomous-research-loop/excerpts/claim-C15-bounded-null.md).**
+  The counterpart notebook has 8 of 15 questions still open; what it verified
+  instead is that across nine held evidence fragments, *zero* supply what the
+  question needs — `absence: scope: corpus`, with a probe aimed at the
+  temptation to universalize it.
+- **What [`verified` actually costs](autonomous-research-loop/excerpts/claim-C22-kubestellar.md):**
+  a hundred lines of adversarial test frontmatter guarding one sentence that
+  is half concession.
+
+It also documents an [attribution
+correction](autonomous-research-loop/SANITIZATION.md#r1--attribution) — nearly
+every event in these notebooks is attributed to a human who was asleep — which turns
+out to be a finding about flip's `by:` field rather than a redaction note.
+
 ## Rights
 
-Featured notebooks ship their captured bytes, so every capture here is
-redistributable: NJ DOE enrollment files are New Jersey public records
+The six browsable notebooks ship their captured bytes, so every capture in
+them is redistributable: NJ DOE enrollment files are New Jersey public records
 published for reuse; the njschooldata.fyi explainer is the maintainer's own
 work. The newer notebooks capture public/government pages, open-access
 papers (PMC/CC), public API responses, and dated archive snapshots of
 publisher pages; anti-bot shells kept as custody are the refusals
-themselves. Notebook prose and structure: MIT, like flip itself.
+themselves.
+
+`autonomous-research-loop/` is the exception and says so: it is a case study of
+private notebooks, it **cites captures it does not redistribute**, and its
+sources are arXiv and conference preprints, peer-reviewed proceedings, GitHub
+API records for public repositories, public practitioner surveys, and public
+forum testimony cited by thread rather than by poster. Named third-party
+projects in it are real public open-source projects, evidenced from their own
+public artifacts.
+
+Notebook prose and structure: MIT, like flip itself.
 
 ## Exploring
 
