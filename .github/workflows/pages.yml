@@ -40,7 +40,11 @@ jobs:
         run: |
           mkdir -p _site
           for nb in nj-schools nj-enrollment-forward rag-hallucination-lit okf-origins ten-thousand-steps retraction-watch ev-charger-watch; do
-            artoo generate notebook-report --notebook "$nb" --out "/tmp/render/$nb"
+            title_args=()
+            if [[ "$nb" == "okf-origins" ]]; then
+              title_args=(--title "OKF origins")
+            fi
+            artoo generate notebook-report --notebook "$nb" --out "/tmp/render/$nb" "${title_args[@]}"
             cp -r "/tmp/render/$nb/site" "_site/$nb"
           done
           cp pages/index.html _site/index.html

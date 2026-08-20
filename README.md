@@ -124,6 +124,9 @@ claim kept on the record when OKF moved from v0.1 to v0.2.
 
 What to look at in [`okf-origins/`](okf-origins/):
 
+- [`drafts/v1/draft.md`](okf-origins/drafts/v1/draft.md) — the finished
+  reader-facing report: clear lineage, incomplete origin custody; real
+  planning, no visible schedule.
 - [`TRANSCRIPT.md`](okf-origins/TRANSCRIPT.md) — the human supplies one
   reporting assignment; the agent's research operations stay underneath the
   conversation instead of becoming a CLI tutorial.
