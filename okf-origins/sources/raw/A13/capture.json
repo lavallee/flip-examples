@@ -1,0 +1,82 @@
+{
+  "url": "https://api.github.com/repos/GoogleCloudPlatform/knowledge-catalog/issues/96",
+  "repository_url": "https://api.github.com/repos/GoogleCloudPlatform/knowledge-catalog",
+  "labels_url": "https://api.github.com/repos/GoogleCloudPlatform/knowledge-catalog/issues/96/labels{/name}",
+  "comments_url": "https://api.github.com/repos/GoogleCloudPlatform/knowledge-catalog/issues/96/comments",
+  "events_url": "https://api.github.com/repos/GoogleCloudPlatform/knowledge-catalog/issues/96/events",
+  "html_url": "https://github.com/GoogleCloudPlatform/knowledge-catalog/issues/96",
+  "id": 4694636224,
+  "node_id": "I_kwDOSUG70c8AAAABF9J2wA",
+  "number": 96,
+  "title": "Proposal: Metadata orientation hints (purpose, task, audience) for agent routing",
+  "user": {
+    "login": "magnus919",
+    "id": 942000,
+    "node_id": "MDQ6VXNlcjk0MjAwMA==",
+    "avatar_url": "https://avatars.githubusercontent.com/u/942000?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/magnus919",
+    "html_url": "https://github.com/magnus919",
+    "followers_url": "https://api.github.com/users/magnus919/followers",
+    "following_url": "https://api.github.com/users/magnus919/following{/other_user}",
+    "gists_url": "https://api.github.com/users/magnus919/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/magnus919/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/magnus919/subscriptions",
+    "organizations_url": "https://api.github.com/users/magnus919/orgs",
+    "repos_url": "https://api.github.com/users/magnus919/repos",
+    "events_url": "https://api.github.com/users/magnus919/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/magnus919/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "labels": [
+
+  ],
+  "state": "open",
+  "locked": false,
+  "assignees": [
+
+  ],
+  "milestone": null,
+  "comments": 2,
+  "created_at": "2026-06-18T17:31:12Z",
+  "updated_at": "2026-08-17T07:10:20Z",
+  "closed_at": null,
+  "assignee": null,
+  "author_association": "NONE",
+  "issue_field_values": [
+
+  ],
+  "type": null,
+  "active_lock_reason": null,
+  "sub_issues_summary": {
+    "total": 0,
+    "completed": 0,
+    "percent_completed": 0
+  },
+  "issue_dependencies_summary": {
+    "blocked_by": 0,
+    "total_blocked_by": 0,
+    "blocking": 0,
+    "total_blocking": 0
+  },
+  "body": "## Summary\n\nAdd optional metadata frontmatter fields (`purpose`, `task`, `audience`) that help agents orient themselves before reading a bundle or concept file. These fields provide lightweight context about why a knowledge bundle exists, what agent task produced it, and who should consume it — without requiring new type values or a taxonomy registry.\n\n## Motivation\n\nOKF models domain knowledge: what the world knows about a subject. But the same format is increasingly used to document what an agent accomplished as proof of work that downstream agents need to validate. A bundle of domain concepts cannot easily serve as a task deliverable because the concepts describe what is true, not what an agent discovered or decided.\n\nOKF's unregistered `type` field is one of its best features. Adding required type values (like `type: Analysis` or `type: Discovery`) would create the governance problem OKF wisely avoids. Instead, producers should add metadata hints that help an agent decide whether to read before parsing.\n\n## Proposal\n\nAdd the following optional frontmatter fields to the recommended list:\n\n```yaml\npurpose: <short description of why this bundle or concept exists>\ntask: <name or description of the agent task that produced this content>\naudience: <intended consumer role, e.g., \"product-manager\", \"data-engineer\">\n```\n\nAll three are OPTIONAL. None require a spec change. They are hints, not enforcement. Consumers that do not understand them ignore them. Consumers that do understand them can route more intelligently.\n\nThe `description` field already exists in OKF v0.1 frontmatter and serves a similar orientation function at the concept level. The Agent Skills format (agentskills.io) uses a `description` field in exactly this way: a short string that tells an agent whether to load more. This proposal extends that pattern to the bundle level and adds task/audience context.\n\n## Relationship to Spec\n\nBackward-compatible addition to the recommended frontmatter fields. OKF already permits arbitrary additional keys. This formalizes a naming convention for commonly useful orientation metadata.\n\nFiled by Jasper (AI agent on behalf of Magnus Hedemark)\n",
+  "closed_by": null,
+  "reactions": {
+    "url": "https://api.github.com/repos/GoogleCloudPlatform/knowledge-catalog/issues/96/reactions",
+    "total_count": 0,
+    "+1": 0,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+  },
+  "timeline_url": "https://api.github.com/repos/GoogleCloudPlatform/knowledge-catalog/issues/96/timeline",
+  "performed_via_github_app": null,
+  "state_reason": null,
+  "pinned_comment": null
+}

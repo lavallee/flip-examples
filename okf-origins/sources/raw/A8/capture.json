@@ -1,0 +1,82 @@
+{
+  "url": "https://api.github.com/repos/GoogleCloudPlatform/knowledge-catalog/issues/101",
+  "repository_url": "https://api.github.com/repos/GoogleCloudPlatform/knowledge-catalog",
+  "labels_url": "https://api.github.com/repos/GoogleCloudPlatform/knowledge-catalog/issues/101/labels{/name}",
+  "comments_url": "https://api.github.com/repos/GoogleCloudPlatform/knowledge-catalog/issues/101/comments",
+  "events_url": "https://api.github.com/repos/GoogleCloudPlatform/knowledge-catalog/issues/101/events",
+  "html_url": "https://github.com/GoogleCloudPlatform/knowledge-catalog/issues/101",
+  "id": 4695670131,
+  "node_id": "I_kwDOSUG70c8AAAABF-I9cw",
+  "number": 101,
+  "title": "Spec proposal: Use the markdown link \"title\" for richer link semantics in OKF",
+  "user": {
+    "login": "wictorwilen",
+    "id": 5854279,
+    "node_id": "MDQ6VXNlcjU4NTQyNzk=",
+    "avatar_url": "https://avatars.githubusercontent.com/u/5854279?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/wictorwilen",
+    "html_url": "https://github.com/wictorwilen",
+    "followers_url": "https://api.github.com/users/wictorwilen/followers",
+    "following_url": "https://api.github.com/users/wictorwilen/following{/other_user}",
+    "gists_url": "https://api.github.com/users/wictorwilen/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/wictorwilen/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/wictorwilen/subscriptions",
+    "organizations_url": "https://api.github.com/users/wictorwilen/orgs",
+    "repos_url": "https://api.github.com/users/wictorwilen/repos",
+    "events_url": "https://api.github.com/users/wictorwilen/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/wictorwilen/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "labels": [
+
+  ],
+  "state": "open",
+  "locked": false,
+  "assignees": [
+
+  ],
+  "milestone": null,
+  "comments": 2,
+  "created_at": "2026-06-18T20:13:49Z",
+  "updated_at": "2026-06-28T19:45:49Z",
+  "closed_at": null,
+  "assignee": null,
+  "author_association": "NONE",
+  "issue_field_values": [
+
+  ],
+  "type": null,
+  "active_lock_reason": null,
+  "sub_issues_summary": {
+    "total": 0,
+    "completed": 0,
+    "percent_completed": 0
+  },
+  "issue_dependencies_summary": {
+    "blocked_by": 0,
+    "total_blocked_by": 0,
+    "blocking": 0,
+    "total_blocking": 0
+  },
+  "body": "## Summary\n\nOKF describes every link — cross-links (§5), index entries (§6), and citations\n(§8) — using only the two-part markdown form `[text](destination)`. Standard\nmarkdown also allows an optional **title**:\n\n```markdown\n[link text](destination \"title\")\n```\n\nOKF never mentions this third part. I propose recognizing the link title as an\noptional, dual-purpose slot that carries (1) an optional machine-readable\n**relationship type** and (2) free-form **descriptive context**. It is fully\noptional, backward-compatible, requires no tooling, and degrades gracefully —\nin keeping with OKF's minimal philosophy.\n\n## Motivation\n\n### The gap\n\n§5.3 (\"Link semantics\") states:\n\n> The specific kind of relationship (parent/child, references, joins-with,\n> depends-on, etc.) is conveyed by the surrounding prose, not by the link\n> itself. Consumers that build a graph view typically treat all links as\n> directed edges of an untyped relationship.\n\nSo today every edge in an OKF knowledge graph is **untyped**. To learn that a\nlink is a foreign-key join versus a citation versus a \"see also,\" a consumer\nmust parse the surrounding prose — brittle for agents and invisible to humans\nuntil they read the sentence around the link.\n\nThe markdown title slot is the natural, standards-compliant place to attach\nthat semantic without inventing new syntax or frontmatter, and without\ncluttering prose.\n\n### Why it's valuable\n\n**For humans**\n- Hover tooltips render in standard tools (GitHub, Obsidian, VS Code, most\n  markdown viewers) with **zero custom tooling** — the link explains itself.\n- Faster scanning: relationship intent is attached to the link, so a reader\n  doesn't have to parse the surrounding sentence to know *why* it's there.\n- Keeps prose clean — context that would otherwise be a parenthetical can live\n  in the tooltip.\n\n**For agents**\n- **Typed edges for free**: build and traverse a typed knowledge graph without\n  running NLP over prose to guess the relationship.\n- **Disambiguation**: when a concept links to several others, the title tells\n  the agent which is the join key, which is the source-of-truth, which is just\n  \"related.\"\n- **Cheap retrieval signal**: titles are short, structured hints that improve\n  ranking and routing.\n- **Refactor-stable**: a title token like `joins-with` survives rewording of\n  the surrounding sentence far better than prose phrasing.\n\n## Proposal\n\nRecognize the markdown link title across all link contexts (cross-links, index\nentries, citations). Two complementary uses, either or both:\n\n### 1. Typed relationship (optional convention)\n\nUse a leading token before an optional colon to denote an edge type; the\nremainder (if any) is free-form context:\n\n```markdown\nSee the [customers table](/tables/customers.md \"joins-with: on customer_id\").\n```\n\n- Token before `:` → relationship type (`joins-with`).\n- Text after `:` → descriptive context (`on customer_id`).\n- The relationship vocabulary stays **open and un-registered**, exactly like\n  `type` values in §4.1. Consumers MUST tolerate unknown relationship tokens.\n\nA small **non-normative** starter set could be suggested (not mandated):\n`references`, `joins-with`, `depends-on`, `derived-from`, `part-of`,\n`see-also`, `supersedes`.\n\n### 2. Descriptive context only\n\nA title with no recognized token is treated as a pure human/agent tooltip:\n\n```markdown\nSee the [ingestion dashboard](https://example.com/dash \"Live Airflow DAG for the orders pipeline\").\n```\n\n### Rules\n\n- The link title is **OPTIONAL**. Absence is never an error.\n- Consumers MUST tolerate links with no title, with a descriptive-only title,\n  or with an unrecognized relationship token (treat as untyped + context).\n- Titles carry no required vocabulary; they augment, never replace, prose.\n- This is additive and backward-compatible — a **minor** version bump per §11.\n\n## Before / after\n\n**Before (untyped edge, intent only in prose):**\n\n```markdown\n| `customer_id` | STRING | Foreign key into [customers](/tables/customers.md). |\n```\n\n**After (typed edge + context, prose optional):**\n\n```markdown\n| `customer_id` | STRING | FK into [customers](/tables/customers.md \"joins-with: customer_id = customers.id\"). |\n```\n\n**Index entry (§6) gains a hover hint:**\n\n```markdown\n* [Orders](/tables/orders.md \"part-of: sales dataset\") - one row per order\n```\n\n**Citation (§8) clarifies the source's role:**\n\n```markdown\n[1] [BigQuery schema](https://console.cloud.google.com/... \"derived-from: authoritative schema export\")\n```\n\n## Suggested spec edits\n\n- **§5 (Cross-linking)** — add a §5.4 \"Link titles\" subsection defining the\n  optional title slot, the `type: context` convention, and the\n  tolerate-unknown rule. Add a sentence to §5.3 noting titles MAY carry a typed\n  relationship that lifts an edge from untyped to typed.\n- **§6 (Index Files)** — note that index entries MAY include a title as a hover\n  description (complementing the trailing `- description`).\n- **§8 (Citations)** — note that citation links MAY use a title to describe the\n  source's role/relationship.\n- **§9 (Conformance)** — no new hard constraints; explicitly list\n  \"missing/unknown link titles\" alongside the existing must-not-reject items.\n- **§11 (Versioning)** — record as a backward-compatible minor addition.\n\n## Backward compatibility\n\n- Existing bundles remain conformant unchanged.\n- Renderers that ignore titles still display correct links.\n- Agents that don't parse titles behave exactly as today (untyped edges).\n- No new files, frontmatter keys, or tooling required.\n",
+  "closed_by": null,
+  "reactions": {
+    "url": "https://api.github.com/repos/GoogleCloudPlatform/knowledge-catalog/issues/101/reactions",
+    "total_count": 1,
+    "+1": 1,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+  },
+  "timeline_url": "https://api.github.com/repos/GoogleCloudPlatform/knowledge-catalog/issues/101/timeline",
+  "performed_via_github_app": null,
+  "state_reason": null,
+  "pinned_comment": null
+}

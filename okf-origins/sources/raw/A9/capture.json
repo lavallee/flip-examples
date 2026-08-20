@@ -1,0 +1,82 @@
+{
+  "url": "https://api.github.com/repos/GoogleCloudPlatform/knowledge-catalog/issues/175",
+  "repository_url": "https://api.github.com/repos/GoogleCloudPlatform/knowledge-catalog",
+  "labels_url": "https://api.github.com/repos/GoogleCloudPlatform/knowledge-catalog/issues/175/labels{/name}",
+  "comments_url": "https://api.github.com/repos/GoogleCloudPlatform/knowledge-catalog/issues/175/comments",
+  "events_url": "https://api.github.com/repos/GoogleCloudPlatform/knowledge-catalog/issues/175/events",
+  "html_url": "https://github.com/GoogleCloudPlatform/knowledge-catalog/issues/175",
+  "id": 4835088232,
+  "node_id": "I_kwDOSUG70c8AAAABIDGXaA",
+  "number": 175,
+  "title": "Bundle-local registry for external OKF references",
+  "user": {
+    "login": "joern-schlingensiepen",
+    "id": 33124700,
+    "node_id": "MDQ6VXNlcjMzMTI0NzAw",
+    "avatar_url": "https://avatars.githubusercontent.com/u/33124700?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/joern-schlingensiepen",
+    "html_url": "https://github.com/joern-schlingensiepen",
+    "followers_url": "https://api.github.com/users/joern-schlingensiepen/followers",
+    "following_url": "https://api.github.com/users/joern-schlingensiepen/following{/other_user}",
+    "gists_url": "https://api.github.com/users/joern-schlingensiepen/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/joern-schlingensiepen/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/joern-schlingensiepen/subscriptions",
+    "organizations_url": "https://api.github.com/users/joern-schlingensiepen/orgs",
+    "repos_url": "https://api.github.com/users/joern-schlingensiepen/repos",
+    "events_url": "https://api.github.com/users/joern-schlingensiepen/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/joern-schlingensiepen/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "labels": [
+
+  ],
+  "state": "open",
+  "locked": false,
+  "assignees": [
+
+  ],
+  "milestone": null,
+  "comments": 1,
+  "created_at": "2026-07-08T06:52:17Z",
+  "updated_at": "2026-07-11T20:22:40Z",
+  "closed_at": null,
+  "assignee": null,
+  "author_association": "NONE",
+  "issue_field_values": [
+
+  ],
+  "type": null,
+  "active_lock_reason": null,
+  "sub_issues_summary": {
+    "total": 0,
+    "completed": 0,
+    "percent_completed": 0
+  },
+  "issue_dependencies_summary": {
+    "blocked_by": 0,
+    "total_blocked_by": 0,
+    "blocking": 0,
+    "total_blocking": 0
+  },
+  "body": "# Proposal: Bundle-local registry for external OKF references\n\n## Framing\n\nThis proposal is written based on my current reading of the OKF v0.1\ndraft SPEC and is offered as a **contribution to the discussion**,\nnot as a finished specification. It is entirely possible that I am\nidentifying a problem where none exists; the OKF use case as the\nmaintainers see it may differ from mine, or the gap I describe may\nalready be intended to be handled outside the SPEC.\n\nMy reading of OKF: it is meant to be a **self-contained format** for\nproviding information to AI agents, which typically consume that\ninformation from files on disk. From that vantage point, the use\ncase that motivates this proposal is that such bundles will often\nneed to include information from **other OKF bundles** without\ngiving up self-containment.\n\nIf the maintainers' framing of OKF differs; for example, if bundles\nare envisioned as strictly leaf artefacts and cross-bundle knowledge\nis expected to be handled by the consuming service or agent; then\nthe mechanism proposed below is not needed and I welcome that\nredirection.\n\nThe rest of this document assumes that reading is at least plausible\nand proposes a minimal, backwards-compatible mechanism.\n\n## Motivation\n\nThe OKF v0.1 SPEC establishes bundles as **self-contained**\nhierarchical collections of markdown documents (§3). Absolute links\nstart with `/` and resolve relative to the bundle root (§5.1). This\nis intentional and gives OKF its clean, portable substrate.\n\nIn practice, however, a bundle almost always **references knowledge\nthat lives in another bundle**. A private organisational catalog may\nwant to cite entries from `crypto_bitcoin` or `ga4` under\n`GoogleCloudPlatform/knowledge-catalog`; a research bundle may want\nto pull in concepts from a domain reference bundle it doesn't own.\n\nThe SPEC currently offers no mechanism for such references beyond\nfilesystem-relative paths, which break the self-contained property\nand depend on how the consuming project happens to lay bundles out on\ndisk.\n\nThis proposal adds a **minimal, backwards-compatible mechanism** for\nexternal references while preserving OKF's self-containment.\n\n## Design\n\n### 1. Bundle-local registry file\n\nA bundle MAY contain a file `okf-registry.yaml` at its root. Its\npresence declares that the bundle imports one or more external OKF\nbundles at specific **mount paths** within its own tree.\n\n**Filename convention:** `okf-registry.yaml` (fixed; discoverable by\nname).\n\n**Schema:**\n\n```yaml\nversion: 1\nmounts:\n  <path/within/bundle>:\n    source: <URL-like reference>\n    ref: <optional git ref, tag, or version string>\n    subpath: <optional path within the source>\n    checksum: <optional integrity digest>\n```\n\n**Example:**\n\n```yaml\nversion: 1\nmounts:\n  external/ga4:\n    source: git+https://github.com/GoogleCloudPlatform/knowledge-catalog.git\n    subpath: okf/bundles/ga4\n    ref: main\n  external/bitcoin:\n    source: git+https://github.com/GoogleCloudPlatform/knowledge-catalog.git\n    subpath: okf/bundles/crypto_bitcoin\n    ref: main\n  vendor/legal-base:\n    catalog: https://acme.internal/okf-catalog.yaml\n    catalog_query: okf-catalog-v1\n    bundle: base\n    ref: v2.1.0\n```\n\nMount paths are ordinary subpaths within the bundle. Bundle authors\nMAY group them under a common prefix (e.g. `external/`) or place\nthem anywhere.\n\n**Multi-source (mirrors and fallbacks).** Any URL-valued field\n(`source`, `catalog`) MAY be given as either a single string or a\nYAML sequence of strings. Tools SHOULD try entries in order and use\nthe first that resolves successfully:\n\n```yaml\nmounts:\n  external/ga4:\n    source:\n      - git+https://github.com/GoogleCloudPlatform/knowledge-catalog.git\n      - git+https://mirror.acme.internal/knowledge-catalog.git\n    subpath: okf/bundles/ga4\n    ref: main\n```\n\n### 2. Provider types and catalog resolution\n\nA mount's `source` (or `catalog:` reference) is resolved to actual\nbundle content by the OKF manager tool. Two resolution paths are\nproposed.\n\n#### 2.1 Direct source\n\n`source` names a concrete location for the bundle:\n\n| Prefix                              | Meaning                                                                     |\n|-------------------------------------|-----------------------------------------------------------------------------|\n| `git+https://<repo>.git`            | Git repository over HTTPS. `ref` = branch, tag, or commit; `subpath` = bundle path inside the repo. |\n| `git+ssh://<repo>.git`              | Same, over SSH.                                                             |\n| `https://<url>.zip` (or `.tar.gz`)  | Downloadable archive; `checksum` recommended for integrity.                 |\n\nExample:\n\n```yaml\nmounts:\n  external/ga4:\n    source: git+https://github.com/GoogleCloudPlatform/knowledge-catalog.git\n    subpath: okf/bundles/ga4\n    ref: main\n```\n\n#### 2.2 Catalog reference\n\nInstead of a direct source, a mount MAY delegate resolution to an\n**external catalog**. Real-world knowledge catalogs come in many\nshapes: some are static YAML files, others are live services (e.g.\nGoogle Knowledge Catalog / Dataplex, or private data-catalog\nproducts with proprietary APIs). This proposal therefore\nstandardises the **resolution mechanism** but deliberately does\n**not** fix a single catalog file format or protocol.\n\nA catalog reference declares three things:\n\n- **`catalog:`** — the URL of the catalog (or an array of URLs).\n- **`catalog_query:`** — the name of the query adapter that knows\n  how to interpret the catalog and look up a bundle by name.\n- **`bundle:`** — the name or ID of the bundle to look up inside\n  that catalog.\n\nExample:\n\n```yaml\nmounts:\n  external/ga4:\n    catalog: https://acme.internal/okf-catalog.yaml\n    catalog_query: okf-catalog-v1\n    bundle: ga4\n    ref: main   # optional, overrides the catalog's default\n```\n\nThe tool selects the query adapter identified by `catalog_query`,\nuses it to fetch the catalog at `catalog:` and look up `bundle:`,\nthen resolves the result to a concrete source and materialises the\nbundle at the mount path.\n\n**Suggested default adapter name:** `okf-catalog-v1`. The concrete\nschema (or service protocol) behind this name is intentionally left\nopen so that alignment can happen upstream,\nideally in coordination with the Knowledge Catalog project and any\nother prospective catalog backends.\n\nConsumers unaware of a specific query adapter SHOULD fail cleanly\n(\"unsupported catalog query\") rather than attempt best-effort\nresolution.\n\n#### 2.3 Self-containment\n\nBoth resolution paths keep the bundle self-describing: everything\nneeded to resolve an external mount is inside `okf-registry.yaml`.\nA direct source names the concrete location; a catalog reference\nnames the catalog URL, the query adapter to interpret it, and the\nbundle key to look up. Nothing depends on tool-side configuration\nor on well-known names outside the bundle.\n\nConsumers unaware of a specific provider form or query adapter\nSHOULD ignore the mount gracefully.\n\n### 3. Linking to external content\n\nWithin the importing bundle, references to external content are\n**ordinary bundle-absolute markdown links** (§5.1):\n\n```markdown\nSee [GA4 Events](/external/ga4/tables/events.md) for schema.\n```\n\nNo new URI scheme, no new link form. The link is valid OKF because\nthe mount path is part of the bundle's tree from the consumer's\nperspective.\n\n### 4. Tool responsibilities\n\nAn OKF manager tool implementing this proposal MUST:\n\n1. Read `okf-registry.yaml` at bundle load time.\n2. Make the declared external bundles available at their mount paths\n   before consumers traverse the bundle.\n3. Ensure the mount targets are read-only (writes belong in the\n   source, not the mount).\n\n**Phase 1 implementation:** materialise each mount as a read-only\nfilesystem copy fetched from `source` at the specified `ref`. Cache\nunder the mount path.\n\n**Phase 2 (optional):** mount via FUSE (or an equivalent user-space\nfilesystem) so external content is streamed on demand rather than\ncopied. The mount path stays the same; only the implementation\nunderneath changes.\n\n### 5. Version-control hygiene\n\nMount targets SHOULD be excluded from the bundle's version control\n(e.g. listed in `.gitignore`). The `okf-registry.yaml`  (including \n`source`, `ref`, and optional `checksum`) is the reproducible\ndeclaration; the materialised bytes are a cache.\n\n### 6. Self-containment is preserved\n\nFrom an OKF consumer's perspective, the bundle **is** self-contained:\nevery referenced path resolves within the bundle tree.\n\nThe registry is a **producer-side** agreement about how the tree\ngets populated. This is fully compatible with the existing v0.1\nSPEC — consumers that ignore `okf-registry.yaml` still see a valid,\nself-contained bundle tree once the manager tool has populated the\nmounts.\n\n## Open questions\n\n- **Nested bundles:** if a mounted bundle contains its own\n  `okf-registry.yaml`, does the tool recurse? Proposed: yes, with\n  cycle detection.\n- **Read-only enforcement:** MUST or SHOULD? Proposed: SHOULD;\n  producers may explicitly override for local development.\n- **Registry file format:** YAML only, or should JSON be permitted?\n  Proposed: YAML only for consistency with frontmatter conventions.\n- **Catalog format(s) behind `catalog_query`:** the concrete schema\n  or service protocol identified by adapter names such as\n  `okf-catalog-v1` is deliberately left open by this proposal. Real\n  catalogs today span static YAML files and live services (e.g.\n  Google Knowledge Catalog / Dataplex). The community should align\n  on one or more canonical formats, each with its own adapter name.\n  This proposal only fixes the *mechanism* by which a registry\n  entry names an adapter and passes it a bundle key.\n- **Multi-source semantics:** for array-valued URL fields, tools\n  SHOULD try entries in order — but should they fail fast on the\n  first success, race in parallel, or verify all yield equivalent\n  content? Proposed: sequential try-in-order, first success wins;\n  checksums (where present) SHOULD be verified to catch mirror\n  divergence.\n\n## Backwards compatibility\n\nFully backwards-compatible. `okf-registry.yaml` is optional; bundles\nwithout it behave exactly as before. Consumers unaware of the\nproposal see mounts as ordinary subdirectories (once populated) and\nprocess them as regular OKF content.\n\n## Reference implementation\n\nNot yet available. This proposal is the minimum specification\nneeded before implementation begins.\n",
+  "closed_by": null,
+  "reactions": {
+    "url": "https://api.github.com/repos/GoogleCloudPlatform/knowledge-catalog/issues/175/reactions",
+    "total_count": 0,
+    "+1": 0,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+  },
+  "timeline_url": "https://api.github.com/repos/GoogleCloudPlatform/knowledge-catalog/issues/175/timeline",
+  "performed_via_github_app": null,
+  "state_reason": null,
+  "pinned_comment": null
+}

@@ -39,7 +39,7 @@ jobs:
       - name: Render each notebook
         run: |
           mkdir -p _site
-          for nb in nj-schools nj-enrollment-forward rag-hallucination-lit ten-thousand-steps retraction-watch ev-charger-watch; do
+          for nb in nj-schools nj-enrollment-forward rag-hallucination-lit okf-origins ten-thousand-steps retraction-watch ev-charger-watch; do
             artoo generate notebook-report --notebook "$nb" --out "/tmp/render/$nb"
             cp -r "/tmp/render/$nb/site" "_site/$nb"
           done

@@ -107,6 +107,40 @@ Also featured: [flip's own website notebook](https://github.com/lavallee/flip/tr
 — the notebook backing every claim on the flip site, including a superseded
 claim kept on the record when OKF moved from v0.1 to v0.2.
 
+## okf-origins — "where did OKF come from, and is there a roadmap?"
+
+> **Human:** let's use flip to track the origins of OKF and what precedents it
+> builds on, what critiques / gaps currently exist, and whether there's any
+> evidence of a roadmap or other planning.
+>
+> **Agent:** *traces the public import history, captures the declared
+> predecessor and current spec, reads six independently authored gap
+> proposals, and checks bounded roadmap surfaces:* OKF explicitly formalizes
+> Karpathy's LLM-wiki pattern, but its public Google repository begins at a
+> snapshot that did not preserve the upstream history. Current pressure
+> clusters around identity, routing, relationship semantics, retrieval, and
+> composition. No formal roadmap appeared in the checked files or milestones;
+> spec deferrals and active proposals still show planning without a schedule.
+
+What to look at in [`okf-origins/`](okf-origins/):
+
+- [`TRANSCRIPT.md`](okf-origins/TRANSCRIPT.md) — the human supplies one
+  reporting assignment; the agent's research operations stay underneath the
+  conversation instead of becoming a CLI tutorial.
+- [`analysis/findings.md`](okf-origins/analysis/findings.md) — direct design
+  precedent, implementation substrate, and second-order Memex lineage kept
+  separate.
+- [`claims/`](okf-origins/claims/) — eleven load-bearing verified claims:
+  document-subject claims gated by severe attribution tests, a six-source gap
+  synthesis, and a bounded roadmap null with a severe scope test.
+- [`references/`](okf-origins/references/) and
+  [`sources/`](okf-origins/sources/) — seventeen research sources plus the
+  captured transcript. The unavailable pre-import repository is recorded as
+  `PRIMARY-LOST`, not silently dropped or treated as evidence.
+- [`questions/`](okf-origins/questions/) — all four assignment questions
+  answered, with reopen conditions for a recovered upstream history, resolved
+  proposals, or a newly visible roadmap surface.
+
 ## ten-thousand-steps — "where does 10,000 steps actually come from?"
 
 > **Human:** Is 10,000 steps a day actually an evidence-based target?
@@ -229,7 +263,7 @@ out to be a finding about flip's `by:` field rather than a redaction note.
 
 ## Rights
 
-The six browsable notebooks ship their captured bytes, so every capture in
+The seven browsable notebooks ship their captured bytes, so every capture in
 them is redistributable: NJ DOE enrollment files are New Jersey public records
 published for reuse; the njschooldata.fyi explainer is the maintainer's own
 work. The newer notebooks capture public/government pages, open-access

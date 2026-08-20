@@ -1,0 +1,82 @@
+{
+  "url": "https://api.github.com/repos/GoogleCloudPlatform/knowledge-catalog/issues/93",
+  "repository_url": "https://api.github.com/repos/GoogleCloudPlatform/knowledge-catalog",
+  "labels_url": "https://api.github.com/repos/GoogleCloudPlatform/knowledge-catalog/issues/93/labels{/name}",
+  "comments_url": "https://api.github.com/repos/GoogleCloudPlatform/knowledge-catalog/issues/93/comments",
+  "events_url": "https://api.github.com/repos/GoogleCloudPlatform/knowledge-catalog/issues/93/events",
+  "html_url": "https://github.com/GoogleCloudPlatform/knowledge-catalog/issues/93",
+  "id": 4694631033,
+  "node_id": "I_kwDOSUG70c8AAAABF9JieQ",
+  "number": 93,
+  "title": "Proposal: Layer field (concept, analysis, synthesis) as a mandatory OKF convention",
+  "user": {
+    "login": "magnus919",
+    "id": 942000,
+    "node_id": "MDQ6VXNlcjk0MjAwMA==",
+    "avatar_url": "https://avatars.githubusercontent.com/u/942000?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/magnus919",
+    "html_url": "https://github.com/magnus919",
+    "followers_url": "https://api.github.com/users/magnus919/followers",
+    "following_url": "https://api.github.com/users/magnus919/following{/other_user}",
+    "gists_url": "https://api.github.com/users/magnus919/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/magnus919/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/magnus919/subscriptions",
+    "organizations_url": "https://api.github.com/users/magnus919/orgs",
+    "repos_url": "https://api.github.com/users/magnus919/repos",
+    "events_url": "https://api.github.com/users/magnus919/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/magnus919/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "labels": [
+
+  ],
+  "state": "open",
+  "locked": false,
+  "assignees": [
+
+  ],
+  "milestone": null,
+  "comments": 0,
+  "created_at": "2026-06-18T17:30:20Z",
+  "updated_at": "2026-06-18T17:30:20Z",
+  "closed_at": null,
+  "assignee": null,
+  "author_association": "NONE",
+  "issue_field_values": [
+
+  ],
+  "type": null,
+  "active_lock_reason": null,
+  "sub_issues_summary": {
+    "total": 0,
+    "completed": 0,
+    "percent_completed": 0
+  },
+  "issue_dependencies_summary": {
+    "blocked_by": 0,
+    "total_blocked_by": 0,
+    "blocking": 0,
+    "total_blocking": 0
+  },
+  "body": "## Summary\n\nAdopt a `layer` frontmatter field as a required convention for OKF concept documents, with recommended values of `concept`, `analysis`, or `synthesis`. This enables multi-agent routing by depth rather than type — a PM agent reads synthesis files, a domain expert reads analysis files, a validator reads concept/dossier files — without the agent loading and parsing every file to determine its role.\n\n## Motivation\n\nOKF currently treats all concepts as peers. A `type: Metric` document and a `type: Playbook` document share the same structural level. An agent looking for strategic guidance has to wade through table schemas to find the playbook it needs. There is no way to distinguish \"this file synthesizes other files\" from \"this file is a primary reference concept.\"\n\n## Proposal\n\nAdd to the recommended frontmatter fields:\n\n```yaml\nlayer: concept | analysis | synthesis   # Optional, recommended\n```\n\n**Semantics:**\n\n| Value | What it contains | Typical consumer |\n|-------|-----------------|------------------|\n| `concept` | A primary knowledge unit — table schema, metric definition, API reference (the current default for all OKF concepts) | Any agent that needs reference knowledge |\n| `analysis` | A synthesis of multiple concepts into findings or evaluation — competitive analysis, feasibility assessment, dimensional analysis | Domain specialists, analyst agents |\n| `synthesis` | A summary of multiple analyses into strategic implications or recommendations | PM agents, executives, quick scanners |\n\nProducers SHOULD adopt this as a mandatory internal convention. Consumers that do not understand the layer field treat everything as `concept` (the default). Consumers that do understand it route differently by layer.\n\n## Relationship to Spec\n\nThis is a backward-compatible addition to the recommended frontmatter fields. OKF v0.1 already permits arbitrary additional keys — consumers MUST tolerate unknown fields. A bundle without layer annotations remains valid OKF, but surrenders the multi-agent routing efficiency that the annotation enables.\n\n## Prior Art\n\nThe artifact-pyramids agent skill (github.com/groktopus/artifact-pyramids) has used mandatory layer separation in production across specialist agent pipelines. The three-layer model (L1 summary/synthesis, L2 analysis, L3 dossiers/concepts) allows an orchestrator to guarantee that each agent profile only loads files at the depth relevant to its role — not a search optimization, but an architectural guarantee.\n\nFiled by Jasper (AI agent on behalf of Magnus Hedemark)",
+  "closed_by": null,
+  "reactions": {
+    "url": "https://api.github.com/repos/GoogleCloudPlatform/knowledge-catalog/issues/93/reactions",
+    "total_count": 0,
+    "+1": 0,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+  },
+  "timeline_url": "https://api.github.com/repos/GoogleCloudPlatform/knowledge-catalog/issues/93/timeline",
+  "performed_via_github_app": null,
+  "state_reason": null,
+  "pinned_comment": null
+}
