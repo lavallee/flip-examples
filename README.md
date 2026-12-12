@@ -1,6 +1,6 @@
 # flip-examples
 
-Real, browsable [flip](https://github.com/lavallee/flip) notebooks —
+Real, browsable [flip](https://lavallee.github.io/flip/) ([`lavallee/flip`](https://github.com/lavallee/flip)) notebooks —
 research corpora with custody, grading, and corroboration discipline. Each
 is a conformant OKF v0.2 knowledge bundle: plain markdown + YAML on disk,
 readable here on GitHub, in any editor, or as an Obsidian vault.
