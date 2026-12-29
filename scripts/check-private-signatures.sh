@@ -47,7 +47,10 @@ SIGNATURES=(
   '\bcistern(-capture)?\b'
   '\bbarnowl\b'
   '\bdownunder\b'
-  '\bvizier(-private)?\b'
+  # vizier is public now. Only the shared site footer's link to it passes:
+  # its public address, and the link text straight after that address.
+  '(?<!lavallee\.github\.io/)(?<!lavallee\.github\.io/vizier/">)\bvizier\b'
+  '\bvizier-private\b'
   '\bprojector\b'
   '\baidataviz\b'
   '\bpaperboy\b'
@@ -76,6 +79,7 @@ if [ ${#TARGETS[@]} -eq 0 ]; then
   TARGETS=("$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)")
 fi
 
+# PCRE (-P), because the vizier entry needs a lookbehind.
 pattern=$(IFS='|'; echo "${SIGNATURES[*]}")
 
 excludes=(--exclude-dir=.git)
@@ -91,7 +95,7 @@ fi
 status=0
 for target in "${TARGETS[@]}"; do
   [ -e "$target" ] || continue
-  if grep -rniE --binary-files=without-match "${excludes[@]}" "$pattern" "$target"; then
+  if grep -rniP --binary-files=without-match "${excludes[@]}" "$pattern" "$target"; then
     status=1
   fi
 done

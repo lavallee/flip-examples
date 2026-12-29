@@ -48,6 +48,7 @@ jobs:
             cp -r "/tmp/render/$nb/site" "_site/$nb"
           done
           cp pages/index.html _site/index.html
+          cp -r pages/lf _site/lf
 
       # The gate that stands between a leak and the public web. --strict has
       # no exclusions: everything in the deployable is scanned. The signature
