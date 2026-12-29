@@ -1,119 +1,187 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-lf="page">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>flip examples</title>
+<meta name="description" content="Real, browsable flip notebooks: research with custody, grading, and corroboration discipline, each rendered from the notebook itself.">
+<meta property="og:title" content="flip examples">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lavallee.github.io/flip-examples/">
+<link rel="canonical" href="https://lavallee.github.io/flip-examples/">
 <style>
-  :root { --ink: #1c1917; --muted: #57534e; --line: #e7e5e4; --bg: #fdfcfb; --accent: #9a3412; }
-  @media (prefers-color-scheme: dark) {
-    :root { --ink: #e7e5e4; --muted: #a8a29e; --line: #33302d; --bg: #171412; --accent: #fb923c; }
-  }
   * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--ink);
-         font: 17px/1.6 Georgia, 'Times New Roman', serif; }
-  main { max-width: 42rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
-  h1 { font-size: 1.9rem; margin: 0 0 .4rem; }
-  .dek { color: var(--muted); margin: 0 0 2.2rem; }
-  .card { border-top: 1px solid var(--line); padding: 1.4rem 0; }
-  .card h2 { font-size: 1.15rem; margin: 0 0 .35rem; }
-  .card h2 a { color: var(--accent); text-decoration: none; }
-  .card h2 a:hover { text-decoration: underline; }
-  .card p { margin: 0 0 .5rem; color: var(--muted); }
-  .links a { color: var(--ink); font-size: .88rem; margin-right: 1rem; }
-  footer { border-top: 1px solid var(--line); margin-top: 2.5rem; padding-top: 1.2rem;
-           color: var(--muted); font-size: .88rem; }
-  footer a { color: var(--accent); }
+  body { margin: 0; font-size: 17px; line-height: 1.6; }
+  .wrap { max-width: calc(var(--lf-max) + 2 * var(--lf-pad)); margin: 0 auto; padding: 0 var(--lf-pad); }
+  .hero { background: #0f2a4a; color: #a9bdd4; padding: 48px 0 56px; }
+  .hero h1 { font-size: clamp(44px, 6vw, 80px); line-height: 1.02; margin: 0 0 16px; color: #f4f7f8; }
+  .hero p { font-size: 20px; line-height: 1.5; max-width: 62ch; margin: 0; }
+  .hero a { color: #f4f7f8; }
+  main a { color: var(--link); text-underline-offset: .2em; }
+  .notebooks { list-style: none; margin: 0; padding: 32px 0 0; }
+  .nb { display: grid; grid-template-columns: minmax(220px, 380px) minmax(0, 1fr); grid-template-rows: auto 1fr; gap: 6px 48px; padding: 28px 0; border-top: 1px solid var(--rule); }
+  .nb:first-child { border-top: 0; }
+  .nb h2 { font-size: 28px; line-height: 1.15; margin: 0; }
+  .nb h2 a { text-decoration: none; }
+  .nb h2 a:hover { text-decoration: underline; }
+  .nb p { margin: 0; max-width: 68ch; grid-column: 2; }
+  .nb .nb-name { grid-column: 1; font: 400 14px/1.5 var(--lf-mono); color: var(--muted); }
+  .nb h2 { grid-column: 1; }
+  .nb h2 + .nb-name + p { grid-row: 1 / span 2; }
+  .links { grid-column: 2; display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 16px; }
+  .case { background: var(--surface-2); padding: 12px 0; margin-top: 24px; }
+  .case .notebooks { padding: 0; }
+  .note { padding: 32px 0 56px; max-width: 68ch; color: var(--muted); }
+  .note code { font-size: .88em; background: var(--code-bg); padding: 1px 5px; border-radius: 3px; }
+  @media (max-width: 760px) {
+    .nb { display: block; }
+    .nb p, .links { margin-top: 8px; }
+  }
 </style>
+<!-- lf:head -->
+<link rel="icon" type="image/svg+xml" href="lf/favicon.svg">
+<meta property="og:image" content="https://lavallee.github.io/flip/lf/card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://lavallee.github.io/flip/lf/card.png">
+<link rel="stylesheet" href="lf/lyra-shell.css">
+<script src="lf/lyra-shell.js"></script>
+<!-- /lf:head -->
 </head>
 <body>
+<!-- lf:header -->
+<header class="lf-bar">
+  <div class="lf-wrap">
+   <nav class="lf-nav" aria-label="Primary">
+    <div class="lf-id"><a class="lf-brand" href="index.html"><img src="lf/mark.svg" alt="" width="25" height="34"><span class="lf-name">flip-examples</span></a></div>
+    <div class="lf-links">
+      <a href="#">Notebooks</a>
+      <a href="https://lavallee.github.io/flip/">Flip</a>
+      <a href="https://github.com/lavallee/flip-examples">GitHub</a>
+    </div>
+    <button type="button" class="lf-theme" aria-label="Switch between light and dark">Dark</button>
+   </nav>
+  </div>
+</header>
+<!-- /lf:header -->
 <main>
-  <h1>flip examples</h1>
-  <p class="dek">Real, browsable <a href="https://github.com/lavallee/flip"
-  style="color:var(--accent)">flip</a> notebooks — research with custody,
-  grading, and corroboration discipline. No human typed the flip commands
-  in any of these; each was built by an agent inside an ordinary working
-  conversation. Every page below is rendered from the notebook itself.</p>
+  <div class="hero"><div class="wrap">
+    <h1>flip examples</h1>
+    <p>Real, browsable <a href="https://github.com/lavallee/flip">flip</a> notebooks — research with custody,
+    grading, and corroboration discipline. No human typed the flip commands
+    in any of these; each was built by an agent inside an ordinary working
+    conversation. Every page below is rendered from the notebook itself.</p>
+  </div></div>
 
-  <div class="card">
-    <h2><a href="nj-schools/">nj-schools — did NJ enrollment actually dip?</a></h2>
-    <p>Four NJ DOE fall-enrollment files under custody, graded, totals
+  <div class="wrap">
+  <ul class="notebooks">
+    <li class="nb">
+      <h2><a href="nj-schools/">Did NJ enrollment actually dip?</a></h2>
+      <p class="nb-name">nj-schools</p>
+      <p>Four NJ DOE fall-enrollment files under custody, graded, totals
     computed two independent ways. The dip was real but modest — and the
     decline since 2023-24 is now bigger than the pandemic dip.</p>
-    <div class="links"><a href="https://github.com/lavallee/flip-examples/tree/main/nj-schools">notebook source</a></div>
-  </div>
-
-  <div class="card">
-    <h2><a href="nj-enrollment-forward/">nj-enrollment-forward — what happens next?</a></h2>
-    <p>The forward-looking half: dated forecasts with probabilities,
+      <div class="links"><a href="https://github.com/lavallee/flip-examples/tree/main/nj-schools">notebook source</a></div>
+    </li>
+    <li class="nb">
+      <h2><a href="nj-enrollment-forward/">What happens next?</a></h2>
+      <p class="nb-name">nj-enrollment-forward</p>
+      <p>The forward-looking half: dated forecasts with probabilities,
     resolution criteria, and annulment conditions — the two-object rule
     (claims carry grades, forecasts carry probabilities) in practice.</p>
-    <div class="links"><a href="https://github.com/lavallee/flip-examples/tree/main/nj-enrollment-forward">notebook source</a></div>
-  </div>
-
-  <div class="card">
-    <h2><a href="rag-hallucination-lit/">rag-hallucination-lit — a small literature review</a></h2>
-    <p>Papers captured as PDFs with hashes, graded, and read into claims —
+      <div class="links"><a href="https://github.com/lavallee/flip-examples/tree/main/nj-enrollment-forward">notebook source</a></div>
+    </li>
+    <li class="nb">
+      <h2><a href="rag-hallucination-lit/">A small literature review</a></h2>
+      <p class="nb-name">rag-hallucination-lit</p>
+      <p>Papers captured as PDFs with hashes, graded, and read into claims —
     the lit-review kind's collection contract checked by the doctor from
     day one.</p>
-    <div class="links"><a href="https://github.com/lavallee/flip-examples/tree/main/rag-hallucination-lit">notebook source</a></div>
-  </div>
-
-  <div class="card">
-    <h2><a href="okf-origins/">okf-origins — where did the format come from?</a></h2>
-    <p>One natural-language reporting assignment becomes a traceable origin
+      <div class="links"><a href="https://github.com/lavallee/flip-examples/tree/main/rag-hallucination-lit">notebook source</a></div>
+    </li>
+    <li class="nb">
+      <h2><a href="okf-origins/">Where did the format come from?</a></h2>
+      <p class="nb-name">okf-origins</p>
+      <p>One natural-language reporting assignment becomes a traceable origin
     account, a six-source gap map, and a bounded roadmap verdict. The public
     history starts at a snapshot; planning is visible, a schedule is not.</p>
-    <div class="links"><a href="okf-origins/">read the report</a><a href="https://github.com/lavallee/flip-examples/tree/main/okf-origins">notebook source</a><a href="https://github.com/lavallee/flip-examples/blob/main/okf-origins/TRANSCRIPT.md">transcript</a></div>
-  </div>
-
-  <div class="card">
-    <h2><a href="ten-thousand-steps/">ten-thousand-steps — a claim teardown</a></h2>
-    <p>Where does the 10,000-steps-a-day target come from? A 1965 pedometer's
+      <div class="links"><a href="okf-origins/">read the report</a>
+        <a href="https://github.com/lavallee/flip-examples/tree/main/okf-origins">notebook source</a>
+        <a href="https://github.com/lavallee/flip-examples/blob/main/okf-origins/TRANSCRIPT.md">transcript</a></div>
+    </li>
+    <li class="nb">
+      <h2><a href="ten-thousand-steps/">A claim teardown</a></h2>
+      <p class="nb-name">ten-thousand-steps</p>
+      <p>Where does the 10,000-steps-a-day target come from? A 1965 pedometer's
     trade name, not clinical evidence. The folk claim kept as data with its
     holder, the origin claim probed against the captured text, and the
     number superseded by what two cohort studies actually measured.</p>
-    <div class="links"><a href="https://github.com/lavallee/flip-examples/tree/main/ten-thousand-steps">notebook source</a></div>
-  </div>
-
-  <div class="card">
-    <h2><a href="retraction-watch/">retraction-watch — the null that ships</a></h2>
-    <p>Five citation classics audited for retractions and corrections. Four
+      <div class="links"><a href="https://github.com/lavallee/flip-examples/tree/main/ten-thousand-steps">notebook source</a></div>
+    </li>
+    <li class="nb">
+      <h2><a href="retraction-watch/">The null that ships</a></h2>
+      <p class="nb-name">retraction-watch</p>
+      <p>Five citation classics audited for retractions and corrections. Four
     land honest nulls — absence claims carrying exactly the surfaces checked,
     each armed with a reopen trigger — and one (Séralini 2012) has the whole
     documented arc: retracted, republished, and a one-directional metadata
     trail.</p>
-    <div class="links"><a href="https://github.com/lavallee/flip-examples/tree/main/retraction-watch">notebook source</a></div>
-  </div>
-
-  <div class="card">
-    <h2><a href="ev-charger-watch/">ev-charger-watch — a question under pursuit</a></h2>
-    <p>Is US public EV charging getting more reliable? A standing question
+      <div class="links"><a href="https://github.com/lavallee/flip-examples/tree/main/retraction-watch">notebook source</a></div>
+    </li>
+    <li class="nb">
+      <h2><a href="ev-charger-watch/">A question under pursuit</a></h2>
+      <p class="nb-name">ev-charger-watch</p>
+      <p>Is US public EV charging getting more reliable? A standing question
     walked end-to-end: evidence that answers <em>narrower</em> questions than
     asked, a zero-yield probe with its cause, a sharpened re-pose, a dormant
     sub-question, a banded answer with armed reopen triggers, and the
     refresh written as a commission contract.</p>
-    <div class="links"><a href="https://github.com/lavallee/flip-examples/tree/main/ev-charger-watch">notebook source</a></div>
+      <div class="links"><a href="https://github.com/lavallee/flip-examples/tree/main/ev-charger-watch">notebook source</a></div>
+    </li>
+  </ul>
   </div>
 
-  <div class="card" style="border-top-width:3px">
-    <h2><a href="https://github.com/lavallee/flip-examples/tree/main/autonomous-research-loop">autonomous-research-loop — the big one</a></h2>
-    <p>A case study rather than a browsable notebook. Two <em>private</em>
+  <div class="case"><div class="wrap"><ul class="notebooks">
+    <li class="nb">
+      <h2><a href="https://github.com/lavallee/flip-examples/tree/main/autonomous-research-loop">The big one</a></h2>
+      <p class="nb-name">autonomous-research-loop</p>
+      <p>A case study rather than a browsable notebook. Two <em>private</em>
     notebooks built by an unattended loop that ran 67 hours across 43
     sessions — 380 captured sources, 82 claims, 47 questions closed, against
     19/8/6 in the largest notebook above. Twelve verbatim excerpts with every
     redaction marked: a question that reopened 50 minutes after it was
     answered, two claims deliberately left unconfirmed, an honest null, and a
     session timeline no person produces.</p>
-    <div class="links"><a href="https://github.com/lavallee/flip-examples/tree/main/autonomous-research-loop">read the case study</a><a href="https://github.com/lavallee/flip-examples/blob/main/autonomous-research-loop/SANITIZATION.md">what was redacted</a></div>
-  </div>
+      <div class="links"><a href="https://github.com/lavallee/flip-examples/tree/main/autonomous-research-loop">read the case study</a>
+        <a href="https://github.com/lavallee/flip-examples/blob/main/autonomous-research-loop/SANITIZATION.md">what was redacted</a></div>
+    </li>
+  </ul></div></div>
 
-  <footer>
+  <div class="wrap"><p class="note">
     Built with <a href="https://github.com/lavallee/flip">flip</a> and
     rendered with <a href="https://github.com/lavallee/artoo">artoo</a>.
     Clone the repo and the whole set is a flip workspace —
     <code>flip ws show</code> gives the merged roster.
-  </footer>
+  </p></div>
 </main>
+<!-- lf:footer -->
+<footer class="lf-foot">
+ <div class="lf-wrap">
+  <div class="lf-foot-top">
+   <a class="lf-brand lf-id" href="https://lyra-forge.com/open-source/"><img src="lf/mark.svg" alt="" width="25" height="34"><span class="lf-name">Lyra Forge open source</span></a>
+   <div class="lf-project"><a href="https://github.com/lavallee/flip-examples">Source</a><a href="https://github.com/lavallee/flip-examples/blob/main/LICENSE">MIT license</a></div>
+  </div>
+  <nav class="lf-family" aria-label="Lyra Forge open-source tools">
+   <div><h2>Collaborate</h2><ul><li><a href="https://lavallee.github.io/toucan/">toucan</a></li><li><a href="https://lavallee.github.io/leyline/">leyline</a></li><li><a href="https://lavallee.github.io/artoo/">artoo</a></li><li><a href="https://lavallee.github.io/vizier/">vizier</a></li><li><a href="https://lavallee.github.io/des/">des</a></li></ul></div>
+   <div><h2>Research &amp; data</h2><ul><li><a href="https://lavallee.github.io/flip/" aria-current="page">flip</a></li><li><a href="https://lavallee.github.io/flip-genealogy/">flip-genealogy</a></li><li><a href="https://kickstand.fyi/">kickstand</a></li></ul></div>
+   <div><h2>Work &amp; knowledge</h2><ul><li><a href="https://lavallee.github.io/daymark/">daymark</a></li><li><a href="https://lavallee.github.io/eno/">eno</a></li></ul></div>
+   <div><h2>Agent skills</h2><ul><li><a href="https://lavallee.github.io/spindle/">spindle</a></li><li><a href="https://lavallee.github.io/yoinker/">yoinker</a></li></ul></div>
+   <div><h2>Infrastructure</h2><ul><li><a href="https://lavallee.github.io/somm/">somm</a></li><li><a href="https://lavallee.github.io/gipper/">gipper</a></li><li><a href="https://lavallee.github.io/milton/">milton</a></li><li><a href="https://lavallee.github.io/chip/">chip</a></li></ul></div>
+  </nav>
+  <div class="lf-foot-meta"><span>flip-examples is made by <a href="https://lavallee.github.io/">Marc Lavallee</a> at <a href="https://lyra-forge.com/">Lyra Forge</a>.</span><a href="https://github.com/lyra-forge/marketplace">Plugins for Claude Code and Codex</a></div>
+ </div>
+</footer>
+<!-- /lf:footer -->
 </body>
 </html>
